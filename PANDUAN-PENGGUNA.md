@@ -1,0 +1,99 @@
+# Auto Konten TikTok by Abisyah — Panduan Cara Pakai & Instal
+
+Sistem produksi video produk TikTok otomatis pakai Muse.
+Setelah terinstal, Muse kamu akan bekerja per divisi seperti
+tim produksi: analisa produk, generate video, editing, simpan
+ke Google Drive, sampai upload TikTok.
+
+Kamu cukup: instal, hubungkan/login akunmu, lalu beri perintah.
+
+## Syarat
+
+- Punya Muse (aplikasi/web Muse).
+- Punya akun Google Drive, NexFlow, Nexabot, dan TikTok.
+  Belum punya GitHub tidak masalah, repo ini publik.
+- Siapkan foto karakter/model kamu dan foto produkmu.
+  Nanti Muse yang menyiapkan foldernya.
+
+## Cara instal (1 pesan)
+
+Salin pesan ini, kirim ke Muse kamu:
+
+```text
+Instal skill dari GitHub ini: https://github.com/abisyah18/auto-konten-tiktok-by-abisyah
+Clone repo-nya, salin folder skills/produksi-video-tiktok ke
+~/workspace/custom-skills/produksi-video-tiktok, baca SKILL.md-nya,
+lalu jalankan setup-nya sampai selesai: buat folder kerja, buat
+chat per divisi dan petakan tugasnya, pandu aku menghubungkan
+Google Drive, login NexFlow, Nexabot, dan TikTok Studio, instal
+motlab, lalu laporkan kesiapan dan tunggu perintahku sebelum
+render atau upload apa pun.
+```
+
+Muse kamu akan otomatis:
+
+1. Membuat folder kerja dan struktur folder bahan di
+   Google Drive (karakter, kategori produk, VO).
+2. Membuat chat per divisi: ANALYS, NEXABOT — Generate Video,
+   NEXFLOW — Generate Video, EDIT VIDEO, UPLOAD TIKTOK.
+3. Memetakan tugas tiap divisi.
+4. Memandu kamu menghubungkan Google Drive dan login
+   NexFlow, Nexabot, TikTok Studio. Login kamu lakukan
+   sendiri, password jangan pernah dikirim lewat chat.
+5. Menginstal motlab untuk editing.
+6. Melaporkan kesiapan dan menunggu perintahmu.
+
+## Cara pakai sehari-hari
+
+### 1. Tambah produk baru — chat ANALYS
+
+Kirim link produk ke chat ANALYS. Muse menganalisa kategori,
+brand, dan produknya, lalu menyiapkan folder di Drive:
+kategori (KAOS/KOKO/KEMEJA/BATIK) → folder brand → subfolder
+produk (BRAND 1, BRAND 2, dst) berisi 4 gambar produk.
+
+### 2. Produksi video — chat NEXABOT / NEXFLOW
+
+Bilang saja, contoh: "gas produksi, cari produk yang belum
+ada videonya". Muse generate video 15 detik portrait 9:16
+dari 1 foto karakter + 4 foto produk, antrean 5 proses,
+QC karakter dan produk harus sama persis referensi, hapus
+watermark, download, lalu serahkan ke editing dan lanjut
+produksi lagi.
+
+### 3. Editing — chat EDIT VIDEO
+
+Otomatis. Setiap video yang masuk diedit: warna tajam,
+watermark bersih, ukuran 1080x1920, VO dipasang dari folder
+VO Drive, suara plastik/transisi tetap jelas. Hasilnya
+disimpan ke Drive folder brand sebagai pasangan video +
+thumbnail. Kamu juga bisa kirim video sendiri ke chat ini
+untuk diedit dengan aturan yang sama.
+
+### 4. Upload TikTok — chat UPLOAD TIKTOK
+
+Kasih tugas dan jam uploadnya, contoh: "upload jam 19.00
+nanti". Muse upload realtime (bukan jadwal/Schedule) lewat
+TikTok Studio: caption, hashtag, cover wajah jelas, dan
+tautan produk dari toko brand tersebut. Video berurutan
+tidak mengulang brand, VO, atau motif yang sama.
+
+### 5. Aturan baru — chat utama
+
+Mau ubah aturan (background, gaya kamera, awalan plastik,
+tanpa keranjang kuning, dll)? Bilang di chat utama, Muse
+meneruskan ke semua divisi dan mencatatnya.
+
+## Yang perlu kamu tahu
+
+- Muse tidak akan membayar, top-up, membeli kredit, atau
+  memperpanjang langganan NexFlow/Nexabot tanpa izinmu.
+  Paket habis, produksi berhenti dan kamu dikabari.
+- Muse tidak upload/posting ke TikTok sebelum kamu memberi
+  tugas dan jamnya.
+- Semua pekerjaan jalan di VM Muse, bukan di PC kamu.
+- Dokumen kerja dan aturanmu dibackup berkala ke Google
+  Drive, jadi kalau pindah akun Muse, tinggal suruh Muse
+  baru membaca dokumen kerangkanya dan lanjut kerja.
+
+Selamat produksi. Gas!
