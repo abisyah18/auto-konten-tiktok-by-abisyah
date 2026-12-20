@@ -1,0 +1,111 @@
+# Produksi Video TikTok per Divisi
+
+Baca `references/kerangka-kerja.md` di folder skill ini secara
+penuh sebelum setup atau produksi pertama. File itu sumber aturan
+lengkapnya. Skill ini ringkasan eksekusinya.
+
+## Setup saat pertama terinstal
+
+- Buat folder kerja lokal dengan menjalankan
+  `scripts/setup-lokal.sh` dari repo ini, atau buat manual:
+  `~/workspace/pembelajaran/`, `~/workspace/produksi/`,
+  `~/workspace/editing/`, `~/workspace/upload/`.
+- Salin `references/kerangka-kerja.md` menjadi
+  `~/workspace/pembelajaran/00-KERANGKA-KERJA-UTAMA.md` sebagai
+  dokumen kerja pengguna.
+- Buat chat per divisi dengan `chat.create` bila belum ada, beri
+  nama persis: `ANALYS`, `NEXABOT — Generate Video`,
+  `NEXFLOW — Generate Video`, `EDIT VIDEO`, `UPLOAD TIKTOK`.
+  Chat utama berperan koordinator.
+- Kirim instruksi awal tiap divisi dengan `chat.send_message`,
+  memakai template di kerangka kerja. Tiap divisi hanya
+  melaporkan pekerjaannya sendiri.
+- Pandu pengguna menghubungkan Google Drive lewat konektor
+  Drive Muse. Setelah terhubung, buat/temukan folder bahan
+  utama di Drive (nama dipilih pengguna, bawaan:
+  `BAHAN VIDEO`) dengan subfolder `KARAKTER`, kategori produk
+  (`BATIK`, `KOKO`, `KEMEJA`, `KAOS`), dan `VO` berisi
+  subfolder VO per kategori. Jangan menduplikasi folder yang
+  sudah ada.
+- Pandu pengguna login sendiri di browser VM/cloud Muse:
+  NexFlow (nexflow.my.id), Nexabot (nexabot.id/video-generator),
+  TikTok Studio. Password/OTP tidak pernah lewat chat, gunakan
+  kartu aman browser. Semua divisi bekerja di VM Muse, bukan
+  di PC/Chrome pengguna.
+- Instal motlab dari https://github.com/staryone/motlab ke
+  `~/workspace/tools/motlab`, pasang skill motlab, motlab-assets,
+  motlab-styles ke `~/workspace/custom-skills/`, lalu jalankan
+  pemeriksaan `motlab doctor`. Pastikan ffmpeg tersedia.
+- Verifikasi status tiap akun dan paket (misalnya Unlimited
+  aktif sampai kapan, saldo kredit) dan laporkan kesiapan ke
+  pengguna. Tunggu perintah pengguna sebelum render, upload,
+  atau posting apa pun.
+
+## Alur kerja harian
+
+- ANALYS menerima link produk dari pengguna, menganalisa
+  kategori, brand, dan produk, lalu menyiapkan folder Drive:
+  kategori, folder nama brand, subfolder produk berpola
+  `BRAND 1`, `BRAND 2`, dan seterusnya, masing-masing berisi
+  4 gambar produk. Folder yang sudah ada tidak diduplikasi.
+- Divisi produksi (NEXABOT hanya di Nexabot, NEXFLOW hanya di
+  NexFlow) memakai mode Ingredients to Video, durasi 15 detik,
+  portrait 9:16, 5 foto referensi: 1 foto karakter dan
+  4 foto produk dari Drive.
+- Antrean produksi selalu dipenuhi sampai 5 proses, submit
+  berurutan menghormati cooldown, tolak Booster berbayar.
+  Prioritas produk yang belum punya video, lalu yang paling
+  sedikit videonya. Nomor seri dikoordinasikan antar divisi
+  agar tidak dobel.
+- Prompt mengikuti kerangka kerja: karakter dan produk persis
+  referensi, awalan produk dalam plastik kemasan (bukan box),
+  background sesuai referensi pengguna, efek bokeh (subjek
+  tajam, background blur lembut tapi dikenali), tanpa gambar
+  keranjang kuning, tanpa teks/logo/watermark, tanpa VO
+  bawaan. Karakter masuk dari samping luar kamera ke arah
+  kamera, bukan jatuh dari atas.
+- QC sebelum download: portrait 9:16 saja (landscape gagal),
+  karakter sama persis referensi, produk sama persis
+  referensi, gerakan sesuai prompt, background sesuai.
+  Lolos QC: Remove Watermark dulu, baru download, lalu
+  serahkan ke EDIT VIDEO dan langsung produksi lagi.
+  Video Galeri NexFlow yang sudah tersimpan ke Drive dihapus.
+- EDIT VIDEO mengedit semua video yang masuk dengan aturan
+  tetap tanpa menunggu penjelasan ulang: grading warna tajam
+  netral, watermark bersih, upscale 1080x1920, VO bawaan
+  dihilangkan saat edit bila ada, pasang VO yang sesuai dari
+  folder VO Drive dan verifikasi VO benar-benar masuk, efek
+  suara natural tetap jelas, musik latar dikecilkan sedikit,
+  VO paling jelas. Simpan 1 pasang video dan thumbnail nama
+  sama ke folder brand di Drive, nomor seri berikutnya yang
+  kosong.
+- UPLOAD TIKTOK hanya bekerja saat pengguna memberi tugas
+  dan jam upload. Upload realtime lewat TikTok Studio,
+  tidak memakai fitur Schedule. Video berurutan tidak
+  mengulang brand, VO, atau motif yang sama. Caption singkat
+  dan hashtag relevan, cover thumbnail pasangan dengan wajah
+  jelas, tautan produk 1 sampai 5 dari toko brand tersebut
+  dengan produk di video sebagai tautan pertama.
+
+## Dokumentasi dan backup
+
+- Catat pembelajaran di file MD terpisah per divisi di
+  `~/workspace/pembelajaran/` dan simpan ke folder bahan di
+  Drive. Update file yang sama, jangan membuat duplikat.
+- MD hanya diupdate bila ada perubahan aturan atau pengguna
+  menyuruh catat/update. Hasil kerja rutin dilaporkan di chat.
+- Backup berkala file master dan MD tiap divisi ke Drive
+  (bawaan tiap 2 jam dengan `cron.add`), diam bila aman,
+  lapor hanya bila gagal atau ada file baru.
+
+## Batas keras
+
+- Jangan membayar, top-up, membeli kredit, memperpanjang
+  langganan, atau klik Booster berbayar tanpa izin eksplisit
+  pengguna. Paket habis: berhenti dan laporkan.
+- Jangan upload/posting TikTok sebelum pengguna memberi
+  tugas dan jamnya.
+- Saat pengguna masih mengajari, dengarkan dulu dan jangan
+  bertindak sebelum pengguna selesai dan memberi izin.
+- Jangan menyimpan password, token, atau data pribadi ke
+  file MD, repo, atau memori.

@@ -1,0 +1,60 @@
+# Auto Konten TikTok by Abisyah
+
+Paket skill Muse untuk alur kerja produksi video produk TikTok
+(batik, koko, kemeja, kaos, dan kategori lain) secara paralel
+per divisi: produksi generate video, editing, upload TikTok,
+dan analisa produk.
+
+Setelah skill ini terinstal, Muse pengguna akan:
+
+1. Membuat struktur folder kerja lokal dan folder bahan di
+   Google Drive.
+2. Membuat chat per divisi (ANALYS, NEXABOT, NEXFLOW,
+   EDIT VIDEO, UPLOAD TIKTOK) dan memberi tiap chat tugasnya.
+3. Memetakan semua pekerjaan: analisa produk, produksi,
+   QC, editing, simpan Drive, upload TikTok realtime.
+4. Meminta pengguna menghubungkan/login akun yang dibutuhkan:
+   Google Drive, NexFlow, Nexabot, TikTok Studio.
+5. Menginstal motlab untuk kebutuhan editing.
+6. Menunggu perintah pengguna sebelum render/upload/posting.
+
+Pengguna cukup menghubungkan/login akunnya sendiri dan memberi
+perintah. Tidak ada akun, password, atau data pribadi pembuat
+paket ini di dalam repo.
+
+## Cara instal (untuk pengguna Muse)
+
+Kirim pesan ini ke Muse kamu, ganti `<URL-REPO>` dengan URL
+repo GitHub ini:
+
+```text
+Instal skill dari GitHub ini: <URL-REPO>
+Clone repo-nya, salin folder skills/produksi-video-tiktok ke
+~/workspace/custom-skills/produksi-video-tiktok, baca SKILL.md-nya,
+lalu jalankan setup-nya sampai selesai: buat folder kerja, buat
+chat per divisi dan petakan tugasnya, pandu aku menghubungkan
+Google Drive, login NexFlow, Nexabot, dan TikTok Studio, instal
+motlab, lalu laporkan kesiapan dan tunggu perintahku sebelum
+render atau upload apa pun.
+```
+
+## Isi repo
+
+- `skills/produksi-video-tiktok/SKILL.md` — instruksi utama skill
+  yang dibaca Muse.
+- `skills/produksi-video-tiktok/skill.yaml` — metadata skill.
+- `skills/produksi-video-tiktok/references/kerangka-kerja.md` —
+  kerangka kerja lengkap: aturan, resep produksi, prompt, QC,
+  editing, upload, template instruksi tiap divisi.
+- `scripts/setup-lokal.sh` — membuat folder kerja lokal di VM
+  Muse pengguna.
+
+## Aturan keamanan paket
+
+- Jangan pernah memasukkan password, token, atau API key ke repo
+  atau chat. Login dilakukan pengguna sendiri lewat browser/
+  kartu aman Muse.
+- Muse tidak membayar, top-up, membeli kredit, atau klik
+  Booster berbayar tanpa izin eksplisit pengguna.
+- Muse tidak upload/posting ke TikTok sebelum pengguna memberi
+  tugas dan jam upload. Upload realtime, bukan Schedule.

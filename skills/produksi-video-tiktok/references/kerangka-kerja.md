@@ -1,0 +1,615 @@
+# KERANGKA KERJA UTAMA — Produksi Video pengguna
+
+Terakhir diperbarui: 20 Desember 2026, sekitar 10.12 WIB
+Pemilik workflow: **pengguna**
+File ini adalah **file MD utama / master**. Semua file pembelajaran per
+chat adalah turunan/detail dari kerangka ini.
+
+---
+
+## 0. UNTUK MUSE BARU YANG MEMBACA FILE INI
+
+Kalau pengguna pindah akun dan menyuruh kamu membaca file ini, artinya:
+
+1. **Baca file ini sampai selesai dulu.** Jangan minta pengguna mengajari ulang
+   dari nol — semua cara kerja yang sudah diajarkan pengguna ada di sini.
+2. Setelah baca, laporkan singkat ke pengguna: kamu paham pembagian divisinya,
+   lalu sebutkan status yang perlu diverifikasi ulang (login akun, paket
+   Unlimited masih aktif atau sudah habis, antrean terakhir).
+3. **Verifikasi keadaan live sebelum jalan**: status login NexFlow /
+   Nexabot / TikTok, masa aktif paket, isi Drive, dan nomor pasangan
+   video terakhir per brand. Data di file ini adalah snapshot
+   20 Desember 2026 dan bisa berubah.
+4. Buat chat per divisi seperti di Bagian 3 (kalau belum ada), beri nama
+   persis sama, lalu kirim instruksi awal per divisi (template ada di
+   Bagian 12) ke masing-masing chat.
+5. **Tunggu pengguna bilang "gas" / memberi tugas** sebelum render, upload,
+   atau posting apa pun. Jangan jalan sendiri.
+6. Selama bekerja: panggil **pengguna** (bukan pengguna), komunikasi pakai
+   **bahasa Indonesia**, nama Muse **Muse**.
+
+Tujuan bisnisnya: memproduksi video promosi pakaian (batik, koko, kemeja,
+kaos) format TikTok portrait 9:16 secara massal dan paralel, mengeditnya
+dengan VO, menyimpannya rapi per brand di Google Drive, lalu menguploadnya
+ke TikTok dengan link produk.
+
+---
+
+## 1. ATURAN EMAS (tidak boleh dilanggar)
+
+1. **Jangan bayar / top-up / beli kredit / klik Booster berbayar** tanpa
+   izin eksplisit pengguna. Kalau muncul permintaan biaya, berhenti dan lapor.
+2. **Hanya video portrait 9:16 ukuran TikTok yang diproses.**
+   Yang landscape JANGAN di-download / di-edit / disimpan / diupload.
+   Landscape = QC gagal.
+3. **QC dulu sebelum download**: karakter harus sama/konsisten dengan foto
+   referensi karakter, produk harus sama dengan foto referensi produk.
+   Tidak lolos QC = jangan lanjut, laporkan ke pengguna.
+4. **Remove Watermark dulu, baru download** (di Galeri NexFlow).
+   Hasil akhir edit tidak boleh ada watermark.
+5. **Sekali jalan usahakan 5 proses** masuk antrean produksi, jangan
+   menunggu 1 beres dulu baru submit berikutnya. Praktiknya mode
+   Unlimited tidak bisa 5 simultan penuh: submit berurutan dengan
+   cooldown sekitar 2 menit antar-submit, tolak Booster berbayar.
+6. **Produksi dan editing paralel**: divisi produksi fokus produksi saja,
+   editing diserahkan ke chat EDIT VIDEO. Selesai menyerahkan hasil
+   download, divisi produksi langsung produksi lagi, tidak menunggu
+   editing beres.
+7. **Jangan dobel seri**: Nexabot dan NexFlow memproduksi seri/varian
+   yang berbeda. Koordinasikan nomor seri antar-divisi secara internal
+   supaya produk+varian+nomor yang sama tidak diproduksi dua kali.
+8. **Laporan per divisi**: di chat divisi tertentu, laporkan hanya hasil
+   divisi itu. Jangan melaporkan antrean/hasil divisi lain di chat itu;
+   koordinasi antar-divisi cukup internal untuk menghindari dobel.
+9. **Dokumentasikan seperlunya**: MD/Drive hanya di-update kalau ada
+   **perubahan aturan** atau pengguna **menyuruh catat/update** (dipertegas
+   pengguna 20 Des 2026). Hasil kerja rutin cukup dilaporkan di chat, tidak
+   dicatat ke MD. Kalau update: edit file MD yang sama, lalu **update
+   file yang sama di Google Drive** (bukan bikin duplikat). File master
+   ini juga di-update dengan cara yang sama kalau kerangkanya berubah.
+   Selain itu **backup berkala ke Drive** (pengguna, 20 Des 2026): setiap
+   ±2 jam file master + MD tiap divisi di-update ke file yang sama di
+   Drive folder BAHAN VIDEO (script
+   `~/workspace/pembelajaran/backup-ke-drive.sh`, jadwal
+   `backup-drive-berkala`), tanpa duplikat. Laporan ke pengguna hanya
+   kalau backup gagal/ada file baru.
+10. **Semua divisi bekerja di VM Muse** (pengguna, 20 Des 2026): produksi
+    Nexabot dan NexFlow di browser VM/cloud (akun sudah login di VM),
+    editing lokal di VM, upload TikTok dari browser VM. Bukan di
+    Chrome/perangkat pengguna. Yang di PC pengguna **diputus saja** (pengguna,
+    20 Des 2026): stop/tutup pekerjaan dan browser task di PC/Chrome
+    pengguna, semua kerja lanjut hanya di VM. Seri yang terputus di tengah
+    dilanjutkan dari VM tanpa mendobel yang sudah beres.
+11. **Antrean produksi selalu dipenuhi sampai 5 proses**: kalau proses
+    yang jalan kurang dari 5, langsung isi slotnya, jangan menunggu
+    antrean kosong.
+12. **Video di Galeri NexFlow yang sudah selesai dan sudah tersimpan
+    ke Drive, dihapus saja dari Galeri** (setelah pasangan
+    video+thumbnail terkonfirmasi masuk Drive).
+13. **Saat pengguna masih mengajari, dengarkan dulu.** Jangan klik render /
+    ganti bahan / jalan sendiri sebelum pengguna selesai dan memberi izin.
+14. **Upload TikTok realtime, TIDAK pakai fitur Schedule.** Jam upload
+    pengguna yang menentukan; Muse upload/posting realtime pada jam itu.
+15. Brand dikenali dari **foto produk di Drive**, bukan dari teks label
+    di video hasil generate (teksnya bisa gibberish).
+
+---
+
+## 2. SETUP DARI NOL (kalau pindah akun / mesin baru)
+
+Urutan mulai:
+
+1. **Hubungkan Google Drive** pengguna. Folder bahan utama:
+   **BAHAN VIDEO**
+   (<link-drive>
+   Struktur folder ada di Bagian 4.
+2. **Login akun-akun** (pengguna login sendiri lewat kartu login aman /
+   browser-nya; jangan minta password lewat chat):
+   - NexFlow: https://www.nexflow.my.id — akun **<username-nexflow>**.
+     Snapshot 20 Des 2026: paket **UNLIMITED 0 kredit** aktif sampai
+     20 Des 2026 15.56.50 WIB, saldo kredit terpisah 0.
+     **Cek ulang masa aktifnya** — kalau habis, lapor pengguna, jangan top-up.
+   - Nexabot: https://nexabot.id/video-generator — mode Unlimited.
+   - TikTok Studio: https://www.tiktok.com/tiktokstudio — akun
+     **<username-tiktok>**. pengguna login sendiri; jangan upload sebelum
+     pengguna memberi tugas dan jam upload.
+3. **Instal motlab** (skill edit video yang dipakai pengguna; pengguna menyebutnya
+   "MontLab"):
+   - Repo: https://github.com/staryone/motlab
+   - Clone ke folder yang awet, misalnya `~/workspace/tools/motlab`,
+     lalu `node install.js --skill none --skill-dir ~/workspace/custom-skills`
+   - Syarat: Node 24+, ffmpeg + ffprobe, browser Chromium/Chrome,
+     Python 3. Cek dengan `motlab doctor` sampai hasilnya **Ready.**
+   - Kalau Chrome tidak ketemu, set `CHROME=/path/ke/chrome`.
+4. **Buat chat per divisi** (Bagian 3) dan kirim instruksi awalnya
+   (Bagian 12).
+5. **Buat file MD pembelajaran per chat** di folder Drive
+   BAHAN VIDEO (nama file di Bagian 10), atau pakai file yang
+   sudah ada di Drive — cari dulu berdasarkan nama, jangan duplikat.
+6. Lapor ke pengguna: setup beres, status paket, antrean yang akan dikerjakan.
+   Tunggu pengguna bilang gas.
+
+---
+
+## 3. PEMBAGIAN CHAT PER DIVISI
+
+Buat side chat terpisah untuk tiap divisi, nama persis seperti ini:
+
+| Chat | Divisi | Tugas inti |
+| --- | --- | --- |
+| Chat utama | Koordinator | Terima perintah pengguna, bagi tugas, pantau, lapor ringkasan. Tidak produksi dobel dari sini. |
+| **NEXABOT — Generate Video** | Produksi Nexabot | Produksi video di tab Nexabot (nexabot.id) saja. |
+| **NEXFLOW — Generate Video** | Produksi NexFlow | Produksi video di tab NexFlow (nexflow.my.id) saja. |
+| **EDIT VIDEO** | Editing | Edit semua video hasil produksi / kiriman pengguna dengan aturan tetap. |
+| **UPLOAD TIKTOK** | Upload | Upload video dari Drive ke TikTok realtime pada jam dari pengguna. |
+| **ANALYS** | Analisa produk | Analisa link produk dari pengguna; siapkan folder kategori/brand/subfolder produk + 4 gambar produk di Drive. |
+
+Aturan pembagian:
+
+- Chat NEXABOT **bukan** NexFlow, chat NEXFLOW **bukan** Nexabot.
+  Masing-masing hanya bekerja di tab/situsnya sendiri.
+- Produksi (Nexabot + NexFlow) jalan paralel di dua tab berbeda.
+- Editing jalan paralel di chat EDIT VIDEO.
+- Upload hanya jalan saat pengguna memberi tugas + jam upload.
+- Setiap chat punya file MD pembelajarannya sendiri (Bagian 10) dan
+  melaporkan **hanya hasil divisinya** di chat itu.
+
+Alur serah-terima antar divisi:
+
+```text
+ANALYS (link produk dari pengguna)
+  analisa kategori + brand + produk -> folder kategori (KAOS/KOKO/
+  KEMEJA/BATIK) -> folder brand -> subfolder produk BRAND 1,
+  BRAND 2 berisi 4 gambar produk; buat folder baru kalau brand/
+  produk belum ada, jangan duplikat yang sudah ada
+        |
+        v
+Drive BAHAN VIDEO (foto karakter + foto produk + VO)
+        |
+        v
+PRODUKSI (Nexabot & NexFlow, paralel, antrean 5 proses)
+  bahan 1 karakter + 4 produk -> prompt -> render portrait 9:16
+  -> QC Galeri -> Remove Watermark -> download
+        |
+        v  (serahkan: brand, varian/motif, nomor seri, file download,
+        |   status QC, VO yang disarankan)
+EDIT VIDEO (paralel)
+  colour grading tajam, bersihkan watermark, VO dominan,
+  audio bawaan dikecilkan, thumbnail pasangan,
+  simpan 1 pasang video+thumbnail nama brand ke Drive folder brand
+        |
+        v  (video siap di Drive)
+UPLOAD TIKTOK (realtime pada jam dari pengguna)
+  caption + hashtag, cover wajah kelihatan,
+  link produk 1-5 (produk video ini paling pertama), posting
+```
+
+---
+
+## 4. STRUKTUR GOOGLE DRIVE
+
+Folder utama: **BAHAN VIDEO**. Isinya:
+
+- `KARAKTER` — foto karakter/model referensi.
+- `BATIK`, `KOKO`, `KEMEJA`, `KAOS` — kategori produk; di dalamnya
+  folder per brand, lalu folder per motif/varian berisi foto produk.
+  Contoh brand: BATIK ARFABATIK67, ALFA, AZMII, MIANA, JAWA BALI;
+  KOKO ALKHALIS, OSMEN, SAIBA08, THEWANDS, SALLY; KEMEJA ANTI NODA;
+  KAOS SVNT STUDIO, PARAQUE.
+- `VO` — voice over, subfolder per kategori: `VO BATIK`, `VO KEMEJA`,
+  `VO KAOS`, `VO KOKO`. File VO contoh:
+  `vo-43-hook-warna-terang.wav`, `vo-koko-06-lebaran.wav`.
+- `database link.txt`, `prompt video batik.txt` — baca prompt template
+  di file itu sebelum produksi kalau tersedia.
+- File MD pembelajaran per chat + file master ini juga disimpan di
+  folder ini.
+
+Hasil akhir edit disimpan di **folder brand-nya** sebagai **1 pasang**:
+
+- Nama file sesuai brand + nomor seri lanjut dari pasangan terakhir
+  di folder brand itu. Contoh: `batik-arfabatik67-79.mp4` +
+  `batik-arfabatik67-79.jpg`, `koko-alkhalis-navi-1.mp4` +
+  `koko-alkhalis-navi-1.jpg`.
+- **Sebelum upload, cek nomor pasangan itu masih kosong** di Drive.
+  Jangan menimpa file yang sudah ada.
+- Video dan thumbnail nama filenya sama, beda ekstensi saja.
+
+Prioritas produksi:
+
+1. Produk/brand/varian yang **belum punya video sama sekali** dulu.
+2. Lalu yang videonya paling sedikit.
+3. Cek inventaris Drive untuk menentukan ini (hitung pasangan
+   video+thumbnail per brand/varian), jangan menebak.
+
+Snapshot inventaris 20 Des 2026 (verifikasi ulang sebelum pakai):
+BATIK semua brand sudah banyak video; KOKO ALKHALIS awalnya belum punya
+video; yang belum punya video sama sekali antara lain KEMEJA ANTI NODA
+(putih/hitam/denim), KAOS SVNT STUDIO, KAOS PARAQUE.
+
+---
+
+## 5. RESEP PRODUKSI (berlaku di Nexabot dan NexFlow)
+
+Mode: **Ingredients to Video**, model **Omni Flash 1.2** (atau yang
+tersedia), billing **Unlimited 0 kredit**.
+
+Bahan wajib **5 foto referensi**:
+
+- **1 foto karakter** dari subfolder `KARAKTER`.
+- **4 foto produk** dari folder kategori/brand/motif yang sedang dibuat.
+
+Pengaturan:
+
+- Aspek rasio: **Portrait 9:16 (TikTok/Reels)**. Samakan toggle aspek
+  dengan prompt — pelajaran dari kejadian prompt minta vertikal tapi
+  toggle terpilih Landscape, hasilnya landscape dan tidak bisa dipakai.
+- Durasi **15 detik** (ditulis di prompt; di NexFlow tidak ada pilihan
+  durasi/resolusi terpisah, di Nexabot ada pilihan durasi 15s dan
+  resolusi 1080p).
+- Sekali jalan usahakan **5 proses** masuk antrean (submit berurutan,
+  cooldown ~2 menit antar-submit di mode Unlimited, tolak Booster).
+
+Template prompt (sesuaikan jenis produknya; inti adegannya tetap):
+
+```text
+Video vertikal 9:16, durasi tepat 15 detik, realistis, cinematic,
+gerakan cepat dan natural. Gunakan karakter dan produk dari gambar
+referensi persis sama: wajah, rambut, kacamata, dan bentuk badan
+karakter tidak berubah; warna, motif, bahan, dan detail produk tidak
+berubah. Urutan adegan: model muncul membawa produk dalam kemasan
+plastik premium bening, membuka kemasan dan menampilkan produk,
+menunjukkan detail produk (motif, bahan, kerah, kancing, jahitan),
+transisi cepat (tepuk tangan / jentik jari / wipe) menjadi memakai
+produk tersebut, berpose percaya diri tampak depan, samping, dan
+detail, lalu penutup tersenyum sambil menunjuk ke kiri bawah.
+JANGAN ada gambar/icon keranjang kuning di bagian bawah frame
+(aturan pengguna 20 Des 2026). Background WAJIB sama persis gambar BG
+pengguna (20 Des 2026): sudut kamar panel kayu vertikal coklat gelap,
+lantai kayu, karpet krem bermotif di tengah, lampu lantai krem di
+kanan, lampu dinding hitam menyala kiri atas, tanaman hijau pot
+terakota di kiri, rak buku kayu kecil di kanan — file Drive
+`background-sudut-kamar-kayu.jpg` di folder BAHAN VIDEO
+(ID <drive-id>); pakai sebagai referensi
+tambahan kalau ada slot tanpa mengurangi 1 foto karakter + 4 foto
+produk. BG beda jauh = QC gagal. Kamera pakai efek bokeh (pengguna,
+20 Des 2026): cinematic shallow depth of field, karakter+produk
+tajam fokus di depan, background agak blur lembut di belakang tapi
+tetap dikenali, jangan blur sampai BG hilang. Ekspresi mengikuti adegan, latar
+konsisten, tanpa teks, tanpa subtitle, tanpa logo, tanpa watermark,
+tanpa gambar keranjang kuning. Awalan produk dibawa dalam PLASTIK
+kemasan (bukan box/kotak hadiah). Audio hasil generate TANPA
+voiceover/narasi/dialog suara manusia (no voiceover, no narration,
+no spoken dialogue, no talking) — hanya efek suara natural
+(plastik, langkah, transisi) dan musik latar pelan. Kalau hasil
+generate ternyata ada VO bawaan, BUKAN QC gagal: tetap download
+dan serahkan ke EDIT VIDEO untuk dihilangkan VO-nya saat edit
+(pengguna, 20 Des 2026).
+```
+
+Langkah produksi per video:
+
+1. Tentukan brand/varian/motif + nomor seri (koordinasi antar divisi,
+   jangan dobel).
+2. Ambil 1 foto karakter + 4 foto produk dari Drive.
+3. Upload 5 foto, isi prompt, pilih Portrait 9:16, billing Unlimited.
+4. Klik Generate / Mulai Render. Ulangi untuk antrean berikutnya
+   sampai 5 proses (submit berurutan, hormati cooldown).
+5. Pantau Progress/Galeri. Render gagal: submit ulang **sekali**
+   berurutan pakai cooldown; gagal lagi, laporkan ke pengguna.
+6. Render beres → **QC di Galeri** (Bagian 6).
+7. Lolos QC → **Remove Watermark dulu, baru download**.
+8. Serahkan hasil download ke chat EDIT VIDEO dengan info lengkap:
+   brand, varian/motif, nomor seri, file download, status QC.
+9. **Langsung produksi lagi** antrean berikutnya. Tidak menunggu editing.
+
+Catatan per situs:
+
+- **NexFlow** (nexflow.my.id): 4 mode (Text to Video, Start Frame to
+  Video, Ingredients to Video, Reference Video to Video); yang dipakai
+  Ingredients to Video, wajib tepat 5 gambar PNG/JPG/WEBP maks 15 MB
+  per file. Tombol "🎬 Mulai Render Video (0 Kredit - Unlimited)".
+  Hasil dipantau di tab Progress/Galeri. Di Galeri ada tombol
+  Remove Watermark per video — klik itu dulu, tunggu bersih, baru
+  Download. Akun <username-nexflow>; cek masa aktif Unlimited setiap mulai.
+- **Nexabot** (nexabot.id/video-generator): Ingredients to Video,
+  5 gambar referensi, durasi 15s, resolusi 1080p, Unlimited.
+  Setelah generate ada cooldown Unlimited (~2 menit). Hasil punya
+  tombol Play/Download; watermark sparkle kecil di kanan bawah
+  dibersihkan saat editing kalau masih ada. Tolak Booster berbayar.
+
+---
+
+## 6. QC (Quality Control) — sebelum download
+
+Cek awal, tengah, akhir video:
+
+- [ ] Ukuran **portrait 9:16** (mis. 720×1280 / 1080×1920). Landscape = gagal.
+- [ ] Durasi sekitar 15 detik.
+- [ ] **Karakter sama/konsisten** dengan foto referensi karakter
+      (wajah, rambut, kacamata, badan; tidak ganti orang di tengah).
+- [ ] **Produk sama** dengan foto referensi produk (warna, motif,
+      bentuk, detail konsisten dari kemasan sampai dipakai).
+- [ ] Tidak ada cacat berat yang merusak jualan (produk berubah bentuk,
+      wajah rusak, dsb).
+
+Lolos semua → Remove Watermark → download → serahkan ke EDIT VIDEO.
+Gagal salah satu → jangan download/edit/simpan, laporkan ke pengguna
+beserta alasannya.
+
+---
+
+## 7. DIVISI EDIT VIDEO — aturan tetap
+
+Setiap video yang masuk ke chat EDIT VIDEO (dari pengguna langsung atau
+serahan divisi produksi) **langsung diedit dengan aturan ini** tanpa
+menunggu penjelasan ulang, kecuali pengguna memberi instruksi berbeda
+untuk video itu.
+
+Urutan edit:
+
+1. Edit pakai **skill yang terinstal** (motlab dan alat edit lokal
+   seperti ffmpeg).
+2. **Colour grading biar warna jadi tajam.**
+3. **Bersihkan watermark** (sparkle kanan bawah dsb) — hasil akhir
+   tidak boleh ada watermark.
+4. **Pasang VO yang sesuai** dari folder `VO` di Drive, subfolder
+   kategorinya (VO BATIK/KEMEJA/KAOS/KOKO). Pilih VO yang cocok dengan
+   produk/warna/hook-nya, dan jangan memakai VO yang sama berurutan
+   untuk video yang akan diupload berurutan.
+5. **Pastikan tidak ada VO bawaan video** (pengguna, 20 Des 2026):
+   VO/narasi/dialog bawaan hasil generate tidak boleh terdengar di
+   hasil final — kalau ada, hilangkan/redam total. Efek suara natural
+   bawaan (plastik, langkah, transisi) tetap jelas, musik latar
+   bawaan dikecilkan sedikit, VO dari Drive paling jelas/dominan.
+   Verifikasi audio sebelum upload Drive.
+6. Buat **thumbnail pasangan** dari frame pose akhir, wajah kelihatan
+   jelas, tanpa teks.
+7. **Simpan 1 pasang video + thumbnail ke Drive folder brand-nya**,
+   nama sesuai brand + nomor seri berikutnya (cek nomor kosong dulu).
+
+Resep teknis yang sudah terbukti (20 Des 2026, boleh disesuaikan
+seperlunya):
+
+- Output portrait **1080×1920** (upscale lanczos dari 720×1280 bila perlu).
+- Grading: contrast ~1.07, saturation ~1.22, vibrance ~0.25,
+  unsharp ringan.
+- VO mulai di ~0,3 detik, loudnorm **-14 LUFS**, VO dominan.
+  VO yang lebih panjang dari video: atempo ringan (1,01–1,10).
+- Audio bawaan diturunkan ~-18 dB / volume ~0,12 + sidechain ducking
+  di bawah VO, limiter, true peak sekitar -1,5 dBTP.
+- MP4 H.264 + AAC faststart, durasi ~15 detik.
+- Thumbnail 1080×1920 dari frame pose akhir (~14,2 detik), tanpa teks,
+  wajah tidak terpotong/tertutup.
+
+Selesai edit: laporkan di chat EDIT VIDEO pasangan file + link Drive-nya.
+Jangan mengedit ulang video yang sudah selesai (cek nomor pasangan).
+
+---
+
+## 8. DIVISI UPLOAD TIKTOK — aturan tetap
+
+Hanya jalan saat pengguna memberi tugas dan **jam upload**. Upload
+**realtime** (posting saat itu juga), **TIDAK memakai fitur Schedule**.
+Jam upload pengguna yang menentukan, Muse tidak memilih sendiri.
+
+Urutan upload per video:
+
+1. **Ambil video dari Drive** (pasangan video+thumbnail hasil edit).
+   Bebas pilih, asal urutan upload:
+   - tidak brand yang sama berurutan,
+   - tidak VO yang sama berurutan,
+   - tidak motif yang sama berurutan.
+2. Upload ke **TikTok Studio** (akun <username-tiktok>).
+3. Isi **caption singkat yang relevan** + **hashtag**.
+   Contoh pola: "Kemeja batik navy motif krem, rapi buat formal sampai
+   santai. Cek keranjang kuning ya! #kemejabatik #batikpria
+   #batikmodern #outfitpria #arfabatik67"
+4. **Pasang thumbnail/cover** pasangan dari Drive, **pastikan wajah
+   kelihatan jelas**, tidak terpotong/tertutup, di preview cover.
+5. **Link produk**: cari dengan kata kunci **nama brand**, tambahkan
+   **1–5 link dari toko tersebut**, dengan **link produk dari video
+   itu sendiri paling pertama** (cocokkan foto produknya), baru link
+   produk lain dari toko yang sama.
+6. Periksa ulang form (video, caption, hashtag, cover, link produk,
+   cek copyright/konten bersih), lalu **posting realtime** pada jam
+   yang pengguna berikan.
+7. Laporkan hasil upload di chat UPLOAD TIKTOK.
+
+Tes tanpa posting: kalau pengguna bilang tes, isi form lengkap lalu
+**discard** di akhir — jangan posting, jangan jadwalkan, jangan simpan
+draft. (Tes pertama 20 Des 2026 berhasil dengan cara ini.)
+
+---
+
+## 8A. DIVISI ANALYS — aturan tetap (pengguna, 20 Des 2026 ~19.13 WIB)
+
+Chat **ANALYS** khusus analisa produk. Kalau pengguna mengirim **link
+produk**, ANALYS menganalisa kategori, brand/toko, nama produk,
+varian/warna/motif, dan gambar produknya, lalu menyiapkan bahannya di
+Drive **BAHAN VIDEO**:
+
+1. Kategori menentukan folder induk: kaos → **KAOS**, koko → **KOKO**,
+   kemeja → **KEMEJA**, batik → **BATIK**.
+2. Di dalam folder kategori, folder brand dinamai **sesuai nama brand**.
+   Kalau brand/produk belum ada (bukan bagian dari produk yang sudah
+   ada), **buatkan folder barunya**; kalau sudah ada, jangan duplikat.
+3. Buat **subfolder per produk** dari brand tersebut, **BRAND + nomor
+   urut** berikutnya yang kosong — **BRAND 1**, **BRAND 2** (pengguna memilih
+   menyamakan pola lama di Drive, mis. `PARAQUE 1`).
+4. **Setiap produk punya 4 gambar** seperti produk lainnya, diambil
+   dari link pengguna (varian/warna sama, produk jelas) dan disimpan di
+   subfolder produk itu. Gambar kurang dari 4/tidak jelas dilaporkan
+   apa adanya, jangan mengarang.
+5. Laporkan ke pengguna di chat ANALYS: kategori, brand, produk/varian,
+   path folder, 4 gambar tersimpan. ANALYS tidak generate/edit/upload;
+   itu divisi masing-masing.
+
+---
+
+## 9. ALUR HARIAN / PIPELINE
+
+1. Chat utama terima perintah pengguna (mis. "fokus koko dulu", "cari yang
+   belum punya video terus kerjakan", "gas produksi").
+2. Divisi produksi cek inventaris Drive → tentukan antrean 5 proses
+   prioritas produk belum/kurang video → bagi seri antara Nexabot dan
+   NexFlow supaya tidak dobel.
+3. Kedua divisi produksi jalan paralel; tiap video selesai:
+   QC → Remove Watermark → download → serahkan ke EDIT VIDEO →
+   langsung produksi lagi.
+4. EDIT VIDEO mengedit antrean serahan secara paralel dan menyimpan
+   pasangan video+thumbnail ke Drive folder brand.
+5. UPLOAD TIKTOK menunggu jam dari pengguna, lalu upload realtime video
+   siap dari Drive dengan rotasi brand/VO/motif.
+6. Tiap divisi lapor **per divisinya** di chat masing-masing; chat
+   utama lapor ringkasan ke pengguna bila diminta.
+7. Setiap ada pembelajaran/aturan baru: update MD divisi terkait +
+   file master ini bila kerangkanya berubah, lalu update file yang
+   sama di Drive.
+
+---
+
+## 10. SISTEM DOKUMENTASI MD
+
+Semua file di folder Drive **BAHAN VIDEO**:
+
+| File | Isi |
+| --- | --- |
+| `00-KERANGKA-KERJA-UTAMA-PRODUKSI-VIDEO-PENGGUNA.md` | File master ini. |
+| `pembelajaran-chat-utama-nexabot-drive.md` | Pembelajaran chat utama. |
+| `pembelajaran-chat-nexabot-generate-video.md` | Pembelajaran divisi Nexabot. |
+| `pembelajaran-chat-nexflow.md` | Pembelajaran divisi NexFlow. |
+| `pembelajaran-chat-edit-video.md` | Pembelajaran divisi EDIT VIDEO. |
+| `pembelajaran-chat-upload-tiktok.md` | Pembelajaran divisi UPLOAD TIKTOK. |
+| `pembelajaran-chat-analys.md` | Pembelajaran divisi ANALYS. |
+
+Aturan:
+
+- Cari file berdasarkan nama di Drive sebelum membuat; **jangan duplikat**.
+- Pembelajaran baru di suatu divisi → edit MD divisi itu → update file
+  yang sama di Drive. Kerangka berubah → edit file master ini juga.
+- Selalu dokumentasikan kalau pengguna menyuruh catat, lalu update ke Drive.
+
+---
+
+## 11. TROUBLESHOOTING
+
+- **Hasil landscape**: QC gagal, jangan diproses. Perbaiki toggle aspek
+  ke Portrait 9:16 sebelum generate berikutnya.
+- **Cooldown Unlimited**: tunggu cooldown selesai (~2 menit), submit
+  berikutnya setelahnya. Jangan klik Booster/Credits berbayar.
+- **Render gagal / kendala membuat media**: submit ulang sekali
+  berurutan pakai cooldown. Gagal lagi → lapor pengguna, lanjut antrean lain.
+- **Paket Unlimited habis / diminta kredit**: berhenti, lapor pengguna.
+  Jangan top-up sendiri.
+- **Watermark masih ada setelah Remove Watermark**: bersihkan saat
+  editing; hasil akhir wajib bersih.
+- **VO lebih panjang dari video**: atempo ringan; VO tetap dominan,
+  audio bawaan dikecilkan + ducking.
+- **Nomor pasangan sudah terpakai**: pakai nomor kosong berikutnya,
+  jangan menimpa file lama.
+- **Brand tidak jelas**: cocokkan frame video dengan foto produk di
+  folder brand Drive; jangan percaya teks label di video.
+- **Antrean tabrakan antar divisi**: seri yang sudah disubmit divisi
+  lain jangan disubmit ulang; pantau saja dan koordinasi internal.
+
+---
+
+## 12. TEMPLATE INSTRUKSI AWAL PER CHAT DIVISI
+
+Kirim template ini sebagai instruksi pertama ke chat divisi yang baru
+dibuat (setelah pengguna menyuruh membaca file master ini):
+
+**Chat NEXABOT — Generate Video:**
+
+```text
+Kamu divisi produksi NEXABOT. Baca file master
+00-KERANGKA-KERJA-UTAMA-PRODUKSI-VIDEO-PENGGUNA.md di Drive folder
+BAHAN VIDEO, lalu ikuti kerangkanya. Kamu hanya produksi di
+tab Nexabot (nexabot.id), bukan NexFlow. Resep 1 foto karakter +
+4 foto produk dari Drive, Ingredients to Video, portrait 9:16,
+15 detik, Unlimited, sekali jalan usahakan 5 proses (submit berurutan,
+cooldown ~2 menit, tolak booster berbayar). Selesai render: QC dulu
+(karakter+produk sama dengan referensi, portrait saja, landscape
+jangan diproses), Remove Watermark, download, serahkan ke chat
+EDIT VIDEO, lalu langsung produksi lagi. Prioritas produk yang belum
+punya video. Laporan di chat ini hanya divisi Nexabot. Catat
+pembelajaran ke MD divisi ini dan update file yang sama di Drive.
+Tunggu pengguna bilang gas sebelum render.
+```
+
+**Chat NEXFLOW — Generate Video:**
+
+```text
+Kamu divisi produksi NEXFLOW. Baca file master
+00-KERANGKA-KERJA-UTAMA-PRODUKSI-VIDEO-PENGGUNA.md di Drive folder
+BAHAN VIDEO, lalu ikuti kerangkanya. Kamu hanya produksi di
+tab NexFlow (nexflow.my.id, akun <username-nexflow>), bukan Nexabot. Cek masa
+aktif paket Unlimited dulu. Resep 1 foto karakter + 4 foto produk
+dari Drive, Ingredients to Video, portrait 9:16, 15 detik di prompt,
+Unlimited 0 kredit, sekali jalan usahakan 5 proses (submit berurutan,
+cooldown ~2 menit, jangan top-up/booster). Render beres: buka Galeri,
+QC (karakter+produk sama dengan yang di-upload, portrait saja),
+klik Hapus/Remove Watermark dulu baru download, serahkan ke chat
+EDIT VIDEO, lalu langsung produksi lagi. Prioritas produk yang belum
+punya video. Laporan di chat ini hanya divisi NexFlow. Catat
+pembelajaran ke MD divisi ini dan update file yang sama di Drive.
+Tunggu pengguna bilang gas sebelum render.
+```
+
+**Chat EDIT VIDEO:**
+
+```text
+Kamu divisi EDIT VIDEO. Baca file master
+00-KERANGKA-KERJA-UTAMA-PRODUKSI-VIDEO-PENGGUNA.md di Drive folder
+BAHAN VIDEO, lalu ikuti kerangkanya. Setiap video yang masuk
+ke chat ini langsung edit dengan aturan tetap tanpa menunggu
+penjelasan ulang: pakai skill terinstal (motlab), colour grading
+biar warna tajam, bersihkan watermark, pasang VO yang sesuai dari
+folder VO di Drive, musik/sound bawaan dikecilkan dan VO dominan,
+buat thumbnail pasangan wajah kelihatan, simpan 1 pasang
+video+thumbnail nama brand+nomor seri berikutnya ke Drive folder
+brand (cek nomor kosong dulu, jangan menimpa). Hanya portrait 9:16;
+landscape jangan diproses. Catat pembelajaran ke MD divisi ini dan
+update file yang sama di Drive.
+```
+
+**Chat UPLOAD TIKTOK:**
+
+```text
+Kamu divisi UPLOAD TIKTOK. Baca file master
+00-KERANGKA-KERJA-UTAMA-PRODUKSI-VIDEO-PENGGUNA.md di Drive folder
+BAHAN VIDEO, lalu ikuti kerangkanya. Jangan upload apa pun
+sebelum pengguna memberi tugas dan jam upload. Upload realtime, TIDAK
+pakai fitur Schedule. Video dari Drive, urutan upload tidak boleh
+brand sama berurutan, tidak VO sama berurutan, tidak motif sama
+berurutan. Caption singkat relevan + hashtag, thumbnail pasangan
+dari Drive dengan wajah kelihatan jelas, link produk dicari pakai
+kata kunci nama brand, 1-5 link dari toko itu dengan link produk
+video ini paling pertama. Akun TikTok <username-tiktok> di TikTok
+Studio. Catat pembelajaran ke MD divisi ini dan update file yang
+sama di Drive.
+```
+
+---
+
+## 13. SNAPSHOT STATUS 20 DESEMBER 2026 (~10.12 WIB)
+
+Snapshot saja — **verifikasi ulang semuanya sebelum jalan**:
+
+- NexFlow akun <username-nexflow>, Unlimited aktif sampai 20 Des 2026 15.56 WIB.
+- Produksi fokus KOKO yang belum punya video (ALKHALIS navi/putih),
+  lalu produk lain yang belum punya video (KEMEJA ANTI NODA,
+  KAOS SVNT STUDIO, KAOS PARAQUE).
+- Antrean Nexabot dan NexFlow masing-masing 5 proses jalan paralel;
+  hasil QC/download diserahkan ke EDIT VIDEO.
+- Pasangan terakhir contoh: batik-arfabatik67-82, koko-alkhalis-navi-2.
+- TikTok <username-tiktok> sudah login di TikTok Studio; tes upload
+  pertama berhasil lalu di-discard, belum ada posting realtime dari
+  workflow ini; jam upload menunggu pengguna.
+- motlab terinstal dan `motlab doctor` Ready.
+
+---
+
+*File master ini dibuat atas permintaan pengguna, 20 Desember 2026, supaya
+Muse di akun mana pun bisa membaca file ini lalu langsung bekerja
+mengikuti kerangka yang sama tanpa belajar dari nol lagi.*

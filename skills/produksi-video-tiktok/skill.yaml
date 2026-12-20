@@ -1,0 +1,5 @@
+name: "produksi_video_tiktok"
+title: "Produksi Video TikTok per Divisi"
+description: "Set up and run a parallel TikTok product-video pipeline with division chats for product analysis, Nexabot and NexFlow generation, editing, Drive storage, and realtime TikTok upload."
+category: "Work and knowledge"
+include_in_prompt: true
