@@ -1,7 +1,9 @@
 # Auto Konten TikTok by Abisyah
 
 Paket skill Muse untuk alur kerja produksi video produk TikTok
-(batik, koko, kemeja, kaos, dan kategori lain) secara paralel
+secara umum, untuk produk apa pun yang dipakai pengguna
+(fashion, skincare, makanan, elektronik, dan lain-lain),
+secara paralel
 per divisi: produksi generate video, editing, upload TikTok,
 dan analisa produk.
 

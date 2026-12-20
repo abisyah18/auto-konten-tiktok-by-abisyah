@@ -49,7 +49,7 @@ Muse kamu akan otomatis:
 
 Kirim link produk ke chat ANALYS. Muse menganalisa kategori,
 brand, dan produknya, lalu menyiapkan folder di Drive:
-kategori (KAOS/KOKO/KEMEJA/BATIK) → folder brand → subfolder
+kategori sesuai produkmu → folder brand → subfolder
 produk (BRAND 1, BRAND 2, dst) berisi 4 gambar produk.
 
 ### 2. Produksi video — chat NEXABOT / NEXFLOW
