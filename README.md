@@ -12,7 +12,7 @@ Setelah skill ini terinstal, Muse pengguna akan:
 1. Membuat struktur folder kerja lokal dan folder bahan di
    Google Drive.
 2. Membuat chat per divisi (ANALYS, NEXABOT, NEXFLOW,
-   EDIT VIDEO, UPLOAD TIKTOK) dan memberi tiap chat tugasnya.
+   EDIT VIDEO, UPLOAD TIKTOK, NASKAH) dan memberi tiap chat tugasnya.
 3. Memetakan semua pekerjaan: analisa produk, produksi,
    QC, editing, simpan Drive, upload TikTok realtime.
 4. Meminta pengguna menghubungkan/login akun yang dibutuhkan:

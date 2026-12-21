@@ -613,3 +613,25 @@ Snapshot saja — **verifikasi ulang semuanya sebelum jalan**:
 *File master ini dibuat atas permintaan pengguna, 20 Desember 2026, supaya
 Muse di akun mana pun bisa membaca file ini lalu langsung bekerja
 mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
+
+
+---
+
+## PEMBARUAN ATURAN (21 Des 2026)
+
+- ANALYS: ambil hanya 2 warna netral per produk, tiap warna
+  subfolder sendiri berisi 4 foto produk.
+- Foto produk tersimpan tanpa wajah: potong di bawah
+  dagu/leher, torso saja. Produk harus terlihat jelas utuh
+  (dipakai torso atau ghost mannequin), jangan pakai foto
+  terlipat/flatlay.
+- Produk anak: video disesuaikan, jangan di-try-on oleh
+  karakter dewasa, cukup produk ditampilkan/dibentangkan.
+- Karakter tidak dijelaskan di prompt, hanya gunakan
+  karakter dari foto yang di-upload.
+- Prompt produksi dikunci jadi prompt default, hanya kata
+  produk yang diganti sesuai produknya.
+- Divisi NASKAH: khusus naskah VO dari produk di Drive,
+  per brand, 15 detik, 5 naskah perbandingan harga per
+  brand, disimpan sebagai
+  `naskah-vo-<brand>-harga-15detik.txt` di folder kategori.

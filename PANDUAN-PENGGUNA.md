@@ -50,7 +50,9 @@ Muse kamu akan otomatis:
 Kirim link produk ke chat ANALYS. Muse menganalisa kategori,
 brand, dan produknya, lalu menyiapkan folder di Drive:
 kategori sesuai produkmu → folder brand → subfolder
-produk (BRAND 1, BRAND 2, dst) berisi 4 gambar produk.
+produk (BRAND 1, BRAND 2, dst). Diambil 2 warna netral,
+tiap warna 4 gambar produk tanpa wajah dan terlihat jelas
+utuh, bukan foto terlipat. Produk anak tidak di-try-on.
 
 ### 2. Produksi video — chat NEXABOT / NEXFLOW
 
@@ -78,7 +80,13 @@ TikTok Studio: caption, hashtag, cover wajah jelas, dan
 tautan produk dari toko brand tersebut. Video berurutan
 tidak mengulang brand, VO, atau motif yang sama.
 
-### 5. Aturan baru — chat utama
+### 5. Naskah VO — chat NASKAH
+
+Minta naskah untuk brand tertentu. Muse membuat 5 naskah
+VO perbandingan harga durasi 15 detik per brand dan
+menyimpannya sebagai file teks di folder kategori Drive.
+
+### 6. Aturan baru — chat utama
 
 Mau ubah aturan (background, gaya kamera, awalan plastik,
 tanpa keranjang kuning, dll)? Bilang di chat utama, Muse

@@ -15,7 +15,8 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   dokumen kerja pengguna.
 - Buat chat per divisi dengan `chat.create` bila belum ada, beri
   nama persis: `ANALYS`, `NEXABOT — Generate Video`,
-  `NEXFLOW — Generate Video`, `EDIT VIDEO`, `UPLOAD TIKTOK`.
+  `NEXFLOW — Generate Video`, `EDIT VIDEO`, `UPLOAD TIKTOK`,
+  `NASKAH`.
   Chat utama berperan koordinator.
 - Kirim instruksi awal tiap divisi dengan `chat.send_message`,
   memakai template di kerangka kerja. Tiap divisi hanya
@@ -46,8 +47,14 @@ lengkapnya. Skill ini ringkasan eksekusinya.
 - ANALYS menerima link produk dari pengguna, menganalisa
   kategori, brand, dan produk, lalu menyiapkan folder Drive:
   kategori, folder nama brand, subfolder produk berpola
-  `BRAND 1`, `BRAND 2`, dan seterusnya, masing-masing berisi
-  4 gambar produk. Folder yang sudah ada tidak diduplikasi.
+  `BRAND 1`, `BRAND 2`, dan seterusnya. Ambil hanya 2 warna
+  netral per produk, tiap warna subfolder sendiri berisi
+  4 gambar produk. Foto tersimpan tanpa wajah (potong di
+  bawah dagu/leher, torso saja) dan produk terlihat jelas
+  utuh (dipakai torso atau ghost mannequin), tidak memakai
+  foto terlipat/flatlay. Folder yang sudah ada tidak
+  diduplikasi. Produk anak: video disesuaikan dan tidak
+  di-try-on oleh karakter dewasa, cukup produk ditampilkan.
 - Divisi produksi (NEXABOT hanya di Nexabot, NEXFLOW hanya di
   NexFlow) memakai mode Ingredients to Video, durasi 15 detik,
   portrait 9:16, 5 foto referensi: 1 foto karakter dan
@@ -57,7 +64,10 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   Prioritas produk yang belum punya video, lalu yang paling
   sedikit videonya. Nomor seri dikoordinasikan antar divisi
   agar tidak dobel.
-- Prompt mengikuti kerangka kerja: karakter dan produk persis
+- Prompt default dikunci, hanya kata produk yang diganti
+  sesuai produknya. Karakter tidak dijelaskan di prompt,
+  cukup gunakan karakter dari foto yang di-upload. Prompt
+  mengikuti kerangka kerja: karakter dan produk persis
   referensi, awalan produk dalam plastik kemasan (bukan box),
   background sesuai referensi pengguna, efek bokeh (subjek
   tajam, background blur lembut tapi dikenali), tanpa gambar
@@ -79,6 +89,10 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   VO paling jelas. Simpan 1 pasang video dan thumbnail nama
   sama ke folder brand di Drive, nomor seri berikutnya yang
   kosong.
+- NASKAH khusus membuat naskah VO dari produk di folder
+  Drive: per brand, durasi 15 detik, 5 naskah perbandingan
+  harga per brand, disimpan sebagai
+  `naskah-vo-<brand>-harga-15detik.txt` di folder kategori.
 - UPLOAD TIKTOK hanya bekerja saat pengguna memberi tugas
   dan jam upload. Upload realtime lewat TikTok Studio,
   tidak memakai fitur Schedule. Video berurutan tidak
