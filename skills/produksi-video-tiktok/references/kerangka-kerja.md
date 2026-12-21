@@ -690,3 +690,18 @@ menjaga urutan tidak berubah mengikuti aktivitas terakhir.
 Bila pin hanya manual, Muse memandu pengguna mem-pin satu
 per satu mengikuti urutan itu. Bila pengguna memilih
 NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
+
+
+## Update skill ke versi terbaru GitHub
+
+- Kata kunci resmi: `UPDATE SKILL KE VERSI TERBARU GITHUB`.
+  Kenali juga variasi seperti "update skill dari GitHub"
+  atau "perbarui aturan ke versi terbaru".
+- Bila pengguna mengirim kata kunci itu: ambil skill dan
+  kerangka kerja terbaru dari repo GitHub, terapkan aturan
+  barunya, dan pertahankan aturan custom pengguna yang
+  tidak bertabrakan. Laporkan ringkas apa yang berubah.
+- Bedakan dari reset: update mempertahankan aturan
+  pengguna, reset (`RESET ATURAN KE DEFAULT GITHUB`)
+  mengembalikan aturan ke default awal. Login dan file
+  pengguna tetap aman pada keduanya.

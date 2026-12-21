@@ -117,6 +117,9 @@ meneruskan ke semua divisi dan mencatatnya.
 - Muse tidak upload/posting ke TikTok sebelum kamu memberi
   tugas dan jamnya.
 - Semua pekerjaan jalan di VM Muse, bukan di PC kamu.
+- Mau aturan terbaru dari pembuat paket? Kirim kata kunci
+  `UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu.
+  Aturan baru diterapkan, aturan custom kamu tetap.
 - Aturanmu berantakan karena sering diubah? Kirim kata
   kunci `RESET ATURAN KE DEFAULT GITHUB` ke Muse kamu.
   Aturan kembali ke settingan awal GitHub dan pilihan setup

@@ -25,6 +25,10 @@ Setelah skill ini terinstal, Muse pengguna akan:
 6. Menginstal motlab untuk kebutuhan editing.
 7. Menunggu perintah pengguna sebelum render/upload/posting.
 
+Ada aturan baru dari pembuat paket? Kirim kata kunci
+`UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu: aturan
+terbaru diterapkan, aturan custom kamu tetap dipertahankan.
+
 Aturan berantakan karena terlalu banyak diubah? Kirim kata
 kunci `RESET ATURAN KE DEFAULT GITHUB` ke Muse kamu: aturan
 kembali ke settingan awal GitHub, login dan file tetap aman.

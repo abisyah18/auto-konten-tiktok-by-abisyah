@@ -126,6 +126,20 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   jelas, tautan produk 1 sampai 5 dari toko brand tersebut
   dengan produk di video sebagai tautan pertama.
 
+## Update skill ke versi terbaru GitHub
+
+- Kata kunci resmi: `UPDATE SKILL KE VERSI TERBARU GITHUB`.
+  Kenali juga variasi seperti "update skill dari GitHub"
+  atau "perbarui aturan ke versi terbaru".
+- Bila pengguna mengirim kata kunci itu: ambil skill dan
+  kerangka kerja terbaru dari repo GitHub, terapkan aturan
+  barunya, dan pertahankan aturan custom pengguna yang
+  tidak bertabrakan. Laporkan ringkas apa yang berubah.
+- Bedakan dari reset: update mempertahankan aturan
+  pengguna, reset (`RESET ATURAN KE DEFAULT GITHUB`)
+  mengembalikan aturan ke default awal. Login dan file
+  pengguna tetap aman pada keduanya.
+
 ## Reset aturan ke default GitHub
 
 - Kata kunci resmi: `RESET ATURAN KE DEFAULT GITHUB`.
