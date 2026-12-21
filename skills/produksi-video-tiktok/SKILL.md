@@ -155,6 +155,19 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   video hasil, dan folder Drive tidak dihapus. Yang direset
   hanya aturannya.
 
+## Audit berkala folder
+
+- Audit folder bahan Drive secara berkala (bawaan tiap
+  malam): cocokkan kategori folder brand dengan jenis
+  produk dan awalan nama file video+thumbnail.
+- Yang salah kategori dipindahkan ke kategori yang benar,
+  nama file disesuaikan, pasangan video+thumbnail selalu
+  pindah bersama, cek tabrakan nama dulu. Ragu jenis
+  produknya: cek thumbnail/foto produk, tetap ragu jangan
+  pindah, tanyakan ke pengguna. Jangan menghapus file.
+- Lapor hanya bila ada yang dipindahkan, ada keraguan,
+  atau audit gagal.
+
 ## Dokumentasi dan backup
 
 - Catat pembelajaran di file MD terpisah per divisi di
