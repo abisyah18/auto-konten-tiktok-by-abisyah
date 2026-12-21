@@ -661,3 +661,21 @@ mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
   NexFlow, Nexabot, TikTok tetap, tidak login ulang. File
   pengguna (produk, VO, video, folder Drive) tidak dihapus;
   yang direset hanya aturannya.
+
+### Aturan warna video (21 Des 2026)
+
+Tone warna karakter, produk, dan background harus balance, realistis, dan menyatu dalam satu ruangan yang sama.
+
+- Temperatur warna karakter, produk, dan BG harus sama; jangan ada yang lebih dingin atau lebih hangat sendiri.
+- Background jangan terlalu oranye/kuning dan saturasinya jangan berlebihan.
+- Karakter jangan terlalu terang seperti ditempel di depan background.
+- Kulit natural, tidak pucat, tidak plastik, dan tidak terlalu mulus.
+- Baju putih tetap putih natural; highlight jangan blown sampai motif dan tekstur kain hilang.
+- Warna produk sesuai aslinya, tidak berubah karena grading.
+- Bagian hitam jangan terlalu pekat/crush; detail tetap terlihat.
+- Kontras lembut dan realistis, jangan terlalu keras.
+- Bayangan karakter menyatu dengan lantai dan ruangan.
+- Pencahayaan natural seperti lampu ruangan, tanpa studio glow, ring light, atau rim light berlebihan.
+- Hasil akhir tidak boleh kelihatan AI atau seperti karakter ditempel.
+
+Tone jomplang, karakter terlalu terang, BG terlalu oranye, atau detail produk hilang karena terlalu terang = QC gagal / wajib diperbaiki grading-nya.
