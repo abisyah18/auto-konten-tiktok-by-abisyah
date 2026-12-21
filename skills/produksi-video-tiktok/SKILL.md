@@ -18,6 +18,17 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   `NEXFLOW — Generate Video`, `EDIT VIDEO`, `UPLOAD TIKTOK`,
   `NASKAH`.
   Chat utama berperan koordinator.
+  Urutan sidebar wajib persis seperti ini dari atas:
+  Main chat, NEXFLOW — Generate Video,
+  NEXABOT — Generate Video, EDIT VIDEO, UPLOAD TIKTOK,
+  ANALYS, NASKAH. Buat chat divisi mengikuti urutan itu,
+  lalu pin semuanya (bila alat pin tersedia) supaya
+  urutannya tidak berubah mengikuti aktivitas terakhir.
+  Bila pin hanya bisa manual di aplikasi pengguna, pandu
+  pengguna mem-pin satu per satu mengikuti urutan di atas
+  sampai sidebar sama persis. Bila pengguna memilih
+  NexFlow saja, chat NEXABOT tidak dibuat dan urutan
+  sisanya tetap sama.
 - Kirim instruksi awal tiap divisi dengan `chat.send_message`,
   memakai template di kerangka kerja. Tiap divisi hanya
   melaporkan pekerjaannya sendiri.

@@ -40,7 +40,12 @@ Muse kamu akan otomatis:
    Google Drive (karakter, kategori produk, VO).
 2. Membuat chat per divisi: ANALYS, NEXABOT — Generate Video,
    NEXFLOW — Generate Video, EDIT VIDEO, UPLOAD TIKTOK.
-3. Memetakan tugas tiap divisi.
+3. Memetakan tugas tiap divisi. Chat divisi di-pin otomatis
+   dengan urutan tetap: Main chat, NEXFLOW, NEXABOT,
+   EDIT VIDEO, UPLOAD TIKTOK, ANALYS, NASKAH — jadi tidak
+   berantakan mengikuti chat yang terakhir aktif. Kalau
+   aplikasimu pin-nya manual, Muse memandumu mem-pin
+   mengikuti urutan itu.
 4. Menanyakan sekali: produksi NexFlow saja atau dua-duanya
    sama Nexabot, dan VO mau suara wanita atau pria.
    Pilihanmu disimpan, tidak ditanya lagi.

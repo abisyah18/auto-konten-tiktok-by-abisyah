@@ -679,3 +679,14 @@ Tone warna karakter, produk, dan background harus balance, realistis, dan menyat
 - Hasil akhir tidak boleh kelihatan AI atau seperti karakter ditempel.
 
 Tone jomplang, karakter terlalu terang, BG terlalu oranye, atau detail produk hilang karena terlalu terang = QC gagal / wajib diperbaiki grading-nya.
+
+
+## Urutan sidebar chat divisi
+
+Chat divisi dibuat dan di-pin dengan urutan tetap dari atas:
+Main chat, NEXFLOW — Generate Video, NEXABOT — Generate
+Video, EDIT VIDEO, UPLOAD TIKTOK, ANALYS, NASKAH. Pin
+menjaga urutan tidak berubah mengikuti aktivitas terakhir.
+Bila pin hanya manual, Muse memandu pengguna mem-pin satu
+per satu mengikuti urutan itu. Bila pengguna memilih
+NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
