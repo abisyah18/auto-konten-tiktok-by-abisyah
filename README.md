@@ -15,10 +15,19 @@ Setelah skill ini terinstal, Muse pengguna akan:
    EDIT VIDEO, UPLOAD TIKTOK, NASKAH) dan memberi tiap chat tugasnya.
 3. Memetakan semua pekerjaan: analisa produk, produksi,
    QC, editing, simpan Drive, upload TikTok realtime.
-4. Meminta pengguna menghubungkan/login akun yang dibutuhkan:
-   Google Drive, NexFlow, Nexabot, TikTok Studio.
-5. Menginstal motlab untuk kebutuhan editing.
-6. Menunggu perintah pengguna sebelum render/upload/posting.
+4. Menanyakan sekali saat setup: produksi NexFlow saja atau
+   NexFlow + Nexabot, dan VO suara wanita atau pria.
+5. Meminta pengguna menghubungkan/login akun yang dibutuhkan:
+   Google Drive, NexFlow, Nexabot (bila dipilih), TikTok Studio.
+   Pengguna tidak perlu punya database VO: setiap produk baru
+   dari link di ANALYS otomatis dibuatkan 5 VO berbeda sesuai
+   produknya (15 detik, 40-45 kata tempo cepat).
+6. Menginstal motlab untuk kebutuhan editing.
+7. Menunggu perintah pengguna sebelum render/upload/posting.
+
+Aturan berantakan karena terlalu banyak diubah? Kirim kata
+kunci `RESET ATURAN KE DEFAULT GITHUB` ke Muse kamu: aturan
+kembali ke settingan awal GitHub, login dan file tetap aman.
 
 Pengguna cukup menghubungkan/login akunnya sendiri dan memberi
 perintah. Tidak ada akun, password, atau data pribadi pembuat

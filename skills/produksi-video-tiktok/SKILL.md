@@ -28,9 +28,14 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   (`BATIK`, `KOKO`, `KEMEJA`, `KAOS`), dan `VO` berisi
   subfolder VO per kategori. Jangan menduplikasi folder yang
   sudah ada.
+- Tanyakan sekali saja saat setup awal, lalu simpan sebagai
+  default pengguna: (1) produksi memakai NexFlow saja, atau
+  NexFlow + Nexabot dua-duanya; (2) VO memakai suara wanita
+  atau pria. Jangan tanya lagi untuk produk berikutnya,
+  kecuali pengguna minta ganti.
 - Pandu pengguna login sendiri di browser VM/cloud Muse:
-  NexFlow (nexflow.my.id), Nexabot (nexabot.id/video-generator),
-  TikTok Studio. Password/OTP tidak pernah lewat chat, gunakan
+  NexFlow (nexflow.my.id), Nexabot (nexabot.id/video-generator)
+  hanya bila pengguna memilih dua-duanya, TikTok Studio. Password/OTP tidak pernah lewat chat, gunakan
   kartu aman browser. Semua divisi bekerja di VM Muse, bukan
   di PC/Chrome pengguna.
 - Instal motlab dari https://github.com/staryone/motlab ke
@@ -89,10 +94,19 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   VO paling jelas. Simpan 1 pasang video dan thumbnail nama
   sama ke folder brand di Drive, nomor seri berikutnya yang
   kosong.
-- NASKAH khusus membuat naskah VO dari produk di folder
-  Drive: per brand, durasi 15 detik, 5 naskah perbandingan
-  harga per brand, disimpan sebagai
-  `naskah-vo-<brand>-harga-15detik.txt` di folder kategori.
+- NASKAH membuat naskah sekaligus file VO. Pengguna tidak
+  perlu punya database VO: setiap ANALYS menerima link dan
+  menyiapkan produk baru, NASKAH otomatis membuat 5 VO
+  berbeda untuk produk itu sesuai produknya, durasi 15
+  detik, naskah 40-45 kata untuk tempo cepat, memakai suara
+  wanita/pria pilihan pengguna saat setup (bawaan: suara
+  Indonesia agak cepat, gaya santai seperti bicara dengan
+  teman). File VO disimpan ke folder VO Drive sebagai
+  database VO pengguna, durasi dipaskan 15 detik dengan
+  penyesuaian tempo, tidak dipotong. Bila pengguna mengirim
+  file VO sendiri, VO pengguna yang dipakai. Naskahnya
+  disimpan sebagai `naskah-vo-<brand>-harga-15detik.txt`
+  di folder kategori.
 - UPLOAD TIKTOK hanya bekerja saat pengguna memberi tugas
   dan jam upload. Upload realtime lewat TikTok Studio,
   tidak memakai fitur Schedule. Video berurutan tidak
@@ -100,6 +114,21 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   dan hashtag relevan, cover thumbnail pasangan dengan wajah
   jelas, tautan produk 1 sampai 5 dari toko brand tersebut
   dengan produk di video sebagai tautan pertama.
+
+## Reset aturan ke default GitHub
+
+- Kata kunci resmi: `RESET ATURAN KE DEFAULT GITHUB`.
+  Kenali juga variasi seperti "kembalikan ke settingan awal
+  GitHub" atau "reset aturan ke default".
+- Bila pengguna mengirim kata kunci itu: baca ulang skill
+  dan kerangka kerja terbaru dari repo GitHub, kembalikan
+  aturan lokal dan MD tiap divisi ke aturan awal/default
+  seperti pertama terinstal, lalu tanyakan lagi dua pilihan
+  setup (NexFlow saja atau dua-duanya; VO wanita atau pria).
+- Login tetap: Google Drive, NexFlow, Nexabot, dan TikTok
+  tidak perlu login ulang. File pengguna tetap: produk, VO,
+  video hasil, dan folder Drive tidak dihapus. Yang direset
+  hanya aturannya.
 
 ## Dokumentasi dan backup
 

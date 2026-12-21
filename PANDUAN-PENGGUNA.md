@@ -10,7 +10,11 @@ Kamu cukup: instal, hubungkan/login akunmu, lalu beri perintah.
 ## Syarat
 
 - Punya Muse (aplikasi/web Muse).
-- Punya akun Google Drive, NexFlow, Nexabot, dan TikTok.
+- Punya akun Google Drive, NexFlow, dan TikTok. Nexabot
+  opsional: saat setup kamu bisa pilih produksi NexFlow saja
+  atau NexFlow + Nexabot dua-duanya.
+- Tidak perlu punya database VO. Muse yang membuatkan VO
+  untuk tiap produkmu.
   Belum punya GitHub tidak masalah, repo ini publik.
 - Siapkan foto karakter/model kamu dan foto produkmu.
   Nanti Muse yang menyiapkan foldernya.
@@ -37,11 +41,15 @@ Muse kamu akan otomatis:
 2. Membuat chat per divisi: ANALYS, NEXABOT — Generate Video,
    NEXFLOW — Generate Video, EDIT VIDEO, UPLOAD TIKTOK.
 3. Memetakan tugas tiap divisi.
-4. Memandu kamu menghubungkan Google Drive dan login
-   NexFlow, Nexabot, TikTok Studio. Login kamu lakukan
-   sendiri, password jangan pernah dikirim lewat chat.
-5. Menginstal motlab untuk editing.
-6. Melaporkan kesiapan dan menunggu perintahmu.
+4. Menanyakan sekali: produksi NexFlow saja atau dua-duanya
+   sama Nexabot, dan VO mau suara wanita atau pria.
+   Pilihanmu disimpan, tidak ditanya lagi.
+5. Memandu kamu menghubungkan Google Drive dan login
+   NexFlow, Nexabot (kalau dipilih), TikTok Studio. Login
+   kamu lakukan sendiri, password jangan pernah dikirim
+   lewat chat.
+6. Menginstal motlab untuk editing.
+7. Melaporkan kesiapan dan menunggu perintahmu.
 
 ## Cara pakai sehari-hari
 
@@ -80,11 +88,15 @@ TikTok Studio: caption, hashtag, cover wajah jelas, dan
 tautan produk dari toko brand tersebut. Video berurutan
 tidak mengulang brand, VO, atau motif yang sama.
 
-### 5. Naskah VO — chat NASKAH
+### 5. Naskah + VO otomatis — chat NASKAH
 
-Minta naskah untuk brand tertentu. Muse membuat 5 naskah
-VO perbandingan harga durasi 15 detik per brand dan
-menyimpannya sebagai file teks di folder kategori Drive.
+Kamu tidak perlu punya stok VO. Setiap kamu kirim link
+produk ke ANALYS, divisi NASKAH otomatis membuatkan 5 VO
+berbeda untuk produk itu, sesuai produknya, durasi 15 detik
+(40-45 kata, tempo cepat), dengan suara wanita/pria pilihanmu
+saat setup. VO tersimpan di folder VO Drive jadi database
+VO kamu sendiri. Punya file VO sendiri? Kirim saja, VO kamu
+yang dipakai.
 
 ### 6. Aturan baru — chat utama
 
@@ -100,6 +112,11 @@ meneruskan ke semua divisi dan mencatatnya.
 - Muse tidak upload/posting ke TikTok sebelum kamu memberi
   tugas dan jamnya.
 - Semua pekerjaan jalan di VM Muse, bukan di PC kamu.
+- Aturanmu berantakan karena sering diubah? Kirim kata
+  kunci `RESET ATURAN KE DEFAULT GITHUB` ke Muse kamu.
+  Aturan kembali ke settingan awal GitHub dan pilihan setup
+  ditanyakan lagi, tapi login dan semua filemu tetap aman,
+  tidak perlu login ulang.
 - Dokumen kerja dan aturanmu dibackup berkala ke Google
   Drive, jadi kalau pindah akun Muse, tinggal suruh Muse
   baru membaca dokumen kerangkanya dan lanjut kerja.

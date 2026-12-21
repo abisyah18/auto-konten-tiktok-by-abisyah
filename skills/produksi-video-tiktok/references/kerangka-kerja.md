@@ -635,3 +635,29 @@ mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
   per brand, 15 detik, 5 naskah perbandingan harga per
   brand, disimpan sebagai
   `naskah-vo-<brand>-harga-15detik.txt` di folder kategori.
+
+
+## Pembaruan: VO otomatis, pilihan setup, reset aturan
+
+- Pengguna tidak perlu punya database VO. Setiap link produk
+  masuk ke ANALYS dan produknya disiapkan, divisi NASKAH
+  otomatis membuat 5 VO berbeda untuk produk itu sesuai
+  produknya: durasi 15 detik, naskah 40-45 kata untuk tempo
+  cepat, gaya santai. File VO disimpan ke folder VO Drive
+  sebagai database VO pengguna, durasi dipaskan 15 detik
+  lewat penyesuaian tempo, tidak dipotong. Bila pengguna
+  mengirim file VO sendiri, VO pengguna yang dipakai.
+- Pilihan ditanyakan sekali saja saat setup awal, lalu
+  disimpan sebagai default: (1) produksi NexFlow saja atau
+  NexFlow + Nexabot dua-duanya (login Nexabot hanya bila
+  dipilih); (2) VO suara wanita atau pria. Tidak ditanya
+  lagi untuk produk berikutnya kecuali pengguna minta ganti.
+- Kata kunci reset resmi: `RESET ATURAN KE DEFAULT GITHUB`
+  (kenali juga "kembalikan ke settingan awal GitHub" dan
+  "reset aturan ke default"). Muse membaca ulang skill dan
+  kerangka kerja terbaru dari repo GitHub, mengembalikan
+  aturan lokal dan MD tiap divisi ke default awal, lalu
+  menanyakan lagi dua pilihan setup. Login Google Drive,
+  NexFlow, Nexabot, TikTok tetap, tidak login ulang. File
+  pengguna (produk, VO, video, folder Drive) tidak dihapus;
+  yang direset hanya aturannya.
