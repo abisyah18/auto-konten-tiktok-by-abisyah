@@ -9,8 +9,11 @@ dan analisa produk.
 
 Setelah skill ini terinstal, Muse pengguna akan:
 
-1. Membuat struktur folder kerja lokal dan folder bahan di
-   Google Drive.
+1. Membuat struktur folder kerja lokal dan folder awalan di
+   Google Drive, cukup `BAHAN VIDEO` -> `VO`. Folder kategori,
+   merek, dan produk tidak dibuat di awal; nanti AI membuat
+   folder sesuai produk yang pengguna input via link, lalu
+   subfolder lainnya.
 2. Membuat chat per divisi (ANALYS, NEXABOT, NEXFLOW,
    EDIT VIDEO, UPLOAD TIKTOK, NASKAH) dan memberi tiap chat tugasnya.
 3. Memetakan semua pekerjaan: analisa produk, produksi,
@@ -23,7 +26,11 @@ Setelah skill ini terinstal, Muse pengguna akan:
    dari link di ANALYS otomatis dibuatkan 5 VO berbeda sesuai
    produknya (15 detik, 40-45 kata tempo cepat).
 6. Menginstal motlab untuk kebutuhan editing.
-7. Menunggu perintah pengguna sebelum render/upload/posting.
+7. Membuat jadwal auto backup data ke Google Drive pengguna
+   setiap hari jam 06.00 pagi waktu pengguna: dokumen
+   kerja/MD tiap divisi + file master diupdate otomatis ke
+   file yang sama di Drive, tanpa duplikat.
+8. Menunggu perintah pengguna sebelum render/upload/posting.
 
 Ada aturan baru dari pembuat paket? Kirim kata kunci
 `UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu: aturan

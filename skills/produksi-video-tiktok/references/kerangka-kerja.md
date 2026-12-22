@@ -67,12 +67,15 @@ ke TikTok dengan link produk.
    dicatat ke MD. Kalau update: edit file MD yang sama, lalu **update
    file yang sama di Google Drive** (bukan bikin duplikat). File master
    ini juga di-update dengan cara yang sama kalau kerangkanya berubah.
-   Selain itu **backup berkala ke Drive** (pengguna, 20 Des 2026): setiap
-   ±2 jam file master + MD tiap divisi di-update ke file yang sama di
-   Drive folder BAHAN VIDEO (script
-   `~/workspace/pembelajaran/backup-ke-drive.sh`, jadwal
-   `backup-drive-berkala`), tanpa duplikat. Laporan ke pengguna hanya
-   kalau backup gagal/ada file baru.
+   Selain itu **auto backup data ke Drive pengguna** (22 Des 2026):
+   setiap hari jam 06.00 pagi waktu pengguna, update otomatis.
+   Saat instal/setup, Muse pengguna membuat jadwal backup harian
+   jam 06.00 itu. Yang dibackup: dokumen kerja/MD pembelajaran
+   tiap divisi + file master, di-update ke file yang sama di
+   Drive folder BAHAN VIDEO pengguna (script
+   `~/workspace/pembelajaran/backup-ke-drive.sh`), tanpa duplikat.
+   Laporan ke pengguna hanya kalau backup gagal/ada file baru
+   yang pertama kali dibackup.
 10. **Semua divisi bekerja di VM Muse** (pengguna, 20 Des 2026): produksi
     Nexabot dan NexFlow di browser VM/cloud (akun sudah login di VM),
     editing lokal di VM, upload TikTok dari browser VM. Bukan di
@@ -99,10 +102,13 @@ ke TikTok dengan link produk.
 
 Urutan mulai:
 
-1. **Hubungkan Google Drive** pengguna. Folder bahan utama:
-   **BAHAN VIDEO**
-   (<link-drive>
-   Struktur folder ada di Bagian 4.
+1. **Hubungkan Google Drive** pengguna. Folder awalan yang
+   dibuat saat instal cukup: **BAHAN VIDEO** -> **VO** saja.
+   Folder kategori/merek/produk TIDAK dibuat di awal; nanti
+   tergantung produk apa yang pengguna input via link, ANALYS
+   membuat folder sesuai produknya lalu subfolder lainnya
+   (kategori -> merek -> produk/warna). Struktur folder ada
+   di Bagian 4.
 2. **Login akun-akun** (pengguna login sendiri lewat kartu login aman /
    browser-nya; jangan minta password lewat chat):
    - NexFlow: https://www.nexflow.my.id — akun **<username-nexflow>**.
@@ -188,17 +194,24 @@ UPLOAD TIKTOK (realtime pada jam dari pengguna)
 
 ## 4. STRUKTUR GOOGLE DRIVE
 
-Folder utama: **BAHAN VIDEO**. Isinya:
+Folder utama: **BAHAN VIDEO**. Folder awalan saat instal cukup
+**BAHAN VIDEO -> VO** saja. Folder kategori/merek/produk tidak
+dibuat di awal; folder-folder itu dibuat ANALYS nanti, tergantung
+produk apa yang pengguna input via link, mengikuti produknya lalu
+subfolder lainnya. Setelah produk masuk, isinya berkembang jadi:
 
-- `KARAKTER` — foto karakter/model referensi.
-- `BATIK`, `KOKO`, `KEMEJA`, `KAOS` — kategori produk; di dalamnya
-  folder per brand, lalu folder per motif/varian berisi foto produk.
+- `VO` — voice over (satu-satunya subfolder awalan); subfolder VO
+  per kategori dibuat mengikuti produk yang masuk, misalnya
+  `VO BATIK`, `VO KEMEJA`, `VO KAOS`, `VO KOKO`. File VO contoh:
+  `vo-43-hook-warna-terang.wav`, `vo-koko-06-lebaran.wav`.
+- Folder kategori sesuai produk yang diinput (misalnya `BATIK`,
+  `KOKO`, `KEMEJA`, `KAOS` untuk fashion); di dalamnya folder per
+  brand, lalu folder per motif/varian berisi foto produk.
   Contoh brand: BATIK ARFABATIK67, ALFA, AZMII, MIANA, JAWA BALI;
   KOKO ALKHALIS, OSMEN, SAIBA08, THEWANDS, SALLY; KEMEJA ANTI NODA;
   KAOS SVNT STUDIO, PARAQUE.
-- `VO` — voice over, subfolder per kategori: `VO BATIK`, `VO KEMEJA`,
-  `VO KAOS`, `VO KOKO`. File VO contoh:
-  `vo-43-hook-warna-terang.wav`, `vo-koko-06-lebaran.wav`.
+- `KARAKTER` — foto karakter/model referensi, dibuat saat
+  pengguna mengirim foto karakternya.
 - `database link.txt`, `prompt video batik.txt` — baca prompt template
   di file itu sebelum produksi kalau tersedia.
 - File MD pembelajaran per chat + file master ini juga disimpan di

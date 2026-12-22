@@ -33,12 +33,14 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   memakai template di kerangka kerja. Tiap divisi hanya
   melaporkan pekerjaannya sendiri.
 - Pandu pengguna menghubungkan Google Drive lewat konektor
-  Drive Muse. Setelah terhubung, buat/temukan folder bahan
-  utama di Drive (nama dipilih pengguna, bawaan:
-  `BAHAN VIDEO`) dengan subfolder `KARAKTER`, kategori produk
-  (`BATIK`, `KOKO`, `KEMEJA`, `KAOS`), dan `VO` berisi
-  subfolder VO per kategori. Jangan menduplikasi folder yang
-  sudah ada.
+  Drive Muse. Setelah terhubung, folder awalan yang dibuat
+  cukup: `BAHAN VIDEO` -> `VO` saja (nama folder utama bisa
+  dipilih pengguna, bawaan: `BAHAN VIDEO`). Folder kategori,
+  merek, dan produk TIDAK dibuat di awal; nanti tergantung
+  produk apa yang pengguna input via link, ANALYS membuat
+  folder sesuai produknya lalu subfolder lainnya
+  (kategori -> merek -> produk/warna). Jangan menduplikasi
+  folder yang sudah ada.
 - Tanyakan sekali saja saat setup awal, lalu simpan sebagai
   default pengguna: (1) produksi memakai NexFlow saja, atau
   NexFlow + Nexabot dua-duanya; (2) VO memakai suara wanita
@@ -175,9 +177,14 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   Drive. Update file yang sama, jangan membuat duplikat.
 - MD hanya diupdate bila ada perubahan aturan atau pengguna
   menyuruh catat/update. Hasil kerja rutin dilaporkan di chat.
-- Backup berkala file master dan MD tiap divisi ke Drive
-  (bawaan tiap 2 jam dengan `cron.add`), diam bila aman,
-  lapor hanya bila gagal atau ada file baru.
+- Auto backup data ke Drive pengguna setiap hari jam 06.00
+  pagi waktu pengguna, update otomatis: saat instal/setup,
+  buat jadwal backup harian jam 06.00 itu (misalnya dengan
+  `cron.add`). Yang dibackup: dokumen kerja/MD pembelajaran
+  tiap divisi + file master, diupdate ke file yang sama di
+  Drive pengguna tanpa duplikat. Diam bila aman, lapor hanya
+  bila backup gagal atau ada file baru yang pertama kali
+  dibackup.
 
 ## Batas keras
 

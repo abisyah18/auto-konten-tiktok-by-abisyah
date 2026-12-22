@@ -36,8 +36,11 @@ render atau upload apa pun.
 
 Muse kamu akan otomatis:
 
-1. Membuat folder kerja dan struktur folder bahan di
-   Google Drive (karakter, kategori produk, VO).
+1. Membuat folder kerja dan folder awalan di Google Drive,
+   cukup `BAHAN VIDEO` -> `VO`. Folder kategori, merek, dan
+   produk tidak dibuat di awal; nanti tergantung produk apa
+   yang kamu input via link, AI membuat folder sesuai
+   produknya lalu subfolder lainnya.
 2. Membuat chat per divisi: ANALYS, NEXABOT — Generate Video,
    NEXFLOW — Generate Video, EDIT VIDEO, UPLOAD TIKTOK.
 3. Memetakan tugas tiap divisi. Chat divisi di-pin otomatis
@@ -54,7 +57,10 @@ Muse kamu akan otomatis:
    kamu lakukan sendiri, password jangan pernah dikirim
    lewat chat.
 6. Menginstal motlab untuk editing.
-7. Melaporkan kesiapan dan menunggu perintahmu.
+7. Membuat jadwal auto backup data ke Google Drive kamu
+   setiap hari jam 06.00 pagi, update otomatis tanpa
+   duplikat.
+8. Melaporkan kesiapan dan menunggu perintahmu.
 
 ## Cara pakai sehari-hari
 
@@ -125,8 +131,10 @@ meneruskan ke semua divisi dan mencatatnya.
   Aturan kembali ke settingan awal GitHub dan pilihan setup
   ditanyakan lagi, tapi login dan semua filemu tetap aman,
   tidak perlu login ulang.
-- Dokumen kerja dan aturanmu dibackup berkala ke Google
-  Drive, jadi kalau pindah akun Muse, tinggal suruh Muse
-  baru membaca dokumen kerangkanya dan lanjut kerja.
+- Dokumen kerja dan aturanmu di-auto-backup ke Google Drive
+  kamu setiap hari jam 06.00 pagi, update otomatis ke file
+  yang sama tanpa duplikat, jadi kalau pindah akun Muse,
+  tinggal suruh Muse baru membaca dokumen kerangkanya dan
+  lanjut kerja.
 
 Selamat produksi. Gas!
