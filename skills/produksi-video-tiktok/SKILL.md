@@ -229,3 +229,7 @@ Prompt konsep OOTD cowok yang dipakai trial DANANTA menjadi prompt default berik
 ### Serah terima per video + kedaluwarsa Galeri (22 Des 2026)
 
 Galeri NexFlow punya waktu kedaluwarsa: video completed jangan dibiarkan sampai terhapus. Setiap video jadi langsung QC; lolos langsung Remove Watermark, download bersih, dan kirim ke EDIT VIDEO satu-satu saat itu juga — jangan menunggu batch/produk lain selesai. Cek kiriman manual Abi ke EDIT VIDEO sebelum serah terima agar video yang sama tidak dobel.
+
+### Dua window NexFlow (22 Des 2026)
+
+Produksi memakai dua window/VM browser: window 1 fokus submit/produksi, window 2 khusus memantau Gallery/Progress, QC, Remove Watermark, dan download bersih video completed sebelum kedaluwarsa, lalu serah EDIT satu-satu. Pembagian ini agar video cepat tersimpan dan tidak hilang.
