@@ -67,7 +67,11 @@ Muse kamu akan otomatis:
 ### 1. Tambah produk baru — chat ANALYS
 
 Kirim link produk ke chat ANALYS. Muse menganalisa kategori,
-brand, dan produknya, lalu menyiapkan folder di Drive:
+brand, dan produknya, lalu menyiapkan folder di Drive.
+Analisanya wajib cepat, jangan lama-lama: dikerjakan
+secepatnya, paralel bila bisa, langsung ambil foto, buat
+folder, simpan gambar, lalu lapor — tidak menunggu berlarut.
+Folder di Drive:
 kategori sesuai produkmu → folder brand → subfolder
 produk (BRAND 1, BRAND 2, dst). Diambil 2 warna netral,
 tiap warna 4 gambar produk tanpa wajah dan terlihat jelas

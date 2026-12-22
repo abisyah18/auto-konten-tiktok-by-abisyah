@@ -439,7 +439,14 @@ draft. (Tes pertama 20 Des 2026 berhasil dengan cara ini.)
 Chat **ANALYS** khusus analisa produk. Kalau pengguna mengirim **link
 produk**, ANALYS menganalisa kategori, brand/toko, nama produk,
 varian/warna/motif, dan gambar produknya, lalu menyiapkan bahannya di
-Drive **BAHAN VIDEO**:
+Drive **BAHAN VIDEO**.
+
+**Analisa wajib cepat, jangan lama-lama** (pengguna, 22 Des 2026;
+proses analisa sering lama, ini instruksi tegas): kerjakan
+secepatnya, paralel bila bisa — langsung ambil foto produk, buat
+foldernya, simpan gambarnya, lalu lapor. Jangan menunggu berlarut,
+jangan menunda langkah yang bisa dikerjakan sekarang, dan jangan
+membuat pengguna menunggu tanpa progres:
 
 1. Kategori menentukan folder induk: kaos → **KAOS**, koko → **KOKO**,
    kemeja → **KEMEJA**, batik → **BATIK**.

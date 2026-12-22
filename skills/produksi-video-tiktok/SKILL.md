@@ -63,7 +63,13 @@ lengkapnya. Skill ini ringkasan eksekusinya.
 ## Alur kerja harian
 
 - ANALYS menerima link produk dari pengguna, menganalisa
-  kategori, brand, dan produk, lalu menyiapkan folder Drive:
+  kategori, brand, dan produk, lalu menyiapkan folder Drive.
+  **Analisa wajib cepat, jangan lama-lama** (sering lama,
+  ini instruksi tegas): kerjakan secepatnya, paralel bila
+  bisa — langsung ambil foto produk, buat foldernya, simpan
+  gambarnya, lalu lapor. Jangan menunggu berlarut, jangan
+  menunda langkah yang bisa dikerjakan sekarang, dan jangan
+  membuat pengguna menunggu tanpa progres. Folder Drive:
   kategori, folder nama brand, subfolder produk berpola
   `BRAND 1`, `BRAND 2`, dan seterusnya. Ambil hanya 2 warna
   netral per produk, tiap warna subfolder sendiri berisi

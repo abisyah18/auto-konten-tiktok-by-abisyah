@@ -18,6 +18,10 @@ Setelah skill ini terinstal, Muse pengguna akan:
    EDIT VIDEO, UPLOAD TIKTOK, NASKAH) dan memberi tiap chat tugasnya.
 3. Memetakan semua pekerjaan: analisa produk, produksi,
    QC, editing, simpan Drive, upload TikTok realtime.
+   Analisa produk di ANALYS wajib cepat, jangan lama-lama:
+   dikerjakan secepatnya, paralel bila bisa, langsung ambil
+   foto, buat folder, simpan gambar, lalu lapor — tidak
+   menunggu berlarut.
 4. Menanyakan sekali saat setup: produksi NexFlow saja atau
    NexFlow + Nexabot, dan VO suara wanita atau pria.
 5. Meminta pengguna menghubungkan/login akun yang dibutuhkan:
