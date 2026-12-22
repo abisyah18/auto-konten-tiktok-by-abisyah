@@ -221,3 +221,7 @@ Tone warna karakter, produk, dan background harus balance, realistis, dan menyat
 - Hasil akhir tidak boleh kelihatan AI atau seperti karakter ditempel.
 
 Tone jomplang, karakter terlalu terang, BG terlalu oranye, atau detail produk hilang karena terlalu terang = QC gagal / wajib diperbaiki grading-nya.
+
+### Prompt + BG default OOTD (22 Des 2026)
+
+Prompt konsep OOTD cowok yang dipakai trial DANANTA menjadi prompt default berikutnya: aturan default tetap penuh (karakter Drive KARAKTER tidak dideskripsikan, produk persis referensi tanpa wajah, plastik awal, keluar-masuk memakai produk sama, tunjuk bawah kiri akhir, portrait 9:16, tanpa VO/dialog bawaan — VO memakai VO biasa dari folder Drive saat editing, warna balance realistis anti kuning, tanpa ikon keranjang kuning), ditambah rasa OOTD: hook hasil akhir outfit lengkap di awal, pose percaya diri aktif, putar badan, tunjuk detail kerah/kancing/bahan/fit, pose santai. Background default: rooftop siang (lantai ubin terakota, langit biru berawan, gedung kota) dari Drive, image 5. Produksi produk belum ada video: 1 produk 10 video. Antrean paralel sebisa NexFlow, jangan menunggu satu beres. Cek kiriman manual Abi ke EDIT VIDEO agar tidak dobel serah terima.
