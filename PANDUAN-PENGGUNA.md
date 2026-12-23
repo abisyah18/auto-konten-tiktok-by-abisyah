@@ -75,7 +75,20 @@ Muse kamu akan otomatis:
    pernah meminta password); dan tap tombol Update Skill
    untuk ikut aturan versi terbaru GitHub. Datanya
    diperbarui berkala oleh Muse kamu.
-9. Melaporkan kesiapan dan menunggu perintahmu.
+9. Mengarahkan kamu login TikTok dulu di chat utama,
+   karena login TikTok pakai QR dan QR tidak bisa
+   ditampilkan di dalam Space. Login QR dan semua proses
+   yang tidak bisa dikerjakan di Space, termasuk ambil
+   alih browser, dibereskan di chat utama dulu. Kamu
+   login sendiri, password/OTP jangan pernah dikirim
+   lewat chat.
+10. Setelah itu beres, Muse menyuruh kamu membuka Space
+    dashboard untuk proses selanjutnya: perintah per
+    divisi, tutorial, status produksi, stok, jadwal
+    upload, update skill, dan koneksi lain. Chat utama
+    untuk pintu masuk dan login yang butuh tampilan
+    browser, Space untuk kerja hariannya.
+11. Melaporkan kesiapan dan menunggu perintahmu.
 
 ## Cara pakai sehari-hari
 

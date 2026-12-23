@@ -56,7 +56,15 @@ Setelah skill ini terinstal, Muse pengguna akan:
     password), dan tombol Update Skill / Reset ke Default
     GitHub. Data dashboard diperbarui berkala oleh Muse
     pengguna.
-11. Upload bisa per tugas + jam, atau opsi kuota harian:
+11. Alur onboarding: habis instal, proses pertama login
+    TikTok dulu di chat utama karena QR tidak bisa
+    ditampilkan di Space. Login QR dan semua yang tidak
+    bisa diproses di Space, termasuk ambil alih browser,
+    dibereskan di chat utama dulu; setelah beres, pengguna
+    diarahkan membuka Space dashboard untuk proses
+    selanjutnya (perintah divisi, tutorial, status, stok,
+    jadwal, update skill, koneksi lain).
+12. Upload bisa per tugas + jam, atau opsi kuota harian:
     pengguna memberi kuota/hari + durasi, Muse mengatur jam
     dan pembagian semua brand kebagian, tetap realtime
     satu-satu berjarak (bukan Schedule TikTok). Sesudah

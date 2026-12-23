@@ -847,6 +847,27 @@ Isi dashboard:
   konfirmasi dulu. Tampilkan versi skill terakhir yang
   diketahui dan status update terakhir di dashboard.
 
+### Alur onboarding: chat utama dulu, baru Space (23 Des 2026)
+
+Habis instal/setup, proses pertama diarahkan login TikTok
+dulu di chat utama, karena login TikTok memakai QR dan QR
+tidak bisa ditampilkan di dalam Space. Login QR dan semua
+proses yang tidak bisa dikerjakan di Space — termasuk ambil
+alih browser (takeover), kartu aman, dan login yang butuh
+tampilan browser VM — dimulai dan dibereskan di chat utama
+dulu. Pengguna login sendiri; password/OTP tidak pernah
+lewat chat dan tidak pernah diminta Space.
+
+Setelah login TikTok dan proses chat-utama itu beres, Muse
+mengarahkan pengguna membuka Space dashboard cermin untuk
+proses selanjutnya: perintah per divisi, tutorial, status
+produksi, stok, jadwal upload, update skill, dan koneksi
+lain yang bisa dimulai dari Space. Jangan menyuruh pengguna
+bolak-balik: chat utama untuk pintu masuk dan login yang
+butuh tampilan browser, Space untuk kerja hariannya. Bila
+nanti ada login QR/takeover lagi, kembali sebentar ke chat
+utama untuk membereskannya, lalu arahkan lagi ke Space.
+
 Data dashboard diperbarui berkala oleh Muse pengguna
 (misalnya tiap jam, dan saat ada perubahan besar seperti
 produksi selesai, produk baru siap, atau upload tayang):
