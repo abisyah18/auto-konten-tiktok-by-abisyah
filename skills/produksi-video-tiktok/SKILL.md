@@ -59,6 +59,11 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   aktif sampai kapan, saldo kredit) dan laporkan kesiapan ke
   pengguna. Tunggu perintah pengguna sebelum render, upload,
   atau posting apa pun.
+- Buat dashboard cermin sebagai Space Muse di akun pengguna
+  (di dalam Muse saja, bukan web luar) mengikuti aturan
+  "Dashboard cermin (Space Muse)" di bawah, lalu tunjukkan
+  Space itu ke pengguna sebagai tempat memantau dan memberi
+  perintah.
 
 ## Alur kerja harian
 
@@ -287,3 +292,75 @@ Produksi memakai dua window/VM browser: window 1 fokus submit/produksi, window 2
   dan tidak terupload ulang.
 - Sesudah periode kuota selesai, berhenti dan tunggu
   keputusan pengguna sebelum melanjutkan pola upload itu.
+
+### Dashboard cermin (Space Muse) (23 Des 2026)
+
+Saat setup instalasi skill, Muse membuatkan dashboard cermin
+sebagai Space Muse di akun pengguna sendiri. Dashboard ini
+jalan di dalam Space Muse saja, bukan web luar: pengguna
+membukanya dari aplikasi Muse di device-nya masing-masing.
+Semua akun dan langganan tetap punya pengguna sendiri
+(Muse, NexFlow/Nexabot, TikTok, Google Drive); dashboard
+hanya cermin prosesnya, bukan pengganti akun-akun itu, dan
+bukan tampilan layar VM mentah.
+
+Isi dashboard:
+
+- Status produksi: video jadi hari ini, target/antrean,
+  produk yang sedang dikerjakan, dan status langganan
+  NexFlow/Nexabot (aktif sampai kapan) bila diketahui.
+- Tombol perintah siap copas untuk perintah umum, misalnya
+  analisa produk, buat video, dan upload terjadwal: sekali
+  tap teks perintah tersalin, pengguna tinggal menempelnya
+  ke chat yang sesuai.
+- Stok video per kategori dan per brand (video jadi yang
+  belum terupload; yang sudah di subfolder
+  `SUDAH UPLOAD TIKTOK` tidak dihitung stok).
+- Jadwal upload: slot berikutnya dan jadwal periode yang
+  sedang berjalan (per tugas + jam, atau kuota harian).
+- Produk baru terakhir yang selesai disiapkan ANALYS.
+- Panduan tutorial Bagian 1-7 yang bisa diklik: tiap bagian
+  membuka isi tutorial bagian itu (video tutorial dan/atau
+  naskah + langkah-langkahnya) sesuai urutannya, dari
+  persiapan, login, instalasi, analisa produk, pembuatan
+  video, produksi massal, sampai upload TikTok.
+- Panel perintah per divisi: pengguna memilih divisi (chat
+  utama, NEXFLOW, NEXABOT bila ada, EDIT VIDEO,
+  UPLOAD TIKTOK, ANALYS, NASKAH), mengetik perintah di
+  Space, lalu mengirimnya. Perintah tercatat di dashboard
+  dan Muse meneruskannya ke chat divisi terkait; statusnya
+  (menunggu/diteruskan/selesai) dan riwayat perintah
+  terakhir tampil di dashboard supaya bisa dipantau. Tulis
+  jujur di dashboard: perintah diteruskan Muse ke divisi,
+  bukan chat langsung real-time ke VM.
+- Halaman Koneksi & Login di dalam Space: kartu TikTok,
+  NexFlow, Nexabot (bila dipilih), Google Drive, dan Muse,
+  masing-masing dengan status koneksi terakhirnya. Klik
+  konektor membuka panel login-nya dengan tombol
+  Hubungkan/Login dan Cek status. Tombol Hubungkan/Login
+  meminta Muse membuka tampilan login layanan itu di
+  browser VM Muse; pengguna login sendiri di halaman resmi
+  layanan itu lewat kartu aman/takeover browser. Space tidak
+  pernah meminta, menerima, atau menyimpan password/OTP, dan
+  ditulis jujur bahwa tampilan login dibuka Muse di browser
+  VM, bukan iframe langsung di dalam dashboard. Riwayat
+  permintaan login tercatat dengan status
+  menunggu/dibuka/selesai.
+- Tombol Update Skill: menjalankan kata kunci
+  `UPDATE SKILL KE VERSI TERBARU GITHUB` (aturan terbaru dari
+  GitHub diterapkan, aturan custom pengguna tetap
+  dipertahankan). Tombol Reset Aturan ke Default GitHub
+  menjalankan `RESET ATURAN KE DEFAULT GITHUB` dengan
+  konfirmasi dulu. Tampilkan versi skill terakhir yang
+  diketahui dan status update terakhir di dashboard.
+
+Data dashboard diperbarui berkala oleh Muse pengguna
+(misalnya tiap jam, dan saat ada perubahan besar seperti
+produksi selesai, produk baru siap, atau upload tayang):
+Muse membaca status produksi, stok Drive, jadwal upload,
+dan status koneksi/langganan terbaru, lalu menyimpan
+ringkasannya ke dashboard. Angka di dashboard adalah cermin
+terakhir yang dilaporkan, bukan data real-time detik itu
+juga; tampilkan waktu pembaruan terakhirnya. Dashboard
+tidak menampilkan password, token, username sensitif, atau
+data pribadi apa pun.

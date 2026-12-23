@@ -30,7 +30,8 @@ Clone repo-nya, salin folder skills/produksi-video-tiktok ke
 lalu jalankan setup-nya sampai selesai: buat folder kerja, buat
 chat per divisi dan petakan tugasnya, pandu aku menghubungkan
 Google Drive, login NexFlow, Nexabot, dan TikTok Studio, instal
-motlab, lalu laporkan kesiapan dan tunggu perintahku sebelum
+motlab, buatkan dashboard cermin sebagai Space Muse di
+akunku, lalu laporkan kesiapan dan tunggu perintahku sebelum
 render atau upload apa pun.
 ```
 
@@ -60,7 +61,21 @@ Muse kamu akan otomatis:
 7. Membuat jadwal auto backup data ke Google Drive kamu
    setiap hari jam 06.00 pagi, update otomatis tanpa
    duplikat.
-8. Melaporkan kesiapan dan menunggu perintahmu.
+8. Membuatkan dashboard cermin sebagai Space Muse di
+   akunmu (di dalam Muse saja, bukan web luar). Dari
+   dashboard itu kamu bisa lihat status produksi, stok
+   video per kategori/brand, jadwal upload, dan produk
+   baru; tap tombol perintah siap copas; membuka tutorial
+   Bagian 1-7; mengetik perintah per divisi langsung dari
+   dashboard (Muse yang meneruskannya ke chat divisi,
+   statusnya kelihatan di dashboard); membuka halaman
+   Koneksi & Login untuk TikTok, NexFlow, Nexabot, Drive,
+   dan Muse (tombol Hubungkan/Login membuat Muse membuka
+   tampilan loginnya, kamu login sendiri, dashboard tidak
+   pernah meminta password); dan tap tombol Update Skill
+   untuk ikut aturan versi terbaru GitHub. Datanya
+   diperbarui berkala oleh Muse kamu.
+9. Melaporkan kesiapan dan menunggu perintahmu.
 
 ## Cara pakai sehari-hari
 

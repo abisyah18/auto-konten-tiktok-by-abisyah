@@ -43,7 +43,20 @@ Setelah skill ini terinstal, Muse pengguna akan:
    tidak pernah memperpanjang/membayar sendiri. Folder Drive
    dicek berkala dan dikoordinasikan dengan ANALYS, produk
    baru yang siap langsung masuk antrean prioritas.
-10. Upload bisa per tugas + jam, atau opsi kuota harian:
+10. Membuat dashboard cermin sebagai Space Muse di akun
+    pengguna (di dalam Muse saja, bukan web luar): status
+    produksi, tombol perintah siap copas, stok per
+    kategori/brand, jadwal upload, produk baru, tutorial
+    Bagian 1-7 yang bisa diklik, panel perintah per divisi
+    (ketik di Space, Muse meneruskan ke chat divisi,
+    statusnya dipantau di dashboard), halaman Koneksi &
+    Login (TikTok/NexFlow/Nexabot/Drive/Muse, tombol
+    Hubungkan/Login meminta Muse membuka login di browser
+    VM, pengguna login sendiri, Space tidak pernah meminta
+    password), dan tombol Update Skill / Reset ke Default
+    GitHub. Data dashboard diperbarui berkala oleh Muse
+    pengguna.
+11. Upload bisa per tugas + jam, atau opsi kuota harian:
     pengguna memberi kuota/hari + durasi, Muse mengatur jam
     dan pembagian semua brand kebagian, tetap realtime
     satu-satu berjarak (bukan Schedule TikTok). Sesudah
@@ -74,7 +87,8 @@ Clone repo-nya, salin folder skills/produksi-video-tiktok ke
 lalu jalankan setup-nya sampai selesai: buat folder kerja, buat
 chat per divisi dan petakan tugasnya, pandu aku menghubungkan
 Google Drive, login NexFlow, Nexabot, dan TikTok Studio, instal
-motlab, lalu laporkan kesiapan dan tunggu perintahku sebelum
+motlab, buatkan dashboard cermin sebagai Space Muse di
+akunku, lalu laporkan kesiapan dan tunggu perintahku sebelum
 render atau upload apa pun.
 ```
 
