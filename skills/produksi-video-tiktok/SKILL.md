@@ -157,9 +157,12 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   GitHub, terapkan aturan barunya, dan pertahankan aturan
   custom pengguna yang tidak bertabrakan; (2) buatkan
   Space dashboard cermin bila belum ada, atau perbarui
-  Space yang sudah ada, dibuat dari template master
-  `references/template-dashboard-space.md` dengan UI sama
-  persis seperti master (warna, font, urutan menu, susunan
+  Space yang sudah ada, dibuat dari paket Space master
+  `assets/dashboard-master/` (spesifikasi terkunci
+  `references/template-dashboard-space.md`, video + naskah
+  tutorial Bagian 1-7 di `assets/dashboard-master/tutorial/`)
+  dipasang apa adanya dengan UI dan isi sama persis seperti
+  master (warna, font, urutan menu, susunan
   kartu, tombol, dan label terkunci di template; yang beda
   hanya data pengguna), isi lengkap sesuai bagian
   "Dashboard cermin (Space Muse)" di bawah — status
@@ -189,9 +192,9 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   dan MD tiap divisi ke aturan awal/default seperti
   pertama terinstal, buatkan Space dashboard cermin bila
   belum ada atau perbarui Space yang sudah ada sesuai
-  default, dibuat dari template master
-  `references/template-dashboard-space.md` dengan UI sama
-  persis seperti master (isi lengkap seperti pada update
+  default, dibuat dari paket Space master
+  `assets/dashboard-master/` dipasang apa adanya dengan UI
+  dan isi sama persis seperti master (isi lengkap seperti pada update
   skill di atas),
   tampilkan/tunjukkan Space-nya, lalu tanyakan lagi dua
   pilihan setup (NexFlow saja atau dua-duanya; VO wanita
@@ -337,9 +340,17 @@ Semua akun dan langganan tetap punya pengguna sendiri
 hanya cermin prosesnya, bukan pengganti akun-akun itu, dan
 bukan tampilan layar VM mentah.
 
-UI dashboard WAJIB sama persis dengan master di semua akun:
-Space dibuat dari template master
-`references/template-dashboard-space.md` dan mengikuti
+UI dan isi dashboard WAJIB sama persis dengan master di semua
+akun: Space dipasang dari paket Space master
+`assets/dashboard-master/` apa adanya — spesifikasi terkunci
+`references/template-dashboard-space.md`, video tutorial
+Bagian 1-7 dan naskahnya dari `assets/dashboard-master/tutorial/`
+dipakai langsung di panel Tutorial. DILARANG menggambar ulang
+dari nol, mengganti isi, atau menyesuaikan dashboard ke pipeline
+lain (mis. mengganti tutorial, menu, atau koneksi TikTok dengan
+layanan lain); bila Space bisa disalin apa adanya dari paket,
+lakukan itu, bila harus dibangun, bangun mengikuti paket dan
+template master persis. Mengikuti
 spesifikasi terkunci di file itu apa adanya — tema elegan
 navy-ungu-emas dengan token warna persisnya, font serif
 elegan untuk judul dan sans untuk isi, urutan menu chip

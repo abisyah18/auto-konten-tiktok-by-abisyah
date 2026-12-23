@@ -54,11 +54,13 @@ Setelah skill ini terinstal, Muse pengguna akan:
     Hubungkan/Login meminta Muse membuka login di browser
     VM, pengguna login sendiri, Space tidak pernah meminta
     password), dan tombol Update Skill / Reset ke Default
-    GitHub. Tampilan dashboard sama persis di semua akun:
-    dibuat dari template master
-    `skills/produksi-video-tiktok/references/template-dashboard-space.md`
-    (tema navy-ungu-emas, urutan menu, susunan kartu, dan
-    label terkunci; yang beda hanya data kamu). Data
+    GitHub. Tampilan dan isi dashboard sama persis di semua
+    akun: dipasang apa adanya dari paket Space master
+    `skills/produksi-video-tiktok/assets/dashboard-master/`
+    (spesifikasi terkunci, video + naskah tutorial Bagian 1-7
+    ikut paket; tema navy-ungu-emas, urutan menu, susunan
+    kartu, dan label terkunci, tidak digambar ulang dan tidak
+    disesuaikan ke pipeline lain; yang beda hanya data kamu). Data
     dashboard diperbarui berkala oleh Muse pengguna.
 11. Alur onboarding: habis instal, proses pertama login
     TikTok dulu di chat utama karena QR tidak bisa
@@ -80,8 +82,8 @@ Ada aturan baru dari pembuat paket? Cukup kirim sekali
 ke Muse kamu, langsung jadi semua: aturan terbaru
 diterapkan, aturan custom kamu tetap dipertahankan, dan
 Space dashboard cermin sekalian dibuatkan kalau belum ada
-atau diperbarui kalau sudah ada, dari template master
-dengan tampilan sama persis seperti master (status
+atau diperbarui kalau sudah ada, dipasang apa adanya dari
+paket Space master dengan tampilan dan isi sama persis seperti master (status
 produksi, tombol
 perintah siap copas, stok, jadwal upload, produk baru,
 tutorial Bagian 1-7 yang bisa diklik, panel perintah per
@@ -91,8 +93,8 @@ Skill/Reset). Kamu tidak perlu mengetik perintah lain.
 Aturan berantakan karena terlalu banyak diubah? Cukup
 kirim sekali kata kunci `RESET ATURAN KE DEFAULT GITHUB`
 ke Muse kamu: aturan kembali ke settingan awal GitHub,
-Space dashboard sekalian dibuatkan/diperbarui dari template
-master sesuai default, login dan file tetap aman.
+Space dashboard sekalian dibuatkan/diperbarui dari paket
+Space master sesuai default, login dan file tetap aman.
 
 Pengguna cukup menghubungkan/login akunnya sendiri dan memberi
 perintah. Tidak ada akun, password, atau data pribadi pembuat
@@ -127,6 +129,11 @@ render atau upload apa pun.
   template master UI dashboard cermin (Space Muse): token
   warna/font, urutan menu, susunan kartu, label, dan contoh
   data kosong yang wajib dipakai apa adanya di semua akun.
+- `skills/produksi-video-tiktok/assets/dashboard-master/` —
+  paket Space master dashboard cermin: aturan pasang apa adanya
+  (`README-PAKET.md`) dan video tutorial Bagian 1-7 versi ringan
+  540x960 + naskahnya (`tutorial/`), dipasang persis seperti
+  master, yang diganti hanya data pengguna.
 - `scripts/setup-lokal.sh` — membuat folder kerja lokal di VM
   Muse pengguna.
 

@@ -734,7 +734,7 @@ NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
   custom pengguna yang tidak bertabrakan; (2) buatkan
   Space dashboard cermin bila belum ada, atau perbarui
   Space yang sudah ada, dibuat dari template master
-  `references/template-dashboard-space.md` dengan UI sama
+  paket Space master `assets/dashboard-master/` dipasang apa adanya dengan UI dan isi sama
   persis seperti master (warna, font, urutan menu, susunan
   kartu, tombol, dan label terkunci di template; yang beda
   hanya data pengguna), isi lengkap sesuai bagian
@@ -831,7 +831,7 @@ bukan tampilan layar VM mentah.
 
 UI dashboard WAJIB sama persis dengan master di semua akun:
 Space dibuat dari template master
-`references/template-dashboard-space.md` dan mengikuti
+paket Space master `assets/dashboard-master/` apa adanya (video + naskah tutorial Bagian 1-7 ikut paket, dilarang gambar ulang/ganti isi/sesuaikan ke pipeline lain, yang diganti hanya data pengguna) dan mengikuti
 spesifikasi terkunci di file itu apa adanya — tema elegan
 navy-ungu-emas dengan token warna persisnya, font serif
 elegan untuk judul dan sans untuk isi, urutan menu chip
