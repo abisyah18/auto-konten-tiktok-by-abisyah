@@ -71,13 +71,22 @@ Setelah skill ini terinstal, Muse pengguna akan:
     tayang terverifikasi, video + thumbnail dipindah ke
     subfolder `SUDAH UPLOAD TIKTOK`.
 
-Ada aturan baru dari pembuat paket? Kirim kata kunci
-`UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu: aturan
-terbaru diterapkan, aturan custom kamu tetap dipertahankan.
+Ada aturan baru dari pembuat paket? Cukup kirim sekali
+`UPDATE SKILL KE VERSI TERBARU GITHUB` (atau "update skill")
+ke Muse kamu, langsung jadi semua: aturan terbaru
+diterapkan, aturan custom kamu tetap dipertahankan, dan
+Space dashboard cermin sekalian dibuatkan kalau belum ada
+atau diperbarui kalau sudah ada (status produksi, tombol
+perintah siap copas, stok, jadwal upload, produk baru,
+tutorial Bagian 1-7 yang bisa diklik, panel perintah per
+divisi, halaman Koneksi & Login, tombol Update
+Skill/Reset). Kamu tidak perlu mengetik perintah lain.
 
-Aturan berantakan karena terlalu banyak diubah? Kirim kata
-kunci `RESET ATURAN KE DEFAULT GITHUB` ke Muse kamu: aturan
-kembali ke settingan awal GitHub, login dan file tetap aman.
+Aturan berantakan karena terlalu banyak diubah? Cukup
+kirim sekali kata kunci `RESET ATURAN KE DEFAULT GITHUB`
+ke Muse kamu: aturan kembali ke settingan awal GitHub,
+Space dashboard sekalian dibuatkan/diperbarui sesuai
+default, login dan file tetap aman.
 
 Pengguna cukup menghubungkan/login akunnya sendiri dan memberi
 perintah. Tidak ada akun, password, atau data pribadi pembuat

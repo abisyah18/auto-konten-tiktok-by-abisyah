@@ -674,10 +674,18 @@ mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
   lagi untuk produk berikutnya kecuali pengguna minta ganti.
 - Kata kunci reset resmi: `RESET ATURAN KE DEFAULT GITHUB`
   (kenali juga "kembalikan ke settingan awal GitHub" dan
-  "reset aturan ke default"). Muse membaca ulang skill dan
-  kerangka kerja terbaru dari repo GitHub, mengembalikan
-  aturan lokal dan MD tiap divisi ke default awal, lalu
-  menanyakan lagi dua pilihan setup. Login Google Drive,
+  "reset aturan ke default"). Sekali perintah itu langsung
+  jadi semua, pengguna tidak perlu mengetik perintah lain:
+  Muse membaca ulang skill dan kerangka kerja terbaru dari
+  repo GitHub, mengembalikan aturan lokal dan MD tiap
+  divisi ke default awal, membuatkan Space dashboard
+  cermin bila belum ada atau memperbaruinya sesuai default
+  (status produksi, tombol perintah siap copas, stok,
+  jadwal upload, produk baru, tutorial Bagian 1-7 yang
+  bisa diklik, panel perintah per divisi, halaman Koneksi
+  & Login, tombol Update Skill/Reset), menunjukkannya ke
+  pengguna, lalu menanyakan lagi dua pilihan setup. Login
+  Google Drive,
   NexFlow, Nexabot, TikTok tetap, tidak login ulang. File
   pengguna (produk, VO, video, folder Drive) tidak dihapus;
   yang direset hanya aturannya.
@@ -715,12 +723,27 @@ NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
 ## Update skill ke versi terbaru GitHub
 
 - Kata kunci resmi: `UPDATE SKILL KE VERSI TERBARU GITHUB`.
-  Kenali juga variasi seperti "update skill dari GitHub"
-  atau "perbarui aturan ke versi terbaru".
-- Bila pengguna mengirim kata kunci itu: ambil skill dan
-  kerangka kerja terbaru dari repo GitHub, terapkan aturan
-  barunya, dan pertahankan aturan custom pengguna yang
-  tidak bertabrakan. Laporkan ringkas apa yang berubah.
+  Kenali juga variasi seperti "update skill",
+  "update skill dari GitHub", atau "perbarui aturan ke
+  versi terbaru".
+- Sekali perintah itu langsung jadi semua: pengguna tidak
+  perlu mengetik perintah lain. Bila pengguna mengirim
+  kata kunci itu, Muse wajib dalam perintah yang sama:
+  (1) ambil skill dan kerangka kerja terbaru dari repo
+  GitHub, terapkan aturan barunya, dan pertahankan aturan
+  custom pengguna yang tidak bertabrakan; (2) buatkan
+  Space dashboard cermin bila belum ada, atau perbarui
+  Space yang sudah ada, dengan isi lengkap sesuai bagian
+  "Dashboard cermin (Space Muse)" — status produksi,
+  tombol perintah siap copas, stok per kategori/brand,
+  jadwal upload, produk baru, tutorial Bagian 1-7 yang
+  bisa diklik, panel perintah per divisi, halaman Koneksi
+  & Login, dan tombol Update Skill/Reset; (3) tunjukkan
+  Space-nya ke pengguna. Jangan berhenti di memperbarui
+  aturan saja dan jangan menyuruh pengguna mengetik
+  perintah terpisah untuk membuat dashboard. Laporkan
+  ringkas apa yang berubah dan bahwa dashboard-nya sudah
+  jadi/diperbarui.
 - Bedakan dari reset: update mempertahankan aturan
   pengguna, reset (`RESET ATURAN KE DEFAULT GITHUB`)
   mengembalikan aturan ke default awal. Login dan file
@@ -789,7 +812,12 @@ Produksi memakai dua window/VM browser: window 1 fokus submit/produksi, window 2
 ### Dashboard cermin (Space Muse) (23 Des 2026)
 
 Saat setup instalasi skill, Muse membuatkan dashboard cermin
-sebagai Space Muse di akun pengguna sendiri. Dashboard ini
+sebagai Space Muse di akun pengguna sendiri. Hal yang
+sama wajib terjadi dalam sekali perintah update skill
+maupun reset aturan: bila Space dashboard belum ada,
+buatkan saat itu juga; bila sudah ada, perbarui ke
+isi/fitur terbaru. Pengguna tidak perlu mengetik perintah
+terpisah untuk dashboard. Dashboard ini
 jalan di dalam Space Muse saja, bukan web luar: pengguna
 membukanya dari aplikasi Muse di device-nya masing-masing.
 Semua akun dan langganan tetap punya pengguna sendiri
@@ -842,9 +870,12 @@ Isi dashboard:
 - Tombol Update Skill: menjalankan kata kunci
   `UPDATE SKILL KE VERSI TERBARU GITHUB` (aturan terbaru dari
   GitHub diterapkan, aturan custom pengguna tetap
-  dipertahankan). Tombol Reset Aturan ke Default GitHub
+  dipertahankan, dan Space dashboard ini sekalian
+  diperbarui ke isi/fitur terbaru dalam perintah yang
+  sama). Tombol Reset Aturan ke Default GitHub
   menjalankan `RESET ATURAN KE DEFAULT GITHUB` dengan
-  konfirmasi dulu. Tampilkan versi skill terakhir yang
+  konfirmasi dulu, dan Space dashboard sekalian
+  dibuatkan/diperbarui sesuai default. Tampilkan versi skill terakhir yang
   diketahui dan status update terakhir di dashboard.
 
 ### Alur onboarding: chat utama dulu, baru Space (23 Des 2026)
@@ -878,5 +909,8 @@ terakhir yang dilaporkan, bukan data real-time detik itu
 juga; tampilkan waktu pembaruan terakhirnya. Dashboard
 tidak menampilkan password, token, username sensitif, atau
 data pribadi apa pun. Bila dashboard belum ada (instalasi
-lama), buat saat pengguna meminta atau saat update skill
-berikutnya, tanpa mengubah aturan dan file pengguna.
+lama), wajib dibuatkan dalam perintah update skill atau
+reset aturan yang sama — pengguna tidak perlu meminta
+atau mengetik perintah terpisah — tanpa mengubah aturan
+custom dan file pengguna (pada reset, aturannya kembali
+ke default sesuai perintah reset itu sendiri).

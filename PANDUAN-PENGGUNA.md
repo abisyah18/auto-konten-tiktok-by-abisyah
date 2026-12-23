@@ -177,14 +177,23 @@ meneruskan ke semua divisi dan mencatatnya.
   tugas dan jamnya, atau kuota harian + durasi untuk opsi
   upload otomatis.
 - Semua pekerjaan jalan di VM Muse, bukan di PC kamu.
-- Mau aturan terbaru dari pembuat paket? Kirim kata kunci
-  `UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu.
-  Aturan baru diterapkan, aturan custom kamu tetap.
-- Aturanmu berantakan karena sering diubah? Kirim kata
-  kunci `RESET ATURAN KE DEFAULT GITHUB` ke Muse kamu.
-  Aturan kembali ke settingan awal GitHub dan pilihan setup
-  ditanyakan lagi, tapi login dan semua filemu tetap aman,
-  tidak perlu login ulang.
+- Mau aturan terbaru dari pembuat paket? Cukup kirim
+  sekali `UPDATE SKILL KE VERSI TERBARU GITHUB` (atau
+  "update skill") ke Muse kamu, langsung jadi semua:
+  aturan baru diterapkan, aturan custom kamu tetap, dan
+  Space dashboard cermin sekalian dibuatkan kalau belum
+  ada atau diperbarui kalau sudah ada (status produksi,
+  tombol perintah siap copas, stok, jadwal upload, produk
+  baru, tutorial Bagian 1-7 yang bisa diklik, panel
+  perintah per divisi, halaman Koneksi & Login, tombol
+  Update Skill/Reset). Kamu tidak perlu mengetik perintah
+  lain.
+- Aturanmu berantakan karena sering diubah? Cukup kirim
+  sekali kata kunci `RESET ATURAN KE DEFAULT GITHUB` ke
+  Muse kamu. Aturan kembali ke settingan awal GitHub,
+  Space dashboard sekalian dibuatkan/diperbarui sesuai
+  default, dan pilihan setup ditanyakan lagi, tapi login
+  dan semua filemu tetap aman, tidak perlu login ulang.
 - Dokumen kerja dan aturanmu di-auto-backup ke Google Drive
   kamu setiap hari jam 06.00 pagi, update otomatis ke file
   yang sama tanpa duplikat, jadi kalau pindah akun Muse,
