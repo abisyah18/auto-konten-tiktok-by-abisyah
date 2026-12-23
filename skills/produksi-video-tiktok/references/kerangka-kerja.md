@@ -733,7 +733,11 @@ NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
   GitHub, terapkan aturan barunya, dan pertahankan aturan
   custom pengguna yang tidak bertabrakan; (2) buatkan
   Space dashboard cermin bila belum ada, atau perbarui
-  Space yang sudah ada, dengan isi lengkap sesuai bagian
+  Space yang sudah ada, dibuat dari template master
+  `references/template-dashboard-space.md` dengan UI sama
+  persis seperti master (warna, font, urutan menu, susunan
+  kartu, tombol, dan label terkunci di template; yang beda
+  hanya data pengguna), isi lengkap sesuai bagian
   "Dashboard cermin (Space Muse)" — status produksi,
   tombol perintah siap copas, stok per kategori/brand,
   jadwal upload, produk baru, tutorial Bagian 1-7 yang
@@ -824,6 +828,26 @@ Semua akun dan langganan tetap punya pengguna sendiri
 (Muse, NexFlow/Nexabot, TikTok, Google Drive); dashboard
 hanya cermin prosesnya, bukan pengganti akun-akun itu, dan
 bukan tampilan layar VM mentah.
+
+UI dashboard WAJIB sama persis dengan master di semua akun:
+Space dibuat dari template master
+`references/template-dashboard-space.md` dan mengikuti
+spesifikasi terkunci di file itu apa adanya — tema elegan
+navy-ungu-emas dengan token warna persisnya, font serif
+elegan untuk judul dan sans untuk isi, urutan menu chip
+persis `Status`, `Perintah cepat`, `Stok`, `Jadwal upload`,
+`ANALYS`, `Tutorial`, `Panel divisi`, `Koneksi & login`,
+`Skill & aturan`, susunan kartu, tombol, dan teks label
+persis template. Dilarang membuat gaya sendiri, mengganti
+tema, mengacak urutan menu/section, atau menambah section
+di luar template tanpa perintah eksplisit pengguna. Yang
+boleh berbeda antar pengguna HANYA datanya (angka produksi,
+stok, jadwal, produk baru, status koneksi/langganan, versi
+skill) dan pilihan setup (mis. kartu NEXABOT hanya tampil
+bila dipilih). Aturan ini berlaku sama pada instalasi baru,
+update skill, dan reset aturan; contoh data kosong/generik
+di template diganti data pengguna itu sendiri, jangan
+memakai data contoh milik pembuat paket/pengguna lain.
 
 Isi dashboard:
 

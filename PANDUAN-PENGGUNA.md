@@ -73,8 +73,11 @@ Muse kamu akan otomatis:
    dan Muse (tombol Hubungkan/Login membuat Muse membuka
    tampilan loginnya, kamu login sendiri, dashboard tidak
    pernah meminta password); dan tap tombol Update Skill
-   untuk ikut aturan versi terbaru GitHub. Datanya
-   diperbarui berkala oleh Muse kamu.
+   untuk ikut aturan versi terbaru GitHub. Tampilan
+   dashboard-nya sama persis seperti master di semua akun
+   (tema navy-ungu-emas, menu, kartu, dan labelnya sama;
+   yang beda hanya data kamu). Datanya diperbarui berkala
+   oleh Muse kamu.
 9. Mengarahkan kamu login TikTok dulu di chat utama,
    karena login TikTok pakai QR dan QR tidak bisa
    ditampilkan di dalam Space. Login QR dan semua proses
@@ -182,7 +185,9 @@ meneruskan ke semua divisi dan mencatatnya.
   "update skill") ke Muse kamu, langsung jadi semua:
   aturan baru diterapkan, aturan custom kamu tetap, dan
   Space dashboard cermin sekalian dibuatkan kalau belum
-  ada atau diperbarui kalau sudah ada (status produksi,
+  ada atau diperbarui kalau sudah ada, dari template master
+  dengan tampilan sama persis seperti master (status
+  produksi,
   tombol perintah siap copas, stok, jadwal upload, produk
   baru, tutorial Bagian 1-7 yang bisa diklik, panel
   perintah per divisi, halaman Koneksi & Login, tombol
@@ -191,8 +196,9 @@ meneruskan ke semua divisi dan mencatatnya.
 - Aturanmu berantakan karena sering diubah? Cukup kirim
   sekali kata kunci `RESET ATURAN KE DEFAULT GITHUB` ke
   Muse kamu. Aturan kembali ke settingan awal GitHub,
-  Space dashboard sekalian dibuatkan/diperbarui sesuai
-  default, dan pilihan setup ditanyakan lagi, tapi login
+  Space dashboard sekalian dibuatkan/diperbarui dari
+  template master sesuai default, dan pilihan setup
+  ditanyakan lagi, tapi login
   dan semua filemu tetap aman, tidak perlu login ulang.
 - Dokumen kerja dan aturanmu di-auto-backup ke Google Drive
   kamu setiap hari jam 06.00 pagi, update otomatis ke file
