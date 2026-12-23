@@ -81,10 +81,20 @@ utuh, bukan foto terlipat. Produk anak tidak di-try-on.
 
 Bilang saja, contoh: "gas produksi, cari produk yang belum
 ada videonya". Muse generate video 15 detik portrait 9:16
-dari 1 foto karakter + 4 foto produk, antrean 5 proses,
-QC karakter dan produk harus sama persis referensi, hapus
-watermark, download, lalu serahkan ke editing dan lanjut
-produksi lagi.
+dari 1 foto karakter + 4 foto produk + 1 foto background
+pilihanmu sendiri, antrean 5 proses, QC karakter dan produk
+harus sama persis referensi. Produksinya berjalan putaran
+per 5 antarproduk, jadi semua produk baru kebagian dulu
+sebelum putaran berikutnya. Tiap video yang jadi langsung
+di-QC, hapus watermark, download, dan diserahkan ke editing
+satu-satu saat itu juga, tidak menunggu batch selesai.
+Kamu juga bisa bilang "gas, lanjut produksi terus sampai
+langganan habis": Muse jalan terus tanpa berhenti di target
+antara, dan berhenti sendiri saat langganan habis — Muse
+tidak akan memperpanjang atau membayar sendiri. Folder
+Drive kamu dicek berkala dan dikoordinasikan dengan ANALYS,
+jadi produk baru yang selesai disiapkan langsung masuk
+antrean prioritas produksi.
 
 ### 3. Editing — chat EDIT VIDEO
 
@@ -102,6 +112,17 @@ nanti". Muse upload realtime (bukan jadwal/Schedule) lewat
 TikTok Studio: caption, hashtag, cover wajah jelas, dan
 tautan produk dari toko brand tersebut. Video berurutan
 tidak mengulang brand, VO, atau motif yang sama.
+Atau pakai opsi upload otomatis kuota harian: kamu cukup
+kasih kuota per hari dan durasinya, contoh "upload otomatis
+5 video per hari selama 3 hari, jam dan pembagiannya kamu
+yang atur". Muse mengatur jam dan pembagiannya supaya
+semua brand kebagian, tetap upload realtime satu-satu
+berjarak, bukan Schedule TikTok. Sesudah postingan
+terverifikasi tayang, video + thumbnail-nya dipindah ke
+subfolder `SUDAH UPLOAD TIKTOK` di folder brand-nya, jadi
+tidak kehitung stok dan tidak terupload ulang. Sesudah
+periode kuotanya selesai, Muse berhenti dan menunggu
+keputusanmu.
 
 ### 5. Naskah + VO otomatis — chat NASKAH
 
@@ -125,7 +146,8 @@ meneruskan ke semua divisi dan mencatatnya.
   memperpanjang langganan NexFlow/Nexabot tanpa izinmu.
   Paket habis, produksi berhenti dan kamu dikabari.
 - Muse tidak upload/posting ke TikTok sebelum kamu memberi
-  tugas dan jamnya.
+  tugas dan jamnya, atau kuota harian + durasi untuk opsi
+  upload otomatis.
 - Semua pekerjaan jalan di VM Muse, bukan di PC kamu.
 - Mau aturan terbaru dari pembuat paket? Kirim kata kunci
   `UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu.

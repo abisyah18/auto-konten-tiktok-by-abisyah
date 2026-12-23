@@ -35,6 +35,20 @@ Setelah skill ini terinstal, Muse pengguna akan:
    kerja/MD tiap divisi + file master diupdate otomatis ke
    file yang sama di Drive, tanpa duplikat.
 8. Menunggu perintah pengguna sebelum render/upload/posting.
+9. Produksi berjalan putaran per 5 antarproduk (semua produk
+   baru kebagian dulu), tiap video jadi langsung QC, Remove
+   Watermark, download, dan diserahkan ke EDIT VIDEO satu-satu
+   tanpa menunggu batch. Atas perintah pengguna, produksi bisa
+   jalan terus sampai langganan habis, lalu berhenti — Muse
+   tidak pernah memperpanjang/membayar sendiri. Folder Drive
+   dicek berkala dan dikoordinasikan dengan ANALYS, produk
+   baru yang siap langsung masuk antrean prioritas.
+10. Upload bisa per tugas + jam, atau opsi kuota harian:
+    pengguna memberi kuota/hari + durasi, Muse mengatur jam
+    dan pembagian semua brand kebagian, tetap realtime
+    satu-satu berjarak (bukan Schedule TikTok). Sesudah
+    tayang terverifikasi, video + thumbnail dipindah ke
+    subfolder `SUDAH UPLOAD TIKTOK`.
 
 Ada aturan baru dari pembuat paket? Kirim kata kunci
 `UPDATE SKILL KE VERSI TERBARU GITHUB` ke Muse kamu: aturan
@@ -83,4 +97,5 @@ render atau upload apa pun.
 - Muse tidak membayar, top-up, membeli kredit, atau klik
   Booster berbayar tanpa izin eksplisit pengguna.
 - Muse tidak upload/posting ke TikTok sebelum pengguna memberi
-  tugas dan jam upload. Upload realtime, bukan Schedule.
+  tugas dan jam upload, atau kuota harian + durasi untuk opsi
+  upload otomatis. Upload realtime satu-satu berjarak, bukan Schedule.

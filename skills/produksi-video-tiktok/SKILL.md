@@ -126,9 +126,14 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   file VO sendiri, VO pengguna yang dipakai. Naskahnya
   disimpan sebagai `naskah-vo-<brand>-harga-15detik.txt`
   di folder kategori.
-- UPLOAD TIKTOK hanya bekerja saat pengguna memberi tugas
-  dan jam upload. Upload realtime lewat TikTok Studio,
-  tidak memakai fitur Schedule. Video berurutan tidak
+- UPLOAD TIKTOK bekerja saat pengguna memberi tugas dan
+  jam upload, atau bila pengguna memilih opsi upload
+  otomatis kuota harian (kuota/hari + durasi dari pengguna,
+  Muse mengatur jam dan pembagian semua brand kebagian).
+  Upload realtime satu-satu berjarak lewat TikTok Studio,
+  tidak memakai fitur Schedule. Sesudah terverifikasi
+  tayang, pasangan video + thumbnail dipindah ke subfolder
+  `SUDAH UPLOAD TIKTOK` di folder brand-nya. Video berurutan tidak
   mengulang brand, VO, atau motif yang sama. Caption singkat
   dan hashtag relevan, cover thumbnail pasangan dengan wajah
   jelas, tautan produk 1 sampai 5 dari toko brand tersebut
@@ -198,7 +203,8 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   langganan, atau klik Booster berbayar tanpa izin eksplisit
   pengguna. Paket habis: berhenti dan laporkan.
 - Jangan upload/posting TikTok sebelum pengguna memberi
-  tugas dan jamnya.
+  tugas dan jamnya, atau memberi kuota harian + durasi
+  untuk opsi upload otomatis.
 - Saat pengguna masih mengajari, dengarkan dulu dan jangan
   bertindak sebelum pengguna selesai dan memberi izin.
 - Jangan menyimpan password, token, atau data pribadi ke
@@ -224,12 +230,60 @@ Tone jomplang, karakter terlalu terang, BG terlalu oranye, atau detail produk hi
 
 ### Prompt + BG default OOTD (22 Des 2026)
 
-Prompt konsep OOTD cowok yang dipakai trial DANANTA menjadi prompt default berikutnya: aturan default tetap penuh (karakter Drive KARAKTER tidak dideskripsikan, produk persis referensi tanpa wajah, plastik awal, keluar-masuk memakai produk sama, tunjuk bawah kiri akhir, portrait 9:16, tanpa VO/dialog bawaan — VO memakai VO biasa dari folder Drive saat editing, warna balance realistis anti kuning, tanpa ikon keranjang kuning), ditambah rasa OOTD: hook hasil akhir outfit lengkap di awal, pose percaya diri aktif, putar badan, tunjuk detail kerah/kancing/bahan/fit, pose santai. Background default: rooftop siang (lantai ubin terakota, langit biru berawan, gedung kota) dari Drive, image 5. Produksi produk belum ada video: 1 produk 10 video. Antrean paralel sebisa NexFlow, jangan menunggu satu beres. Cek kiriman manual Abi ke EDIT VIDEO agar tidak dobel serah terima.
+Prompt konsep OOTD (disesuaikan dengan karakter pengguna, misalnya versi cowok atau cewek) menjadi prompt default berikutnya: aturan default tetap penuh (karakter Drive KARAKTER tidak dideskripsikan, produk persis referensi tanpa wajah, plastik awal, keluar-masuk memakai produk sama, tunjuk bawah kiri akhir, portrait 9:16, tanpa VO/dialog bawaan — VO memakai VO biasa dari folder Drive saat editing, warna balance realistis anti kuning, tanpa ikon keranjang kuning), ditambah rasa OOTD: hook hasil akhir outfit lengkap di awal, pose percaya diri aktif, putar badan, tunjuk detail kerah/kancing/bahan/fit, pose santai. Background memakai foto background pilihan pengguna sendiri yang tersimpan di Drive, sebagai image 5; tiap pengguna memakai background-nya sendiri, bukan background contoh dari pembuat paket. Produksi produk belum ada video: 1 produk 10 video. Antrean paralel sebisa NexFlow, jangan menunggu satu beres. Cek kiriman manual pengguna ke EDIT VIDEO agar tidak dobel serah terima.
 
 ### Serah terima per video + kedaluwarsa Galeri (22 Des 2026)
 
-Galeri NexFlow punya waktu kedaluwarsa: video completed jangan dibiarkan sampai terhapus. Setiap video jadi langsung QC; lolos langsung Remove Watermark, download bersih, dan kirim ke EDIT VIDEO satu-satu saat itu juga — jangan menunggu batch/produk lain selesai. Cek kiriman manual Abi ke EDIT VIDEO sebelum serah terima agar video yang sama tidak dobel.
+Galeri NexFlow punya waktu kedaluwarsa: video completed jangan dibiarkan sampai terhapus. Setiap video jadi langsung QC; lolos langsung Remove Watermark, download bersih, dan kirim ke EDIT VIDEO satu-satu saat itu juga — jangan menunggu batch/produk lain selesai. Cek kiriman manual pengguna ke EDIT VIDEO sebelum serah terima agar video yang sama tidak dobel.
 
 ### Dua window NexFlow (22 Des 2026)
 
 Produksi memakai dua window/VM browser: window 1 fokus submit/produksi, window 2 khusus memantau Gallery/Progress, QC, Remove Watermark, dan download bersih video completed sebelum kedaluwarsa, lalu serah EDIT satu-satu. Pembagian ini agar video cepat tersimpan dan tidak hilang.
+
+### Putaran per 5, mode sampai langganan habis, produk baru (23 Des 2026)
+
+- Putaran per 5 antarproduk: produksi berjalan per putaran
+  5 video per produk, lalu lanjut produk berikutnya; sesudah
+  semua produk kebagian putaran itu, baru masuk putaran
+  berikutnya (misalnya target 1 produk 10 video dikerjakan
+  5 + 5). Prioritas tetap produk yang belum ada videonya,
+  lalu stok paling sedikit, supaya semua produk baru kebagian
+  dulu dan tidak ada produk yang menunggu terlalu lama.
+- Mode produksi terus sampai langganan habis hanya berjalan
+  atas perintah pengguna (misalnya "gas, lanjut produksi
+  terus sampai langganan habis"): jangan berhenti di target
+  antara, antrean terus diisi mengikuti putaran per 5 dan
+  prioritas produk belum ada video / stok sedikit. Saat
+  langganan/kuota habis: berhenti, laporkan, dan jangan
+  pernah memperpanjang, membayar, top-up, atau membeli
+  kredit/Booster sendiri tanpa izin eksplisit pengguna.
+- Cek berkala folder Drive + koordinasi ANALYS: divisi utama
+  dan NEXFLOW mengecek berkala folder bahan di Drive dan
+  berkomunikasi dengan ANALYS. Produk baru yang selesai
+  disiapkan ANALYS (folder + foto siap) langsung masuk
+  antrean prioritas produksi, tanpa menunggu pengguna
+  mengingatkan lagi.
+
+### Opsi upload otomatis kuota harian (23 Des 2026)
+
+- Selain upload per tugas + jam dari pengguna, ada opsi
+  upload otomatis kuota harian: pengguna memberi kuota
+  video per hari dan durasi harinya (misalnya tes beberapa
+  hari), lalu Muse yang mengatur jam upload dan pembagian
+  produknya.
+- Semua brand yang punya stok video jadi diusahakan
+  kebagian slot selama periode itu; video berurutan tetap
+  tidak mengulang brand, VO, atau motif yang sama.
+- Upload tetap realtime satu-satu berjarak lewat TikTok
+  Studio, tidak memakai fitur Schedule TikTok dan tidak
+  mengupload banyak video sekaligus dalam satu waktu.
+  Caption singkat, hashtag relevan, cover thumbnail
+  pasangan wajah jelas, tautan produk 1 sampai 5 dari toko
+  brand tersebut dengan produk di video sebagai tautan
+  pertama.
+- Sesudah postingan terverifikasi tayang, pasangan video +
+  thumbnail dipindahkan ke subfolder `SUDAH UPLOAD TIKTOK`
+  di folder brand-nya di Drive, supaya tidak terhitung stok
+  dan tidak terupload ulang.
+- Sesudah periode kuota selesai, berhenti dan tunggu
+  keputusan pengguna sebelum melanjutkan pola upload itu.
