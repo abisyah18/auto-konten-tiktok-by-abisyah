@@ -226,3 +226,16 @@ Selamat produksi. Gas!
 - Tiap produk dapat **5 VO hook beda-beda**.
 - Gaya videonya gerakan cepat, transisi smooth, kamera
   bergerak halus tidak statis dan tidak muter-muter.
+
+- **Prompt default affiliate vlog ASMR tanpa dialog:**
+  fotorealistis, vertikal 9:16, tepat 16 detik. Urutannya:
+  masuk dari samping bawa produk dalam plastik, buka dan
+  tunjukkan produk/detailnya, keluar frame lalu jump cut
+  masuk lagi memakai produk yang sama, demonstrasi, dan CTA
+  tunjuk bawah kiri. Kamera dinamis banyak angle dan tiap
+  video angle-nya beda-beda, gerakan cepat, transisi smooth,
+  tapi kamera tidak muter-muter sampai pusing.
+- **Download wajib REMOVE WATERMARK dulu:** tunggu label
+  **Clean** muncul, baru download versi bersihnya.
+- **Backsound sesuai suasana tapi pelan** di bawah VO; VO
+  tetap paling jelas.

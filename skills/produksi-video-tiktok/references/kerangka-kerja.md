@@ -984,3 +984,60 @@ ke default sesuai perintah reset itu sendiri).
   tidak statis: bergerak halus mengikuti aksi dengan
   variasi angle seperlunya, tapi tidak muter-muter
   berlebihan sampai mengganggu produk.
+
+### Prompt default affiliate vlog ASMR, watermark Clean, backsound pelan (24 Des 2026)
+
+Bagian ini menggantikan gaya prompt default sebelumnya.
+
+- **Prompt default video:** gaya affiliate vlog ASMR tanpa
+  dialog, fotorealistis, format vertikal 9:16, durasi tepat
+  16 detik. Karakter, produk, dan latar memakai gambar
+  referensi yang diberikan; identitas wajah, bentuk tubuh,
+  dan seluruh detail asli produk dipertahankan. Produk yang
+  diperlihatkan harus sama persis dengan produk yang
+  digunakan/dikenakan model. Tanpa dialog, tanpa voice over
+  bawaan, tanpa gerakan bibir berbicara; VO memakai file VO
+  dari Drive saat editing. Tanpa subtitle, tulisan tambahan,
+  logo, ikon keranjang kuning, dan watermark.
+- **Urutan adegan wajib:** (1) latar kosong, karakter masuk
+  dari samping frame membawa produk yang masih dalam kemasan
+  plastik, ekspresi ceria/percaya diri, joget ringan natural
+  dan energik, perlihatkan kemasan ke kamera; (2) buka
+  kemasan plastik, keluarkan dan tunjukkan produk utuh lalu
+  dekatkan ke kamera untuk detail, tekstur, bentuk, warna,
+  dan fitur pentingnya, sesuaikan demonstrasi dengan jenis
+  produk (produk paket tetap menunjukkan semua varian
+  warnanya; produk anak hanya ditampilkan, tidak di-try-on
+  karakter dewasa); (3) karakter keluar sepenuhnya dari
+  frame sampai latar kosong sesaat, lalu jump cut masuk lagi
+  dengan produk yang sama sudah digunakan/dikenakan — tidak
+  ada perubahan ajaib di depan kamera; (4) demonstrasi
+  produk natural dan percaya diri, tunjukkan cara pakai,
+  detail, tampilan/hasil pemakaian, pose aktif, putar badan
+  bila relevan, tunjuk detail penting; (5) CTA: hadap kamera,
+  senyum percaya diri, angkat tangan kanan dan tunjuk dengan
+  jari telunjuk ke bawah kiri layar, pertahankan pose sampai
+  video berakhir.
+- **Kamera dinamis, angle beda tiap video:** kamera wajib
+  selalu bergerak dan tidak boleh terasa diam/monoton.
+  Variasikan wide shot, medium shot, close-up, extreme
+  close-up detail, side angle, tracking mengikuti gerakan,
+  dynamic zoom-in/zoom-out, pan/tilt/dolly halus, dan sedikit
+  orbit/pindah perspektif; jangan memakai satu angle terlalu
+  lama, tiap beberapa detik ada perubahan framing, sudut,
+  atau pergerakan kamera. Tiap video angle-nya dibedakan dari
+  video sebelumnya supaya tidak monoton, tapi kamera tidak
+  muter-muter berlebihan sampai pusing/mengganggu produk.
+  Gerakan karakter cepat, luwes, natural; transisi smooth;
+  hindari gerakan kaku, slow motion, dan model berdiri diam
+  seperti patung.
+- **Download wajib bersih:** sesudah QC lolos, wajib klik
+  **REMOVE WATERMARK** dulu dan tunggu sampai label/status
+  **Clean** muncul, baru download versi bersihnya. Dilarang
+  download versi ber-watermark untuk diteruskan ke EDIT
+  VIDEO/Drive. Cek hasil download benar-benar bersih sebelum
+  serah terima.
+- **Backsound pelan:** pakai backsound/musik instrumental
+  yang sesuai suasana video/produk, tapi volumenya pelan di
+  bawah VO. VO dari Drive harus paling jelas/dominan;
+  backsound dan suara bawaan tidak boleh menutupi VO.
