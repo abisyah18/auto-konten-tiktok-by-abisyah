@@ -147,3 +147,22 @@ render atau upload apa pun.
 - Muse tidak upload/posting ke TikTok sebelum pengguna memberi
   tugas dan jam upload, atau kuota harian + durasi untuk opsi
   upload otomatis. Upload realtime satu-satu berjarak, bukan Schedule.
+
+## Aturan terbaru (24 Des 2026)
+
+- **BG senja per brand:** tiap brand punya background sendiri
+  konsep atap rumah + outdoor suasana senja, tersimpan di
+  database BG Drive kamu dan dipetakan per brand. Brand baru
+  langsung dibuatkan BG-nya. BG-nya dibuat hidup: awan
+  bergerak, burung sesekali, daun bergoyang angin sore.
+- **Produk paket 2/3/4 pcs** videonya wajib menunjukkan
+  varian warnanya, bukan satu warna saja.
+- **Baju awal karakter** tidak selalu hitam, disesuaikan
+  matching dengan produknya.
+- **Hasil edit dikompres** target 5-15 MB per video 15 detik
+  1080x1920 tanpa mengurangi kualitas; di atas 20 MB
+  di-encode ulang sebelum upload, jadi Drive tidak cepat penuh.
+- **VO 5 per produk** dengan hook beda-beda, diputar
+  bergantian tanpa pengulangan berurutan.
+- **Prompt video default OOTD:** gerakan cepat, transisi
+  smooth, kamera tidak statis tapi tidak muter-muter.

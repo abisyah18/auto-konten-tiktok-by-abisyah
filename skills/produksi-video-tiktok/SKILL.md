@@ -450,3 +450,37 @@ terakhir yang dilaporkan, bukan data real-time detik itu
 juga; tampilkan waktu pembaruan terakhirnya. Dashboard
 tidak menampilkan password, token, username sensitif, atau
 data pribadi apa pun.
+
+### BG senja per brand, paket warna, baju matching, kompres, VO hook, kamera (24 Des 2026)
+
+- **BG senja per brand:** tiap brand punya background sendiri,
+  konsep atap rumah + outdoor suasana senja, disimpan di folder
+  database BG di Drive pengguna dan dipetakan brand -> BG.
+  Produksi brand itu wajib memakai BG-nya sendiri sebagai
+  image 5, tidak pinjam BG brand lain. Brand baru masuk:
+  langsung buatkan BG senja baru khusus brand itu, masukkan
+  database, dan catat pemetaannya. BG dibuat terasa hidup di
+  prompt: awan bergerak pelan, burung terbang sesekali,
+  daun/tanaman bergoyang kena angin sore, cahaya senja
+  berubah halus — tetap realistis, balance, tidak
+  mengalihkan dari produk. QC mengikuti BG brand itu.
+- **Produk paket:** produk 1 harga dapat 2/3/4 pcs wajib
+  menunjukkan varian warnanya di video — semua warna dalam
+  paket ditampilkan, bukan satu warna saja.
+- **Baju awal karakter:** tidak harus selalu hitam;
+  sesuaikan warna/gaya pakaian awal karakter dengan produk
+  yang dipromosikan supaya matching.
+- **Kompres hasil edit:** video final 15 detik 1080x1920
+  target 5-15 MB tanpa mengurangi kualitas visual berarti
+  (mis. H.264 CRF 23, maxrate 8M, bufsize 16M, AAC 160k,
+  faststart). Cek ukuran sebelum upload Drive; di atas
+  20 MB wajib encode ulang, jangan upload dulu.
+- **VO 5 per produk, hook beda-beda:** tiap produk dibuatkan
+  5 VO dengan hook/jenis naskah berbeda (mis. hook "baru
+  nemu", perbandingan harga, masalah-solusi, padu outfit,
+  urgensi promo), diputar bergantian tanpa pengulangan
+  berurutan.
+- **Prompt video default:** konsep OOTD tetap default —
+  gerakan cepat dan dinamis, transisi smooth, kamera tidak
+  statis (bergerak halus mengikuti aksi, variasi angle
+  seperlunya) tapi tidak muter-muter berlebihan.

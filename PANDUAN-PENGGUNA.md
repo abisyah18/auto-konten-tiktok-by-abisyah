@@ -209,3 +209,20 @@ meneruskan ke semua divisi dan mencatatnya.
   lanjut kerja.
 
 Selamat produksi. Gas!
+
+## Aturan terbaru (24 Des 2026)
+
+- Tiap brand punya **background senja sendiri** (atap rumah +
+  outdoor sore), tersimpan di database BG Drive kamu. Brand
+  baru yang kamu masukkan langsung dibuatkan BG-nya, dan
+  videonya memakai BG brand itu. Background-nya terasa
+  hidup: awan bergerak pelan, burung terbang sesekali, daun
+  bergoyang kena angin sore.
+- Produk **paket 2/3/4 pcs** videonya menunjukkan semua
+  varian warnanya.
+- Baju awal karakter **matching produk**, tidak hitam terus.
+- Video hasil edit **dikompres 5-15 MB** per 15 detik
+  1080x1920, kualitas tetap, Drive kamu awet.
+- Tiap produk dapat **5 VO hook beda-beda**.
+- Gaya videonya gerakan cepat, transisi smooth, kamera
+  bergerak halus tidak statis dan tidak muter-muter.

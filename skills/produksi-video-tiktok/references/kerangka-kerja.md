@@ -938,3 +938,49 @@ reset aturan yang sama — pengguna tidak perlu meminta
 atau mengetik perintah terpisah — tanpa mengubah aturan
 custom dan file pengguna (pada reset, aturannya kembali
 ke default sesuai perintah reset itu sendiri).
+
+### BG senja per brand, paket warna, baju matching, kompres, VO hook, kamera (24 Des 2026)
+
+- **BG senja per brand:** tiap brand punya background sendiri,
+  konsep atap rumah + outdoor suasana senja, disimpan di folder
+  database BG di Drive pengguna (mis. `BAHAN VIDEO/BG`) dan
+  dipetakan brand -> BG di catatan pemetaan. Produksi brand
+  itu wajib memakai BG-nya sendiri sebagai image 5, tidak
+  pinjam BG brand lain. Brand baru masuk: ANALYS/produksi
+  langsung membuatkan BG senja baru khusus brand itu,
+  memasukkannya ke database BG, dan mencatat pemetaannya
+  tanpa menunggu disuruh. BG kamar dan BG terang bukan senja
+  tidak dipakai sebagai BG brand. Di prompt, BG dibuat
+  terasa hidup: awan bergerak pelan, burung terbang
+  sesekali, daun/tanaman bergoyang kena angin sore, cahaya
+  senja berubah halus — halus dan realistis, warna tetap
+  balance, produk tetap fokus. QC background mengikuti BG
+  brand itu; BG brand lain = QC gagal.
+- **Produk paket:** produk 1 harga dapat 2/3/4 pcs wajib
+  menunjukkan varian warnanya di video — semua warna dalam
+  paket ditampilkan/dibentangkan, bukan satu warna saja,
+  supaya pembeli tahu isi paketnya.
+- **Baju awal karakter:** pakaian karakter di awal video
+  tidak harus selalu hitam; sesuaikan warna/gayanya dengan
+  produk yang dipromosikan supaya matching dan enak dilihat.
+- **Kompres hasil edit (EDIT VIDEO):** video final 15 detik
+  1080x1920 target 5-15 MB tanpa mengurangi kualitas visual
+  berarti. Setting teruji: H.264 preset medium, CRF 23,
+  maxrate 8M, bufsize 16M, audio AAC 160k, faststart.
+  Encode tanpa batas bitrate (CRF rendah saja) membuat file
+  ratusan MB dan dilarang. Sebelum upload Drive wajib cek
+  ukuran file; di atas 20 MB encode ulang dulu, jangan
+  upload. Durasi, resolusi, dan kualitas visual hasil
+  kompres diverifikasi sebelum mengganti/mengupload file.
+- **VO 5 per produk, hook beda-beda (NASKAH):** tiap produk
+  dibuatkan 5 VO dengan hook/jenis naskah berbeda-beda
+  (mis. 1 hook "baru nemu", 2 perbandingan harga, 3
+  masalah-solusi, 4 padu outfit, 5 urgensi promo), durasi
+  15 detik dipaskan tempo, bukan dipotong. VO diputar
+  bergantian antarvideo tanpa pengulangan berurutan.
+- **Prompt video default:** konsep OOTD tetap menjadi
+  default — gerakan cepat dan dinamis, transisi smooth dan
+  natural (tanpa lompatan kasar/morphing aneh), kamera
+  tidak statis: bergerak halus mengikuti aksi dengan
+  variasi angle seperlunya, tapi tidak muter-muter
+  berlebihan sampai mengganggu produk.
