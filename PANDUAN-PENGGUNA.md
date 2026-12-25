@@ -227,15 +227,30 @@ Selamat produksi. Gas!
 - Gaya videonya gerakan cepat, transisi smooth, kamera
   bergerak halus tidak statis dan tidak muter-muter.
 
-- **Prompt default affiliate vlog ASMR tanpa dialog:**
-  fotorealistis, vertikal 9:16, tepat 16 detik. Urutannya:
-  masuk dari samping bawa produk dalam plastik, buka dan
-  tunjukkan produk/detailnya, keluar frame lalu jump cut
-  masuk lagi memakai produk yang sama, demonstrasi, dan CTA
-  tunjuk bawah kiri. Kamera dinamis banyak angle dan tiap
-  video angle-nya beda-beda, gerakan cepat, transisi smooth,
-  tapi kamera tidak muter-muter sampai pusing.
+- **Prompt universal ASMR verbatim:** prompt default
+  affiliate vlog ASMR (fotorealistis, vertikal 9:16, tepat
+  16 detik, tanpa dialog/VO bawaan) dipakai copy-paste
+  persis apa adanya, jangan diubah-ubah/diparafrase/
+  diterjemahkan. Teks lengkapnya ada di skill/kerangka
+  kerja. Kamera dinamis banyak angle, tiap video angle-nya
+  beda-beda, gerakan cepat, transisi smooth, tapi kamera
+  tidak muter-muter sampai pusing.
+- **QC transisi/anomali:** transisi pas pemakaian produk
+  harus benar dan halus, tanpa morph/anomali. Video yang
+  banyak cacat/anomali jangan dimasukkan ke edit/Drive —
+  skip, generate ulang.
 - **Download wajib REMOVE WATERMARK dulu:** tunggu label
   **Clean** muncul, baru download versi bersihnya.
-- **Backsound sesuai suasana tapi pelan** di bawah VO; VO
-  tetap paling jelas.
+- **Backsound bawaan video saja,** pelan di bawah VO;
+  editing tidak menambah musik latar sendiri. VO tetap
+  paling jelas.
+- **Multi akun TikTok:** tiap akun punya chat khusus
+  `TIKTOK- <nama akun>`; akun belum login chat-nya kosong
+  dulu, sesudah login nama chat otomatis diganti sesuai
+  akunnya, dan akun yang sudah login tidak di-logout.
+  Folder Drive tetap satu stok kategori → brand → produk,
+  ditandai fokus akunnya tergantung produkmu. ANALYS
+  otomatis tahu produk yang di-input masuk akun mana dan
+  melapor ke produksi + chat akun itu. Tiap akun upload
+  antrean/jadwalnya sendiri, tidak tabrakan dan tidak
+  dobel video antar akun.

@@ -114,7 +114,9 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   netral, watermark bersih, upscale 1080x1920, VO bawaan
   dihilangkan saat edit bila ada, pasang VO yang sesuai dari
   folder VO Drive dan verifikasi VO benar-benar masuk, efek
-  suara natural tetap jelas, musik latar dikecilkan sedikit,
+  suara natural tetap jelas, backsound bawaan video
+  dikecilkan pelan di bawah VO (editing tidak menambah
+  musik latar sendiri),
   VO paling jelas. Simpan 1 pasang video dan thumbnail nama
   sama ke folder brand di Drive, nomor seri berikutnya yang
   kosong.
@@ -485,59 +487,240 @@ data pribadi apa pun.
   statis (bergerak halus mengikuti aksi, variasi angle
   seperlunya) tapi tidak muter-muter berlebihan.
 
-### Prompt default affiliate vlog ASMR, watermark Clean, backsound pelan (24 Des 2026)
+### Prompt universal ASMR verbatim, QC transisi, backsound bawaan, multi akun TikTok (25 Des 2026)
 
-Bagian ini menggantikan gaya prompt default sebelumnya.
+Bagian ini menggantikan gaya prompt default sebelumnya dan
+memperbarui aturan backsound serta upload multi akun.
 
-- **Prompt default video:** gaya affiliate vlog ASMR tanpa
-  dialog, fotorealistis, format vertikal 9:16, durasi tepat
-  16 detik. Karakter, produk, dan latar memakai gambar
-  referensi yang diberikan; identitas wajah, bentuk tubuh,
-  dan seluruh detail asli produk dipertahankan. Produk yang
-  diperlihatkan harus sama persis dengan produk yang
-  digunakan/dikenakan model. Tanpa dialog, tanpa voice over
-  bawaan, tanpa gerakan bibir berbicara; VO memakai file VO
-  dari Drive saat editing. Tanpa subtitle, tulisan tambahan,
-  logo, ikon keranjang kuning, dan watermark.
-- **Urutan adegan wajib:** (1) latar kosong, karakter masuk
-  dari samping frame membawa produk yang masih dalam kemasan
-  plastik, ekspresi ceria/percaya diri, joget ringan natural
-  dan energik, perlihatkan kemasan ke kamera; (2) buka
-  kemasan plastik, keluarkan dan tunjukkan produk utuh lalu
-  dekatkan ke kamera untuk detail, tekstur, bentuk, warna,
-  dan fitur pentingnya, sesuaikan demonstrasi dengan jenis
-  produk (produk paket tetap menunjukkan semua varian
-  warnanya; produk anak hanya ditampilkan, tidak di-try-on
-  karakter dewasa); (3) karakter keluar sepenuhnya dari
-  frame sampai latar kosong sesaat, lalu jump cut masuk lagi
-  dengan produk yang sama sudah digunakan/dikenakan — tidak
-  ada perubahan ajaib di depan kamera; (4) demonstrasi
-  produk natural dan percaya diri, tunjukkan cara pakai,
-  detail, tampilan/hasil pemakaian, pose aktif, putar badan
-  bila relevan, tunjuk detail penting; (5) CTA: hadap kamera,
-  senyum percaya diri, angkat tangan kanan dan tunjuk dengan
-  jari telunjuk ke bawah kiri layar, pertahankan pose sampai
-  video berakhir.
-- **Kamera dinamis, angle beda tiap video:** kamera wajib
-  selalu bergerak dan tidak boleh terasa diam/monoton.
-  Variasikan wide shot, medium shot, close-up, extreme
-  close-up detail, side angle, tracking mengikuti gerakan,
-  dynamic zoom-in/zoom-out, pan/tilt/dolly halus, dan sedikit
-  orbit/pindah perspektif; jangan memakai satu angle terlalu
-  lama, tiap beberapa detik ada perubahan framing, sudut,
-  atau pergerakan kamera. Tiap video angle-nya dibedakan dari
-  video sebelumnya supaya tidak monoton, tapi kamera tidak
-  muter-muter berlebihan sampai pusing/mengganggu produk.
-  Gerakan karakter cepat, luwes, natural; transisi smooth;
-  hindari gerakan kaku, slow motion, dan model berdiri diam
-  seperti patung.
+- **Prompt universal ASMR dipakai verbatim copy-paste:**
+  teks prompt di bawah ini adalah prompt default yang
+  dikunci. Salin persis apa adanya setiap generate —
+  jangan diparafrase, jangan diterjemahkan, jangan
+  ditambah/dikurangi/diubah-ubah. Yang diganti hanya gambar
+  referensinya (karakter, produk, background brand itu).
+
+```text
+PROMPT UNIVERSAL TIKTOK AFFILIATE – ASMR VLOG
+
+Buat video TikTok affiliate bergaya vlog ASMR, fotorealistis, vertikal 9:16, durasi tepat 16 detik.
+
+Gunakan karakter, produk, dan gambar background yang diunggah sebagai referensi utama. Pertahankan identitas karakter, detail produk, dan suasana lokasi asli.
+
+ATURAN UTAMA: Semua gerakan harus cepat, aktif, natural, dan tidak monoton. Hindari adegan yang terlalu lama, gerakan lambat, atau model yang hanya diam di depan kamera.
+
+ADEGAN 1 – MASUK MEMBAWA PRODUK (0–3 DETIK)
+
+Awali dengan kamera yang sudah merekam background. Model masuk dari samping frame dengan ekspresi senang dan antusias, sambil melakukan sedikit gerakan ceria. Model membawa produk yang masih berada di dalam plastik kemasan menggunakan kedua tangan. Perlihatkan produk ke kamera.
+
+ADEGAN 2 – UNBOXING DAN DETAIL (3–8 DETIK)
+
+Model membuka plastik kemasan dengan gerakan cepat dan natural, mengeluarkan produk sepenuhnya, kemudian membuang plastik kosong ke belakang hingga keluar frame.
+
+Tunjukkan produk secara utuh. Dekatkan produk ke kamera untuk memperlihatkan detail, tekstur, warna, bentuk, dan bagian penting lainnya.
+
+ADEGAN 3 – MAGIC TRANSITION (8–10 DETIK)
+
+Model tetap berada di depan kamera. Jangan keluar frame.
+
+Gunakan transisi ala sulap yang cepat dan kreatif. Model bisa mengangkat produk hingga menutupi lensa kamera, mengibaskan produk ke arah kamera, atau melakukan gerakan tangan cepat.
+
+Saat transisi selesai, model sudah menggunakan atau mengenakan produk sesuai fungsinya. Gunakan jump cut yang bersih dan efek transisi yang realistis. Jangan membuat perubahan produk terlihat meleleh atau mengalami distorsi.
+
+ADEGAN 4 – DEMONSTRASI PRODUK (10–14 DETIK)
+
+Model memperagakan produk secara natural dan ekspresif. Sesuaikan gerakan dengan jenis produk. Tampilkan detail penggunaan, merapikan produk, menyentuh bagian penting, atau mencoba produk.
+
+Gunakan beberapa sudut kamera untuk memperlihatkan produk dari berbagai sisi.
+
+ADEGAN 5 – CTA (14–16 DETIK)
+
+Model melihat kamera, tersenyum, lalu mengangkat tangan kanan dan menunjuk menggunakan jari telunjuk ke arah bawah kiri layar menuju posisi keranjang kuning TikTok. Pertahankan gerakan sampai akhir.
+
+KAMERA DAN PERGERAKAN – WAJIB DINAMIS
+
+Kamera tidak boleh monoton, diam, atau menggunakan satu sudut sepanjang video.
+
+Gunakan kombinasi:
+
+Wide shot untuk memperlihatkan gerakan model.
+
+Medium shot untuk aktivitas utama.
+
+Close-up dan extreme close-up untuk detail produk.
+
+Top angle saat membuka kemasan.
+
+Side angle saat demonstrasi.
+
+Tracking shot mengikuti gerakan model.
+
+Handheld vlog dengan gerakan kamera natural.
+
+Dynamic zoom-in dan zoom-out.
+
+Whip pan dan perpindahan angle cepat.
+
+Perubahan framing mengikuti gerakan tangan dan tubuh.
+
+Lakukan pergantian angle setiap satu hingga dua detik jika sesuai dengan aktivitas. Gunakan cut yang tegas, cepat, dan sinkron dengan gerakan. Hindari transisi berlebihan yang justru mengganggu tampilan produk.
+
+KECEPATAN GERAKAN
+
+Semua aktivitas harus terasa cepat dan energik seperti konten affiliate profesional.
+
+Gerakan tangan cepat dan responsif.
+
+Unboxing tidak bertele-tele.
+
+Perpindahan posisi tubuh natural dan spontan.
+
+Transisi antaradegan cepat dan mulus.
+
+Tidak menggunakan slow motion.
+
+Tidak ada jeda kosong yang tidak diperlukan.
+
+AUDIO – ASMR DAN SOUND EFFECT
+
+WAJIB TANPA DIALOG, VOICE OVER, NARASI, BISIKAN, GUMAMAN, ATAU SUARA MANUSIA BERBICARA.
+
+Mulut karakter tetap tertutup secara natural. Tidak ada gerakan bibir seperti sedang berbicara.
+
+Gunakan suara ASMR dan efek suara yang sesuai dengan aktivitas:
+
+Suara plastik diremas dan dibuka.
+
+Suara produk dikeluarkan dari kemasan.
+
+Suara gesekan dan sentuhan material.
+
+Suara langkah kaki dan pergerakan tubuh.
+
+Efek swoosh saat perpindahan kamera.
+
+Efek whoosh atau pop saat magic transition.
+
+Efek suara kecil saat produk diperlihatkan.
+
+Suara ambience lingkungan sesuai lokasi.
+
+Efek suara boleh digunakan secara kreatif, tetapi harus sinkron dengan gerakan visual. Jangan menggunakan efek suara secara berlebihan.
+
+Tidak perlu musik atau lagu. Prioritaskan ASMR, sound effect, dan ambience lingkungan. VO akan ditambahkan sendiri saat editing.
+
+BACKGROUND HIDUP DAN NATURAL
+
+Background harus terlihat hidup, bukan seperti foto mati atau gambar tempelan.
+
+Analisis gambar background yang diunggah, kemudian gerakkan elemen lingkungan yang memang sesuai dengan kondisi lokasi tersebut.
+
+Contohnya:
+
+Langit dan awan bergerak perlahan secara natural.
+
+Daun dan ranting bergoyang tertiup angin.
+
+Rumput atau tanaman bergerak mengikuti angin.
+
+Burung sesekali terbang melintasi langit jika sesuai dengan lingkungan.
+
+Tirai atau kain bergerak lembut jika ada.
+
+Cahaya matahari dan bayangan berubah secara halus.
+
+Elemen lingkungan lain bergerak sesuai kondisi dan suasana lokasi.
+
+Jangan menambahkan elemen yang tidak sesuai dengan gambar referensi. Gerakan background harus terlihat realistis, tidak berlebihan, dan tidak mengalihkan perhatian dari produk.
+
+PENCAHAYAAN DAN PENYATUAN KARAKTER DENGAN BACKGROUND
+
+Karakter harus benar-benar terlihat menyatu dengan lingkungan, bukan seperti hasil tempelan atau green screen.
+
+Sesuaikan:
+
+Temperatur warna karakter dengan lingkungan.
+
+Intensitas cahaya pada wajah dan tubuh.
+
+Arah datangnya cahaya dengan sumber cahaya background.
+
+Bayangan karakter dengan arah pencahayaan lokasi.
+
+Pantulan cahaya lingkungan pada pakaian dan produk.
+
+Kontras, saturasi, exposure, dan white balance agar konsisten.
+
+Pastikan warna kulit, pakaian, dan produk terlihat natural sesuai kondisi pencahayaan lokasi.
+
+Tambahkan bayangan kontak pada kaki dan area yang menyentuh permukaan. Gunakan pencahayaan ambient dan pantulan cahaya lingkungan agar karakter menyatu secara realistis.
+
+Jangan membuat karakter terlalu terang, terlalu gelap, terlalu tajam, atau memiliki warna yang berbeda dari background.
+
+KONSISTENSI DAN KUALITAS
+
+Pertahankan wajah, identitas, rambut, bentuk tubuh, dan penampilan karakter dari referensi.
+
+Produk yang diperlihatkan harus identik dengan produk yang digunakan atau dikenakan. Jangan mengubah desain, warna, logo, bentuk, tekstur, maupun detail produk.
+
+Gerakan tangan harus realistis, tanpa jari tambahan, distorsi, atau perubahan bentuk tubuh.
+
+Tanpa subtitle, teks tambahan, logo buatan, atau watermark.
+
+PRIORITAS AKHIR:
+Video harus terasa seperti konten vlog affiliate sungguhan dengan gerakan cepat, banyak angle kamera, transisi kreatif, ASMR yang detail, background yang hidup, dan karakter yang menyatu secara natural dengan lingkungan.
+
+Tidak boleh ada satu pun dialog atau suara manusia berbicara. Sisakan VO sepenuhnya untuk ditambahkan sendiri saat editing.
+```
+
+- **QC transisi dan anomali (wajib sebelum download/edit):**
+  cek transisi pas penggunaan/pemakaian produknya harus
+  benar dan halus — produk yang sama persis, tidak morph,
+  tidak meleleh, tidak berubah bentuk/warna/desain, tidak
+  ada anomali (jari/tangan tambahan, distorsi wajah, barang
+  tiba-tiba aneh/berubah sendiri). Kalau video banyak
+  cacat/anomali, jangan dimasukkan ke EDIT VIDEO/Drive —
+  skip dan generate ulang. Rambut/wajah karakter harus
+  persis referensi KARAKTER; kalau tidak mirip, skip jangan
+  dimasukkan.
 - **Download wajib bersih:** sesudah QC lolos, wajib klik
   **REMOVE WATERMARK** dulu dan tunggu sampai label/status
   **Clean** muncul, baru download versi bersihnya. Dilarang
   download versi ber-watermark untuk diteruskan ke EDIT
   VIDEO/Drive. Cek hasil download benar-benar bersih sebelum
   serah terima.
-- **Backsound pelan:** pakai backsound/musik instrumental
-  yang sesuai suasana video/produk, tapi volumenya pelan di
-  bawah VO. VO dari Drive harus paling jelas/dominan;
-  backsound dan suara bawaan tidak boleh menutupi VO.
+- **Backsound bawaan video saja:** backsound yang dipakai
+  adalah backsound bawaan hasil generate video itu sendiri,
+  bukan ditambahkan sendiri saat editing. Editing tidak
+  menambah musik latar sendiri; cukup kecilkan backsound
+  bawaan supaya pelan di bawah VO. VO dari Drive paling
+  jelas/dominan. Kalau video punya VO/dialog bawaan, audio
+  bawaan di-mute total dan final hanya VO Drive.
+- **Multi akun TikTok:** pengguna bisa punya beberapa akun
+  TikTok, dan tiap akun dibuatkan chat khusus sendiri
+  dengan nama `TIKTOK- <nama akun>`. Akun yang belum login:
+  chat-nya dibuat kosong dulu (mis. `TIKTOK- akun 2`) untuk
+  tempat pengguna login sendiri. Sesudah login berhasil,
+  nama chat otomatis diganti sesuai nama akun yang login.
+  Akun yang sudah login jangan pernah di-logout oleh Muse.
+- **Folder Drive satu stok, ditandai fokus akun:** folder
+  tidak dibagi per akun. Tetap satu stok bersama:
+  kategori → brand → produk → pasangan video+thumbnail.
+  Tiap kategori/fokus produk ditandai masuk akun mana,
+  tergantung produk pengguna sendiri (contoh saja: akun 1
+  fokus fashion cowok, akun 2 baju anak, akun 3 fashion
+  cewek — contoh, bukan patokan; ikuti produk pengguna).
+- **ANALYS otomatis tahu akun tujuan:** saat produk di-input
+  ke ANALYS, ANALYS menentukan kategori/fokusnya dan
+  otomatis tahu produk itu untuk akun TikTok mana, lalu
+  melaporkannya ke divisi produksi dan ke chat
+  `TIKTOK- <nama akun>` tujuan itu supaya masuk antrean
+  upload akun tersebut.
+- **Upload tiap akun sendiri-sendiri:** tiap chat akun
+  TikTok tahu tugasnya — antrean dan jadwal upload sendiri
+  dari stok kategorinya, tidak tabrakan antar akun, dan
+  video yang sama tidak dobel terupload ke akun lain
+  (video yang sudah dijadwalkan/live dicatat akunnya;
+  sesudah live pasangan video+thumbnail pindah ke
+  `SUDAH UPLOAD TIKTOK`). Aturan upload lain tetap: realtime
+  berjarak bukan Schedule, berurutan tidak mengulang brand/
+  VO/motif yang sama di akun yang sama.
