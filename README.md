@@ -81,6 +81,10 @@ Ada aturan baru dari pembuat paket? Cukup kirim sekali
 `UPDATE SKILL KE VERSI TERBARU GITHUB` (atau "update skill")
 ke Muse kamu, langsung jadi semua: aturan terbaru
 diterapkan, aturan custom kamu tetap dipertahankan, dan
+chat per divisi dan chat khusus per akun TikTok
+(`TIKTOK- <nama akun>`) dicek dan dibuatkan kalau belum
+ada — update tetap jalan walau versi terlihat sama,
+tidak berhenti di jawaban "belum ada update baru" — dan
 Space dashboard cermin sekalian dibuatkan kalau belum ada
 atau diperbarui kalau sudah ada, dipasang apa adanya dari
 paket Space master dengan tampilan dan isi sama persis seperti master (status

@@ -185,8 +185,11 @@ meneruskan ke semua divisi dan mencatatnya.
 - Mau aturan terbaru dari pembuat paket? Cukup kirim
   sekali `UPDATE SKILL KE VERSI TERBARU GITHUB` (atau
   "update skill") ke Muse kamu, langsung jadi semua:
-  aturan baru diterapkan, aturan custom kamu tetap, dan
-  Space dashboard cermin sekalian dibuatkan kalau belum
+  aturan baru diterapkan, aturan custom kamu tetap, chat
+  per divisi dan chat khusus per akun TikTok
+  (`TIKTOK- <nama akun>`) dicek dan dibuatkan kalau belum
+  ada (update tetap jalan walau versi terlihat sama),
+  dan Space dashboard cermin sekalian dibuatkan kalau belum
   ada atau diperbarui kalau sudah ada, dipasang apa adanya dari
   paket Space master dengan tampilan dan isi sama persis seperti master (status
   produksi,

@@ -1,5 +1,7 @@
 # Produksi Video TikTok per Divisi
 
+Versi aturan: 2026-12-25.2 (update wajib cek/buat chat divisi + chat TIKTOK- per akun)
+
 Baca `references/kerangka-kerja.md` di folder skill ini secara
 penuh sebelum setup atau produksi pertama. File itu sumber aturan
 lengkapnya. Skill ini ringkasan eksekusinya.
@@ -177,6 +179,28 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   dan jangan menyuruh pengguna mengetik perintah terpisah
   untuk membuat dashboard. Laporkan ringkas apa yang
   berubah dan bahwa dashboard-nya sudah jadi/diperbarui.
+- WAJIB JALAN WALAU VERSI TERLIHAT SAMA: jangan pernah
+  menjawab "belum ada update baru" lalu berhenti. Tidak ada
+  penanda versi yang boleh dipakai untuk melewati perintah
+  ini. Setiap `UPDATE SKILL KE VERSI TERBARU GITHUB` wajib,
+  dalam perintah yang sama dan berurutan: (1) tarik/ambil
+  ulang skill + kerangka kerja terbaru dari GitHub dan
+  terapkan, walau isinya terlihat sama dengan yang lokal;
+  (2) cek daftar chat yang ada, lalu buat yang belum ada:
+  chat per divisi (`NEXFLOW — Generate Video`,
+  `NEXABOT — Generate Video` kecuali pengguna memilih
+  NexFlow saja, `EDIT VIDEO`, `UPLOAD TIKTOK`, `ANALYS`,
+  `NASKAH`) dan chat khusus per akun TikTok bernama
+  `TIKTOK- <nama akun>` untuk tiap akun TikTok pengguna
+  (akun sudah login pakai nama akunnya; akun belum login
+  dibuat kosong dulu, mis. `TIKTOK- akun 2`, dan sesudah
+  login namanya diganti otomatis sesuai akun; akun yang
+  sudah login jangan pernah di-logout); pin chat divisi
+  mengikuti urutan sidebar wajib; (3) buat/perbarui Space
+  dashboard cermin dari paket master; (4) baru lapor
+  selesai, sebutkan chat apa saja yang baru dibuat dan
+  yang sudah ada. Bila semua sudah ada, tetap laporkan
+  hasil ceknya satu-satu, bukan "tidak ada yang kuubah".
 - Bedakan dari reset: update mempertahankan aturan
   pengguna, reset (`RESET ATURAN KE DEFAULT GITHUB`)
   mengembalikan aturan ke default awal. Login dan file
