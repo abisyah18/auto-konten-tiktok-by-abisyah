@@ -661,7 +661,7 @@ mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
   `naskah-vo-<brand>-harga-15detik.txt` di folder kategori.
 
 
-## Pembaruan: VO otomatis, pilihan setup, reset aturan
+## Pembaruan: VO otomatis, default setup tanpa banyak tanya, reset aturan
 
 - Pengguna tidak perlu punya database VO. Setiap link produk
   masuk ke ANALYS dan produknya disiapkan, divisi NASKAH
@@ -671,11 +671,24 @@ mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
   sebagai database VO pengguna, durasi dipaskan 15 detik
   lewat penyesuaian tempo, tidak dipotong. Bila pengguna
   mengirim file VO sendiri, VO pengguna yang dipakai.
-- Pilihan ditanyakan sekali saja saat setup awal, lalu
-  disimpan sebagai default: (1) produksi NexFlow saja atau
-  NexFlow + Nexabot dua-duanya (login Nexabot hanya bila
-  dipilih); (2) VO suara wanita atau pria. Tidak ditanya
-  lagi untuk produk berikutnya kecuali pengguna minta ganti.
+- Full instal langsung tanpa banyak tanya (29 Des 2026):
+  instal pertama, update, dan reset langsung memasang
+  semuanya dalam satu perintah — folder `BAHAN VIDEO` ->
+  `VO`, chat divisi + chat per akun TikTok dipin Main ->
+  NEXFLOW -> NEXABOT -> EDIT VIDEO -> UPLOAD TIKTOK ->
+  ANALYS -> NASKAH, motlab, backup harian 06.00, dan
+  Dashboard Space full dari paket master lalu ditampilkan.
+  Default langsung tanpa ditanyakan: produksi NexFlow saja
+  + VO laki-laki. Tambah Nexabot / VO perempuan hanya bila
+  pengguna minta sendiri nanti. Yang butuh pengguna cuma
+  login akunnya sendiri (Drive, NexFlow, TikTok; Nexabot
+  bila nanti diaktifkan), dipandu satu per satu di chat
+  utama. Space bagian dari akun Muse pengguna: sekali
+  terinstal muncul di semua perangkat login akun yang sama
+  (HP/web/desktop); perangkat baru tidak perlu instal
+  ulang, dan bila Space belum muncul/beda, satu perintah
+  UPDATE memperbaikinya full tanpa tanya, tidak berhenti
+  di "belum ada update baru".
 - Kata kunci reset resmi: `RESET ATURAN KE DEFAULT GITHUB`
   (kenali juga "kembalikan ke settingan awal GitHub" dan
   "reset aturan ke default"). Sekali perintah itu langsung
@@ -688,7 +701,8 @@ mengikuti kerangka yang sama tanpa belajar dari nol lagi.*
   jadwal upload, produk baru, tutorial Bagian 1-7 yang
   bisa diklik, panel perintah per divisi, halaman Koneksi
   & Login, tombol Update Skill/Reset), menunjukkannya ke
-  pengguna, lalu menanyakan lagi dua pilihan setup. Login
+  pengguna; default kembali NexFlow saja + VO laki-laki
+  tanpa ditanyakan lagi. Login
   Google Drive,
   NexFlow, Nexabot, TikTok tetap, tidak login ulang. File
   pengguna (produk, VO, video, folder Drive) tidak dihapus;
@@ -720,8 +734,8 @@ Main chat, NEXFLOW — Generate Video, NEXABOT — Generate
 Video, EDIT VIDEO, UPLOAD TIKTOK, ANALYS, NASKAH. Pin
 menjaga urutan tidak berubah mengikuti aktivitas terakhir.
 Bila pin hanya manual, Muse memandu pengguna mem-pin satu
-per satu mengikuti urutan itu. Bila pengguna memilih
-NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
+per satu mengikuti urutan itu. Chat NEXABOT tetap dibuat
+dan dipin walau default produksi NexFlow saja.
 
 
 ## Update skill ke versi terbaru GitHub
@@ -761,8 +775,7 @@ NexFlow saja, NEXABOT tidak dibuat, urutan sisanya sama.
   terapkan, walau isinya terlihat sama dengan yang lokal;
   (2) cek daftar chat yang ada, lalu buat yang belum ada:
   chat per divisi (`NEXFLOW — Generate Video`,
-  `NEXABOT — Generate Video` kecuali pengguna memilih
-  NexFlow saja, `EDIT VIDEO`, `UPLOAD TIKTOK`, `ANALYS`,
+  `NEXABOT — Generate Video`, `EDIT VIDEO`, `UPLOAD TIKTOK`, `ANALYS`,
   `NASKAH`) dan chat khusus per akun TikTok bernama
   `TIKTOK- <nama akun>` untuk tiap akun TikTok pengguna
   (akun sudah login pakai nama akunnya; akun belum login
@@ -869,8 +882,8 @@ tema, mengacak urutan menu/section, atau menambah section
 di luar template tanpa perintah eksplisit pengguna. Yang
 boleh berbeda antar pengguna HANYA datanya (angka produksi,
 stok, jadwal, produk baru, status koneksi/langganan, versi
-skill) dan pilihan setup (mis. kartu NEXABOT hanya tampil
-bila dipilih). Aturan ini berlaku sama pada instalasi baru,
+skill) dan status layanan pengguna (mis. kartu NEXABOT tampil
+  sebagai belum aktif sampai pengguna mengaktifkannya). Aturan ini berlaku sama pada instalasi baru,
 update skill, dan reset aturan; contoh data kosong/generik
 di template diganti data pengguna itu sendiri, jangan
 memakai data contoh milik pembuat paket/pengguna lain.
@@ -896,7 +909,7 @@ Isi dashboard:
   persiapan, login, instalasi, analisa produk, pembuatan
   video, produksi massal, sampai upload TikTok.
 - Panel perintah per divisi: pengguna memilih divisi (chat
-  utama, NEXFLOW, NEXABOT bila ada, EDIT VIDEO,
+  utama, NEXFLOW, NEXABOT, EDIT VIDEO,
   UPLOAD TIKTOK, ANALYS, NASKAH), mengetik perintah di
   Space, lalu mengirimnya. Perintah tercatat di dashboard
   dan Muse meneruskannya ke chat divisi terkait; statusnya
@@ -905,7 +918,7 @@ Isi dashboard:
   jujur di dashboard: perintah diteruskan Muse ke divisi,
   bukan chat langsung real-time ke VM.
 - Halaman Koneksi & Login di dalam Space: kartu TikTok,
-  NexFlow, Nexabot (bila dipilih), Google Drive, dan Muse,
+  NexFlow, Nexabot (bila diaktifkan pengguna), Google Drive, dan Muse,
   masing-masing dengan status koneksi terakhirnya. Klik
   konektor membuka panel login-nya dengan tombol
   Hubungkan/Login dan Cek status. Tombol Hubungkan/Login

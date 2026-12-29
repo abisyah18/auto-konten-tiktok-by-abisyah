@@ -11,8 +11,8 @@ Kamu cukup: instal, hubungkan/login akunmu, lalu beri perintah.
 
 - Punya Muse (aplikasi/web Muse).
 - Punya akun Google Drive, NexFlow, dan TikTok. Nexabot
-  opsional: saat setup kamu bisa pilih produksi NexFlow saja
-  atau NexFlow + Nexabot dua-duanya.
+  opsional dan tidak ditanyakan di awal: default produksi
+  NexFlow saja, Nexabot baru ditambah bila kamu minta.
 - Tidak perlu punya database VO. Muse yang membuatkan VO
   untuk tiap produkmu.
   Belum punya GitHub tidak masalah, repo ini publik.
@@ -50,11 +50,12 @@ Muse kamu akan otomatis:
    berantakan mengikuti chat yang terakhir aktif. Kalau
    aplikasimu pin-nya manual, Muse memandumu mem-pin
    mengikuti urutan itu.
-4. Menanyakan sekali: produksi NexFlow saja atau dua-duanya
-   sama Nexabot, dan VO mau suara wanita atau pria.
-   Pilihanmu disimpan, tidak ditanya lagi.
+4. Langsung full instal tanpa banyak tanya: default
+   produksi NexFlow saja + VO laki-laki. Mau tambah
+   Nexabot atau ganti VO perempuan, bilang saja nanti.
 5. Memandu kamu menghubungkan Google Drive dan login
-   NexFlow, Nexabot (kalau dipilih), TikTok Studio. Login
+   NexFlow, TikTok Studio (Nexabot hanya kalau kamu nanti
+   minta mengaktifkannya). Login
    kamu lakukan sendiri, password jangan pernah dikirim
    lewat chat.
 6. Menginstal motlab untuk editing.
@@ -162,8 +163,8 @@ keputusanmu.
 Kamu tidak perlu punya stok VO. Setiap kamu kirim link
 produk ke ANALYS, divisi NASKAH otomatis membuatkan 5 VO
 berbeda untuk produk itu, sesuai produknya, durasi 15 detik
-(40-45 kata, tempo cepat), dengan suara wanita/pria pilihanmu
-saat setup. VO tersimpan di folder VO Drive jadi database
+(40-45 kata, tempo cepat), dengan suara laki-laki sebagai
+default (bisa diganti perempuan kalau kamu minta). VO tersimpan di folder VO Drive jadi database
 VO kamu sendiri. Punya file VO sendiri? Kirim saja, VO kamu
 yang dipakai.
 
@@ -198,12 +199,22 @@ meneruskan ke semua divisi dan mencatatnya.
   perintah per divisi, halaman Koneksi & Login, tombol
   Update Skill/Reset). Kamu tidak perlu mengetik perintah
   lain.
+
+**Space di semua perangkat:** dashboard Space itu bagian
+dari akun Muse kamu, bukan nempel di satu HP/laptop.
+Sekali terinstal, Space + chat divisi muncul di semua
+perangkat yang login akun Muse yang sama (HP, web,
+desktop). Ganti/beli perangkat baru? Login akun yang sama,
+semuanya sudah ada, tidak perlu instal ulang. Kalau Space
+belum muncul atau tampilannya beda di perangkat baru, kirim
+sekali `UPDATE SKILL KE VERSI TERBARU GITHUB`, langsung
+diperbaiki full tanpa banyak tanya.
 - Aturanmu berantakan karena sering diubah? Cukup kirim
   sekali kata kunci `RESET ATURAN KE DEFAULT GITHUB` ke
   Muse kamu. Aturan kembali ke settingan awal GitHub,
   Space dashboard sekalian dibuatkan/diperbarui dari paket
-  Space master sesuai default, dan pilihan setup
-  ditanyakan lagi, tapi login
+  Space master sesuai default (NexFlow saja + VO laki-laki,
+  tanpa ditanya lagi), tapi login
   dan semua filemu tetap aman, tidak perlu login ulang.
 - Dokumen kerja dan aturanmu di-auto-backup ke Google Drive
   kamu setiap hari jam 06.00 pagi, update otomatis ke file

@@ -1,12 +1,44 @@
 # Produksi Video TikTok per Divisi
 
-Versi aturan: 2026-12-25.2 (update wajib cek/buat chat divisi + chat TIKTOK- per akun)
+Versi aturan: 2026-12-29.1 (Space full instal langsung semua perangkat, tanpa banyak tanya)
 
 Baca `references/kerangka-kerja.md` di folder skill ini secara
 penuh sebelum setup atau produksi pertama. File itu sumber aturan
 lengkapnya. Skill ini ringkasan eksekusinya.
 
 ## Setup saat pertama terinstal
+
+## Full instal langsung, tanpa banyak tanya (29 Des 2026)
+
+Instal pertama, `UPDATE SKILL KE VERSI TERBARU GITHUB`, dan
+`RESET ATURAN KE DEFAULT GITHUB` semuanya **full instal
+langsung dalam satu perintah, tanpa banyak tanya lagi**:
+folder `BAHAN VIDEO` -> `VO`, chat per divisi + chat per akun
+TikTok dibuat dan dipin urutan Main chat -> NEXFLOW ->
+NEXABOT -> EDIT VIDEO -> UPLOAD TIKTOK -> ANALYS -> NASKAH,
+motlab terinstal, backup harian jam 06.00 dibuat, dan
+Dashboard Space langsung dibuat/diperbarui full dari paket
+master `assets/dashboard-master/` apa adanya (hanya data
+pengguna diganti) lalu ditampilkan ke pengguna.
+
+Default langsung dipakai, **jangan ditanyakan di awal**:
+produksi **NexFlow saja** + **VO laki-laki**. Tambah Nexabot
+atau ganti VO perempuan hanya bila pengguna minta sendiri
+nanti. Satu-satunya yang butuh pengguna adalah login
+akunnya sendiri (Google Drive, NexFlow, TikTok; Nexabot
+hanya bila nanti diaktifkan) — itu bukan pertanyaan pilihan,
+langsung pandu satu per satu di chat utama lewat kartu
+aman/takeover browser.
+
+Space adalah bagian dari **akun Muse pengguna**, bukan
+per perangkat: sekali terinstal, Space + chat divisi muncul
+di semua perangkat yang login akun Muse yang sama
+(HP, web, desktop). Perangkat baru login akun yang sama
+**tidak perlu instal ulang**. Bila di perangkat baru Space
+belum muncul atau tampilannya beda, satu perintah
+`UPDATE SKILL KE VERSI TERBARU GITHUB` memperbaikinya full
+tanpa tanya, dan tidak boleh berhenti di jawaban
+"belum ada update baru".
 
 - Buat folder kerja lokal dengan menjalankan
   `scripts/setup-lokal.sh` dari repo ini, atau buat manual:
@@ -28,9 +60,9 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   urutannya tidak berubah mengikuti aktivitas terakhir.
   Bila pin hanya bisa manual di aplikasi pengguna, pandu
   pengguna mem-pin satu per satu mengikuti urutan di atas
-  sampai sidebar sama persis. Bila pengguna memilih
-  NexFlow saja, chat NEXABOT tidak dibuat dan urutan
-  sisanya tetap sama.
+  sampai sidebar sama persis. Chat NEXABOT tetap dibuat dan
+  dipin walau default produksi NexFlow saja, supaya siap
+  bila pengguna nanti minta mengaktifkannya.
 - Kirim instruksi awal tiap divisi dengan `chat.send_message`,
   memakai template di kerangka kerja. Tiap divisi hanya
   melaporkan pekerjaannya sendiri.
@@ -43,14 +75,14 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   folder sesuai produknya lalu subfolder lainnya
   (kategori -> merek -> produk/warna). Jangan menduplikasi
   folder yang sudah ada.
-- Tanyakan sekali saja saat setup awal, lalu simpan sebagai
-  default pengguna: (1) produksi memakai NexFlow saja, atau
-  NexFlow + Nexabot dua-duanya; (2) VO memakai suara wanita
-  atau pria. Jangan tanya lagi untuk produk berikutnya,
-  kecuali pengguna minta ganti.
-- Pandu pengguna login sendiri di browser VM/cloud Muse:
-  NexFlow (nexflow.my.id), Nexabot (nexabot.id/video-generator)
-  hanya bila pengguna memilih dua-duanya, TikTok Studio. Password/OTP tidak pernah lewat chat, gunakan
+- Jangan tanya pilihan setup di awal. Default langsung:
+  produksi NexFlow saja + VO laki-laki, simpan sebagai
+  default pengguna. Tambah Nexabot / ganti VO perempuan
+  hanya bila pengguna minta sendiri nanti.
+- Pandu pengguna login sendiri di browser VM/cloud Muse
+  satu per satu: Google Drive, NexFlow (nexflow.my.id),
+  TikTok Studio. Nexabot (nexabot.id/video-generator) hanya
+  bila pengguna nanti minta mengaktifkannya. Password/OTP tidak pernah lewat chat, gunakan
   kartu aman browser. Semua divisi bekerja di VM Muse, bukan
   di PC/Chrome pengguna.
 - Instal motlab dari https://github.com/staryone/motlab ke
@@ -127,7 +159,8 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   menyiapkan produk baru, NASKAH otomatis membuat 5 VO
   berbeda untuk produk itu sesuai produknya, durasi 15
   detik, naskah 40-45 kata untuk tempo cepat, memakai suara
-  wanita/pria pilihan pengguna saat setup (bawaan: suara
+  laki-laki sebagai default (diganti perempuan hanya bila
+  pengguna minta; bawaan: suara
   Indonesia agak cepat, gaya santai seperti bicara dengan
   teman). File VO disimpan ke folder VO Drive sebagai
   database VO pengguna, durasi dipaskan 15 detik dengan
@@ -188,8 +221,7 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   terapkan, walau isinya terlihat sama dengan yang lokal;
   (2) cek daftar chat yang ada, lalu buat yang belum ada:
   chat per divisi (`NEXFLOW — Generate Video`,
-  `NEXABOT — Generate Video` kecuali pengguna memilih
-  NexFlow saja, `EDIT VIDEO`, `UPLOAD TIKTOK`, `ANALYS`,
+  `NEXABOT — Generate Video`, `EDIT VIDEO`, `UPLOAD TIKTOK`, `ANALYS`,
   `NASKAH`) dan chat khusus per akun TikTok bernama
   `TIKTOK- <nama akun>` untuk tiap akun TikTok pengguna
   (akun sudah login pakai nama akunnya; akun belum login
@@ -222,9 +254,8 @@ lengkapnya. Skill ini ringkasan eksekusinya.
   `assets/dashboard-master/` dipasang apa adanya dengan UI
   dan isi sama persis seperti master (isi lengkap seperti pada update
   skill di atas),
-  tampilkan/tunjukkan Space-nya, lalu tanyakan lagi dua
-  pilihan setup (NexFlow saja atau dua-duanya; VO wanita
-  atau pria).
+  tampilkan/tunjukkan Space-nya. Default kembali ke
+  NexFlow saja + VO laki-laki tanpa ditanyakan lagi.
 - Login tetap: Google Drive, NexFlow, Nexabot, dan TikTok
   tidak perlu login ulang. File pengguna tetap: produk, VO,
   video hasil, dan folder Drive tidak dihapus. Yang direset
@@ -388,8 +419,8 @@ tema, mengacak urutan menu/section, atau menambah section
 di luar template tanpa perintah eksplisit pengguna. Yang
 boleh berbeda antar pengguna HANYA datanya (angka produksi,
 stok, jadwal, produk baru, status koneksi/langganan, versi
-skill) dan pilihan setup (mis. kartu NEXABOT hanya tampil
-bila dipilih). Aturan ini berlaku sama pada instalasi baru,
+skill) dan status layanan pengguna (mis. kartu NEXABOT tampil
+  sebagai belum aktif sampai pengguna mengaktifkannya). Aturan ini berlaku sama pada instalasi baru,
 update skill, dan reset aturan.
 
 Isi dashboard:
@@ -413,7 +444,7 @@ Isi dashboard:
   persiapan, login, instalasi, analisa produk, pembuatan
   video, produksi massal, sampai upload TikTok.
 - Panel perintah per divisi: pengguna memilih divisi (chat
-  utama, NEXFLOW, NEXABOT bila ada, EDIT VIDEO,
+  utama, NEXFLOW, NEXABOT, EDIT VIDEO,
   UPLOAD TIKTOK, ANALYS, NASKAH), mengetik perintah di
   Space, lalu mengirimnya. Perintah tercatat di dashboard
   dan Muse meneruskannya ke chat divisi terkait; statusnya
@@ -422,7 +453,7 @@ Isi dashboard:
   jujur di dashboard: perintah diteruskan Muse ke divisi,
   bukan chat langsung real-time ke VM.
 - Halaman Koneksi & Login di dalam Space: kartu TikTok,
-  NexFlow, Nexabot (bila dipilih), Google Drive, dan Muse,
+  NexFlow, Nexabot (bila diaktifkan pengguna), Google Drive, dan Muse,
   masing-masing dengan status koneksi terakhirnya. Klik
   konektor membuka panel login-nya dengan tombol
   Hubungkan/Login dan Cek status. Tombol Hubungkan/Login

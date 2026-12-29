@@ -22,10 +22,13 @@ Setelah skill ini terinstal, Muse pengguna akan:
    dikerjakan secepatnya, paralel bila bisa, langsung ambil
    foto, buat folder, simpan gambar, lalu lapor — tidak
    menunggu berlarut.
-4. Menanyakan sekali saat setup: produksi NexFlow saja atau
-   NexFlow + Nexabot, dan VO suara wanita atau pria.
+4. Full instal langsung tanpa banyak tanya: default
+   produksi NexFlow saja + VO laki-laki langsung dipakai.
+   Tambah Nexabot / ganti VO perempuan hanya bila kamu
+   minta sendiri nanti.
 5. Meminta pengguna menghubungkan/login akun yang dibutuhkan:
-   Google Drive, NexFlow, Nexabot (bila dipilih), TikTok Studio.
+   Google Drive, NexFlow, TikTok Studio (Nexabot hanya bila
+   kamu nanti minta mengaktifkannya).
    Pengguna tidak perlu punya database VO: setiap produk baru
    dari link di ANALYS otomatis dibuatkan 5 VO berbeda sesuai
    produknya (15 detik, 40-45 kata tempo cepat).
@@ -93,6 +96,16 @@ perintah siap copas, stok, jadwal upload, produk baru,
 tutorial Bagian 1-7 yang bisa diklik, panel perintah per
 divisi, halaman Koneksi & Login, tombol Update
 Skill/Reset). Kamu tidak perlu mengetik perintah lain.
+
+**Space di semua perangkat:** dashboard Space itu bagian
+dari akun Muse kamu, bukan nempel di satu HP/laptop.
+Sekali terinstal, Space + chat divisi muncul di semua
+perangkat yang login akun Muse yang sama (HP, web,
+desktop). Ganti/beli perangkat baru? Login akun yang sama,
+semuanya sudah ada, tidak perlu instal ulang. Kalau Space
+belum muncul atau tampilannya beda di perangkat baru, kirim
+sekali `UPDATE SKILL KE VERSI TERBARU GITHUB`, langsung
+diperbaiki full tanpa banyak tanya.
 
 Aturan berantakan karena terlalu banyak diubah? Cukup
 kirim sekali kata kunci `RESET ATURAN KE DEFAULT GITHUB`
