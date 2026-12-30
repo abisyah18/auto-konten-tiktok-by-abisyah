@@ -39,3 +39,4 @@ maupun reset aturan, dalam sekali perintah yang sama.
    TERBARU GITHUB`, dan `RESET ATURAN KE DEFAULT GITHUB`: sekali
    perintah langsung jadi, pengguna tidak mengetik perintah lain,
    lalu Space ditunjukkan ke pengguna.
+   6. Data dashboard WAJIB sinkron otomatis dari Drive pengguna sendiri mengikuti §6 template-dashboard-space.md (inventaris Drive pengguna → data-sinkron-drive.json → dashboard, refresh harian terpasang saat setup); dilarang mengisi data contoh/karangan.
