@@ -255,3 +255,14 @@ JANGAN mengisi data contoh milik pembuat paket atau pengguna lain.
   saat perubahan besar); tampilkan waktu pembaruan terakhir.
 - Dashboard tidak pernah menampilkan/meminta password, OTP, token,
   atau username sensitif, dan tidak menampilkan data pengguna lain.
+
+## 6. Sinkronisasi data otomatis dari Drive pengguna (WAJIB)
+
+Dashboard tiap pengguna WAJIB sinkron otomatis dengan data Drive pengguna itu sendiri — bukan data contoh, bukan data pembuat paket, bukan angka karangan. Mekanismenya terkunci sebagai berikut:
+
+1. **Sumber data tunggal:** folder Drive pengguna (folder bahan produksi pengguna itu). Muse pengguna membaca folder itu lewat konektor Google Drive akun pengguna sendiri.
+2. **File data sinkron:** Muse menulis ringkasan hasil hitung ke `data-sinkron-drive.json` di workspace pengguna, berisi minimal: waktu sinkron, stok video belum terupload (total, jumlah brand, per kategori, brand terbanyak), jumlah sudah upload, produk baru terakhir dari ANALYS (harga hanya bila terkonfirmasi, kosong bila belum — jangan mengarang), status koneksi/langganan, dan jadwal upload bila ada. Dashboard membaca file ini; refresh dashboard membaca ulang file terbaru.
+3. **Cara hitung stok:** hitung pasangan video+thumbnail (mp4+jpg nama sama) di folder kategori/brand Drive pengguna. Folder `SUDAH UPLOAD TIKTOK` TIDAK dihitung stok. Kategori/brand mengikuti struktur folder pengguna sendiri.
+4. **Jadwal sinkron otomatis:** pasang refresh berkala (bawaan harian pagi, mis. ±06.30 waktu pengguna, dan saat perubahan besar: produksi selesai, produk baru siap, upload tayang). Setiap refresh: inventaris ulang Drive pengguna → tulis ulang `data-sinkron-drive.json` → perbarui dashboard → tampilkan waktu sinkron terakhir di kartu status dengan catatan bahwa angka adalah cermin terakhir, bukan real-time.
+5. **Instalasi/update/reset:** saat Space dipasang atau diperbarui, sinkronisasi pertama dijalankan saat itu juga dari Drive pengguna, dan jadwal refresh otomatis dipasang dalam perintah yang sama. Pengguna tidak perlu mengetik perintah terpisah.
+6. **Kejujuran data:** yang belum terverifikasi dikosongkan dengan teks kosong template, bukan diisi contoh. Dashboard tidak menampilkan password/OTP/token/data pengguna lain.
