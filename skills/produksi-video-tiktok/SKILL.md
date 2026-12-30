@@ -506,7 +506,7 @@ ringkasannya ke dashboard. Angka di dashboard adalah cermin
 terakhir yang dilaporkan, bukan data real-time detik itu
 juga; tampilkan waktu pembaruan terakhirnya. Dashboard
 tidak menampilkan password, token, username sensitif, atau
-data pribadi apa pun.
+data pribadi apa pun. Sinkronisasi ini WAJIB otomatis dari Drive pengguna sendiri mengikuti §6 template-dashboard-space.md: inventaris folder Drive pengguna → tulis data-sinkron-drive.json → dashboard membaca file itu, stok dihitung dari pasangan mp4+jpg per kategori/brand (folder SUDAH UPLOAD TIKTOK tidak dihitung), jadwal refresh harian terpasang saat instalasi/update/reset dalam perintah yang sama, dan angka yang belum terverifikasi dikosongkan, bukan diisi data contoh.
 
 ### BG senja per brand, paket warna, baju matching, kompres, VO hook, kamera (24 Des 2026)
 
