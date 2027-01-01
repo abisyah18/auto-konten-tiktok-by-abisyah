@@ -1,6 +1,6 @@
 # Produksi Video TikTok per Divisi
 
-Versi aturan: 2026-12-29.1 (Space full instal langsung semua perangkat, tanpa banyak tanya)
+Versi aturan: 2027-01-01.1 (aturan gambar umum: QC sebelum simpan, konsep 3 foto, thumbnail foto ke-2, referensi 1+3+1, BG konsisten)
 
 Baca `references/kerangka-kerja.md` di folder skill ini secara
 penuh sebelum setup atau produksi pertama. File itu sumber aturan
@@ -779,3 +779,15 @@ Tidak boleh ada satu pun dialog atau suara manusia berbicara. Sisakan VO sepenuh
   `SUDAH UPLOAD TIKTOK`). Aturan upload lain tetap: realtime
   berjarak bukan Schedule, berurutan tidak mengulang brand/
   VO/motif yang sama di akun yang sama.
+
+### Aturan gambar umum (1 Jan 2027)
+
+Bagian ini aturan terbaru dan menggantikan aturan lama yang bertentangan (background berbeda per brand, referensi 1 karakter + 4 produk, link produk 1–5, thumbnail frame video).
+
+- **QC gambar sebelum disimpan/di-upload:** cek ulang semua gambar konsep/referensi SEBELUM masuk penyimpanan. Produk harus persis foto asli (warna, model, detail saku, lipit, motif, kancing, bordir), karakter konsisten dengan referensi pengguna, background konsisten, pose sesuai konsep. Yang tidak sesuai jangan disimpan dulu — generate ulang.
+- **Konsep 3 foto per produk/warna:** (1) karakter memegang produk dalam plastik/kemasan, (2) karakter memegang produk dengan 2 tangan terbentang di bahu depan badan, produk terlihat utuh, (3) karakter memakai produk saja. Karakter dan background mengikuti referensi pengguna sendiri, konsisten di ketiga foto. Foto lama yang diganti boleh di-trash; thumbnail pasangan video dan file data jangan dihapus.
+- **Thumbnail/cover:** pakai foto konsep ke-2 (pegang produk 2 tangan terbentang), bukan frame video. Wajah jelas, produk utuh, tanpa teks/overlay.
+- **Foto produk referensi:** 3 foto per warna, tanpa wajah, produk utuh jelas, tidak terlipat/flatlay yang menyembunyikan detail.
+- **Referensi generate:** 1 karakter + 3 foto produk + 1 background = 5 referensi. Rotasi gambar referensi produk dari folder yang sama, termasuk kolase yang detailnya terbaca; jangan itu-itu terus.
+- **Background konsisten:** satu konsep background yang sama untuk semua produk pengguna (mis. dinding roster putih + tanaman + vas), konsisten di foto konsep dan video.
+- **Workflow umum:** generate diprioritaskan ke jalur paling akurat (gerakan, produk, voice) yang paketnya aktif; dress dan produk baru difokuskan ke jalur terbaik. Jalur pendukung boleh 720 lalu upscale 1080 saat edit dengan QC ketat. Prompt default copy-paste persis, hanya harga hook disesuaikan di atas harga asli; jangan mengarang harga. Upload realtime bukan Schedule, link produk maksimal 2 dari 1 toko yang sama dan semua video wajib ada link — showcase kosong, rotasi dulu ke produk lain yang ada linknya dan beri tahu pengguna. Label AI tidak diaktifkan. Kerja cepat, antrean penuh, paralel, anti-dobel, laporan ringkas. Login/QR/OTP dan bayar/top-up selalu pengguna.
