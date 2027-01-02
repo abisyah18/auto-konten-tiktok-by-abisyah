@@ -1,6 +1,6 @@
 # Produksi Video TikTok per Divisi
 
-Versi aturan: 2027-01-02.1 (edit dialog tidak jelas/berulang default auto-editor + nama file tetap nama produk; sebelumnya 2027-01-01.1 aturan gambar umum)
+Versi aturan: 2027-01-02.2 (prompt default wanita & laki-laki; UPDATE SKILL otomatis menerapkan prompt default terbaru tanpa tempel manual; sebelumnya 2027-01-02.1 (edit dialog tidak jelas/berulang default auto-editor + nama file tetap nama produk; sebelumnya 2027-01-01.1 aturan gambar umum)
 
 Baca `references/kerangka-kerja.md` di folder skill ini secara
 penuh sebelum setup atau produksi pertama. File itu sumber aturan
@@ -19,7 +19,7 @@ NEXABOT -> EDIT VIDEO -> UPLOAD TIKTOK -> ANALYS -> NASKAH,
 motlab terinstal, backup harian jam 06.00 dibuat, dan
 Dashboard Space langsung dibuat/diperbarui full dari paket
 master `assets/dashboard-master/` apa adanya (hanya data
-pengguna diganti) lalu ditampilkan ke pengguna.
+pengguna diganti) lalu ditampilkan ke pengguna.  - **Prompt default terbaru otomatis (2027-01-02.2):** perintah `UPDATE SKILL KE VERSI TERBARU GITHUB` otomatis menerapkan prompt default terbaru (produk WANITA dan produk LAKI-LAKI sesuai seksi "Aturan terbaru (2 Jan 2027) — prompt default wanita & laki-laki" di README dan `references/kerangka-kerja.md`) menggantikan prompt lama, tanpa user perlu menempel manual. Aturan yang sama berlaku untuk instalasi baru dan reset (`RESET ATURAN KE DEFAULT GITHUB`).
 
 Default langsung dipakai, **jangan ditanyakan di awal**:
 produksi **NexFlow saja** + **VO laki-laki**. Tambah Nexabot
@@ -791,7 +791,7 @@ Bagian ini aturan terbaru dan menggantikan aturan lama yang bertentangan (backgr
 - **Referensi generate:** 1 karakter + 3 foto produk + 1 background = 5 referensi. Rotasi gambar referensi produk dari folder yang sama, termasuk kolase yang detailnya terbaca; jangan itu-itu terus.
 - **Background konsisten:** satu konsep background yang sama untuk semua produk pengguna (mis. dinding roster putih + tanaman + vas), konsisten di foto konsep dan video.
 - **Workflow umum:** generate diprioritaskan ke jalur paling akurat (gerakan, produk, voice) yang paketnya aktif; dress dan produk baru difokuskan ke jalur terbaik. Jalur pendukung boleh 720 lalu upscale 1080 saat edit dengan QC ketat. Prompt default copy-paste persis, hanya harga hook disesuaikan di atas harga asli; jangan mengarang harga. Upload realtime bukan Schedule, link produk maksimal 2 dari 1 toko yang sama dan semua video wajib ada link — showcase kosong, rotasi dulu ke produk lain yang ada linknya dan beri tahu pengguna. Label AI tidak diaktifkan. Kerja cepat, antrean penuh, paralel, anti-dobel, laporan ringkas. Login/QR/OTP dan bayar/top-up selalu pengguna.
-Versi aturan: 2027-01-02.1 (edit dialog tidak jelas/berulang default auto-editor + nama file tetap nama produk; 
+Versi aturan: 2027-01-02.2 (prompt default wanita & laki-laki; UPDATE SKILL otomatis menerapkan prompt default terbaru tanpa tempel manual; sebelumnya 2027-01-02.1 (edit dialog tidak jelas/berulang default auto-editor + nama file tetap nama produk; 
 
 ### Edit dialog tidak jelas/berulang (2 Jan 2027)
 
