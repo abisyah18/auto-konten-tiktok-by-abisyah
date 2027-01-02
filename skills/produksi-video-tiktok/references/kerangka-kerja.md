@@ -1303,3 +1303,24 @@ Hasil edit final memakai nama produk seperti biasa; pasangan video+thumbnail nam
 ### Batas metode potong
 
 CTA hilang/garbled total atau dialog rusak menyeluruh tidak cukup dipotong: pakai VO donor dari video produk serupa yang voicenya sempurna, atau VO cadangan pengguna. Aturan edit lain tetap berlaku.
+
+## Prompt default umum wanita & laki-laki (aturan 2027-01-02.2, 2 Jan 2027)
+
+Perintah **UPDATE SKILL KE VERSI TERBARU GITHUB** otomatis menerapkan prompt default terbaru di bawah ini menggantikan prompt lama, tanpa user perlu menempel manual; berlaku juga untuk instalasi baru dan reset.
+
+### Produk WANITA
+
+- Opening: memakai produk seperti gambar ke-2 sambil memegang plastik berisi produk seperti gambar ke-2.
+- Hook: "bukan 200, bukan 100 (sebut jenis produk, ini lagi promo), coba cek di kiri bawah" — angka tanpa kata "ribu", di atas harga asli; copy-paste persis, hanya angka hook + jenis produk disesuaikan.
+- Buka plastik, jelaskan detail bahan/model/ukuran/fungsi tanpa super/overclaim, bahasa sehari-hari seperti ngobrol sama teman (tidak baku/kaku), tunjukkan detail produk yang dipakai.
+- CTA akhir "cek di keranjang kiri bawah" tepat di akhir; tanpa gambar/tulisan/icon, tampilan bersih, tanpa transisi tambahan.
+- Multi-warna: pakai + pegang dijembreng warna utama di pertengahan badan; warna lain rapi di bangku, jangan menumpuk.
+
+### Produk LAKI-LAKI
+
+- Produk plastik bening bukan box; tampilkan produk, keluar frame, jump-cut masuk memakai produk, pose, tutup menunjuk bawah-kiri.
+- Tanpa keranjang kuning/teks, tanpa VO/dialog bawaan; warna balance realistis, kamera stabil; karakter dari foto referensi tidak dideskripsikan.
+
+### QC, fokus, settingan harian
+
+- QC: yang aneh/anomali jangan diambil, ambil yang mulus saja. Fokus upload produk belum pernah posting. Contoh settingan harian generik: brand laku wajib + produk baru rotasi kategori.
