@@ -1289,3 +1289,17 @@ Satu konsep background yang sama untuk semua produk pengguna (mis. dinding roste
 ### Ringkasan workflow umum lain
 
 Generate diprioritaskan ke jalur paling akurat (gerakan, produk, voice) yang paketnya aktif; dress dan produk baru difokuskan ke jalur terbaik. Jalur pendukung boleh 720 lalu upscale 1080 saat edit dengan QC ketat. Prompt default copy-paste persis, hanya harga hook disesuaikan di atas harga asli; jangan mengarang harga. Upload realtime bukan Schedule, link produk maksimal 2 dari 1 toko yang sama dan semua video wajib ada link — showcase kosong, rotasi dulu ke produk lain yang ada linknya dan beri tahu pengguna. Label AI tidak diaktifkan. Kerja cepat, antrean penuh, paralel, anti-dobel, laporan ringkas. Login/QR/OTP dan bayar/top-up selalu pengguna.
+
+## PEMBARUAN EDIT DIALOG (2 Jan 2027)
+
+### Potong dialog tidak jelas/berulang secara default
+
+Kalau dialog/VO bawaan ada kata/frasa berulang atau potongan tidak jelas di tengah, edit secara default: transkrip audio dengan whisper lokal sampai timestamp per kata, potong persis rentang cacatnya memakai auto-editor (binary resmi WyattBlue/auto-editor, CLI ringan tanpa GPU) dengan `--when-inactive nil --cut-out AWALs,AKHIRs`, lalu transkrip ulang hasil edit untuk verifikasi hook-review-CTA utuh sebelum disimpan/upload. Tujuannya 1 video rapi tanpa cacat voice, tanpa membuang video yang visualnya sudah bagus.
+
+### Nama file tetap nama produk
+
+Hasil edit final memakai nama produk seperti biasa; pasangan video+thumbnail nama sama dan nomor lanjut setelah cek kosong. Jangan pakai embel-embel nama alat/metode edit di nama file final.
+
+### Batas metode potong
+
+CTA hilang/garbled total atau dialog rusak menyeluruh tidak cukup dipotong: pakai VO donor dari video produk serupa yang voicenya sempurna, atau VO cadangan pengguna. Aturan edit lain tetap berlaku.
