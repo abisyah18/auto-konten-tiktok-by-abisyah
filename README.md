@@ -229,3 +229,33 @@ Bagian ini adalah aturan terbaru dan menggantikan aturan lama yang bertentangan 
 - **Default edit dialog cacat:** kalau dialog/VO bawaan ada kata/frasa berulang atau potongan tidak jelas di tengah, jangan dibuang dan jangan dibiarkan. Transkrip dulu audio dengan whisper lokal sampai dapat timestamp per kata, potong persis rentang kata/frasa cacatnya memakai auto-editor (binary resmi WyattBlue/auto-editor, CLI ringan tanpa GPU) dengan `--when-inactive nil --cut-out AWALs,AKHIRs`, lalu transkrip ulang hasil edit untuk verifikasi hook-review-CTA utuh sebelum disimpan/upload.
 - **Nama file tetap nama produk:** hasil edit final memakai nama produk seperti biasa (pasangan video+thumbnail nama sama, nomor lanjut setelah cek kosong). Jangan pakai embel-embel nama alat/metode edit di nama file final.
 - **Batas metode potong:** kalau CTA hilang/garbled total atau dialog rusak menyeluruh, memotong saja tidak cukup — pakai VO donor dari video produk serupa yang voicenya sempurna, atau VO cadangan pengguna. Kata terlarang/overclaim di dialog tetap ditangani sesuai aturan pengguna (mis. di-mute kata itu saja).
+
+## Aturan terbaru (2 Jan 2027) — prompt default wanita & laki-laki
+
+Bagian ini adalah aturan umum versi 2027-01-02.2 dan menggantikan aturan/prompt lama yang bertentangan. Perintah **UPDATE SKILL KE VERSI TERBARU GITHUB** otomatis menerapkan prompt default terbaru di bawah ini (wanita & laki-laki) menggantikan prompt lama, tanpa user perlu menempel manual. Ini juga berlaku untuk instalasi baru dan reset.
+
+### Prompt default produk WANITA
+
+- **Opening:** karakter memakai produk seperti gambar ke-2 sambil memegang plastik berisi produk seperti gambar ke-2.
+- **Hook:** "bukan 200, bukan 100 (sebut jenis produk, ini lagi promo), coba cek di kiri bawah" — angka hook tanpa kata "ribu", di atas harga asli; hanya angka hook dan jenis produk yang disesuaikan.
+- Buka plastiknya, lalu jelaskan detail bahan/model/ukuran/fungsi produk apa adanya, tanpa super/overclaim.
+- Bahasa sehari-hari seperti ngobrol sama teman, tidak baku/kaku.
+- Tunjukkan detail produk yang dipakai.
+- **CTA akhir:** "cek di keranjang kiri bawah" tepat di akhir video.
+- Tanpa gambar/tulisan/icon tambahan, tampilan bersih, tanpa transisi tambahan.
+- Prompt ini copy-paste persis; hanya angka hook + jenis produk disesuaikan.
+- **Multi-warna:** pakai + pegang dijembreng warna utama di pertengahan badan; warna lain ditata rapi di bangku, jangan menumpuk.
+
+### Prompt default produk LAKI-LAKI
+
+- Produk dalam plastik bening, bukan box; tampilkan produknya.
+- Karakter keluar frame, lalu jump-cut masuk memakai produk, berpose, dan menutup dengan menunjuk ke bawah-kiri.
+- Tanpa keranjang kuning/teks, tanpa VO/dialog bawaan.
+- Warna balance dan realistis, kamera stabil.
+- Karakter dari foto referensi, tidak dideskripsikan.
+
+### QC, fokus upload, dan settingan harian
+
+- **QC:** hasil yang aneh/anomali jangan diambil; ambil yang mulus saja.
+- **Fokus upload:** prioritaskan produk yang belum pernah posting.
+- **Contoh settingan harian (generik):** brand yang laku wajib masuk; produk baru dirotasi antar kategori.
