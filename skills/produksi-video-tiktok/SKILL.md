@@ -1,6 +1,6 @@
 # Produksi Video TikTok per Divisi
 
-Versi aturan: 2027-01-01.1 (aturan gambar umum: QC sebelum simpan, konsep 3 foto, thumbnail foto ke-2, referensi 1+3+1, BG konsisten)
+Versi aturan: 2027-01-02.1 (edit dialog tidak jelas/berulang default auto-editor + nama file tetap nama produk; sebelumnya 2027-01-01.1 aturan gambar umum)
 
 Baca `references/kerangka-kerja.md` di folder skill ini secara
 penuh sebelum setup atau produksi pertama. File itu sumber aturan
@@ -791,3 +791,10 @@ Bagian ini aturan terbaru dan menggantikan aturan lama yang bertentangan (backgr
 - **Referensi generate:** 1 karakter + 3 foto produk + 1 background = 5 referensi. Rotasi gambar referensi produk dari folder yang sama, termasuk kolase yang detailnya terbaca; jangan itu-itu terus.
 - **Background konsisten:** satu konsep background yang sama untuk semua produk pengguna (mis. dinding roster putih + tanaman + vas), konsisten di foto konsep dan video.
 - **Workflow umum:** generate diprioritaskan ke jalur paling akurat (gerakan, produk, voice) yang paketnya aktif; dress dan produk baru difokuskan ke jalur terbaik. Jalur pendukung boleh 720 lalu upscale 1080 saat edit dengan QC ketat. Prompt default copy-paste persis, hanya harga hook disesuaikan di atas harga asli; jangan mengarang harga. Upload realtime bukan Schedule, link produk maksimal 2 dari 1 toko yang sama dan semua video wajib ada link — showcase kosong, rotasi dulu ke produk lain yang ada linknya dan beri tahu pengguna. Label AI tidak diaktifkan. Kerja cepat, antrean penuh, paralel, anti-dobel, laporan ringkas. Login/QR/OTP dan bayar/top-up selalu pengguna.
+Versi aturan: 2027-01-02.1 (edit dialog tidak jelas/berulang default auto-editor + nama file tetap nama produk; 
+
+### Edit dialog tidak jelas/berulang (2 Jan 2027)
+
+- **Default:** dialog/VO bawaan yang ada kata/frasa berulang atau potongan tidak jelas di tengah dipotong rapi, bukan dibuang/dibiarkan: (1) transkrip audio dengan whisper lokal sampai timestamp per kata, (2) potong persis rentang cacatnya memakai auto-editor (binary resmi WyattBlue/auto-editor, CLI ringan headless tanpa GPU) `--when-inactive nil --cut-out AWALs,AKHIRs`, (3) transkrip ulang hasil edit dan verifikasi hook-review-CTA utuh sebelum upscale/simpan pasangan.
+- **Nama file tetap nama produk:** pasangan final video+thumbnail memakai nama produk + nomor lanjut seperti biasa, nama sama; jangan ada embel-embel nama alat/metode edit di nama file final.
+- **Batas:** CTA hilang/garbled total atau dialog rusak menyeluruh tidak cukup dipotong — pakai VO donor produk serupa yang voicenya sempurna, lalu VO cadangan pengguna. Aturan edit lain (upscale, grading, loudnorm, thumbnail, anti-dobel nomor) tetap berlaku.
